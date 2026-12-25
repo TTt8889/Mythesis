@@ -1,0 +1,56 @@
+{
+  "default_provider": "qwen-local",
+  "model_defaults": {
+    "context_window": 32768,
+    "max_output_tokens": 2048,
+    "temperature": 0.0,
+    "top_p": 1.0,
+    "tool_mode": "auto"
+  },
+  "providers": {
+    "qwen-local": {
+      "base_url": "http://127.0.0.1:8001/v1",
+      "api_key_env": "QWEN_API_KEY",
+      "api_key_default": "",
+      "default_model": "Qwen/Qwen3.5-9B",
+      "timeout": 300,
+      "max_retries": 3,
+      "retry_backoff": 2.0,
+      "models": {
+        "Qwen/Qwen3.5-9B": {
+          "display_name": "Qwen3.5-9B (local vLLM)",
+          "context_window": 8192,
+          "max_output_tokens": 2048,
+          "tool_mode": "text",
+          "temperature": 0.0,
+          "extra_body": {
+            "chat_template_kwargs": {
+              "enable_thinking": false
+            }
+          }
+        },
+        "Qwen/Qwen3.5-2B": {
+          "display_name": "Qwen3.5-2B (local vLLM)",
+          "context_window": 32768,
+          "max_output_tokens": 4096,
+          "tool_mode": "auto",
+          "temperature": 0.0
+        },
+        "Qwen3.5-2B": {
+          "display_name": "Qwen3.5-2B (short served name)",
+          "context_window": 32768,
+          "max_output_tokens": 4096,
+          "tool_mode": "auto"
+        }
+      }
+    },
+    "openai-compatible": {
+      "base_url": "${CITATION_BASE_URL}",
+      "api_key_env": "CITATION_API_KEY",
+      "api_key_default": "",
+      "default_model": "${CITATION_MODEL}",
+      "timeout": 300,
+      "models": {}
+    }
+  }
+}

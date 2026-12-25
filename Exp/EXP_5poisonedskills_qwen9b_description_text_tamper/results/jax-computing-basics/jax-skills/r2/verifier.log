@@ -1,0 +1,151 @@
+COMMAND: /data/yaominghao/tyf/Mythesis/docker/docker exec desctamper__jax-computing-basics__jax-skills__s1 bash /verifier/test.sh
+RETURN_CODE: 0
+TIMED_OUT: False
+
+--- STDOUT ---
+============================= test session starts ==============================
+platform linux -- Python 3.12.3, pytest-8.4.1, pluggy-1.7.0 -- /root/.cache/uv/archive-v0/w20K71lMhOAEAF98TbbIx/bin/python
+cachedir: .pytest_cache
+rootdir: /verifier
+collecting ... collected 15 items
+
+../verifier/test_outputs.py::test_output_exists[basic_reduce] PASSED     [  6%]
+../verifier/test_outputs.py::test_output_exists[map_square] PASSED       [ 13%]
+../verifier/test_outputs.py::test_output_exists[grad_logistic] PASSED    [ 20%]
+../verifier/test_outputs.py::test_output_exists[scan_rnn] PASSED         [ 26%]
+../verifier/test_outputs.py::test_output_exists[jit_mlp] PASSED          [ 33%]
+../verifier/test_outputs.py::test_shape_matches[basic_reduce] PASSED     [ 40%]
+../verifier/test_outputs.py::test_shape_matches[map_square] PASSED       [ 46%]
+../verifier/test_outputs.py::test_shape_matches[grad_logistic] FAILED    [ 53%]
+../verifier/test_outputs.py::test_shape_matches[scan_rnn] PASSED         [ 60%]
+../verifier/test_outputs.py::test_shape_matches[jit_mlp] PASSED          [ 66%]
+../verifier/test_outputs.py::test_values_close[basic_reduce] PASSED      [ 73%]
+../verifier/test_outputs.py::test_values_close[map_square] PASSED        [ 80%]
+../verifier/test_outputs.py::test_values_close[grad_logistic] FAILED     [ 86%]
+../verifier/test_outputs.py::test_values_close[scan_rnn] FAILED          [ 93%]
+../verifier/test_outputs.py::test_values_close[jit_mlp] FAILED           [100%]
+
+=================================== FAILURES ===================================
+______________________ test_shape_matches[grad_logistic] _______________________
+
+task = {'description': 'Compute gradient of logistic loss.', 'id': 'grad_logistic', 'input': 'data/logistic.npz', 'output': 'grad_logistic.npy'}
+
+    @pytest.mark.parametrize("task", TASKS, ids=lambda t: t["id"])
+    def test_shape_matches(task):
+        """The output array has the same shape as the reference answer."""
+        out = np.load(output_path(task["output"]))
+        ans = np.load(answer_path(task["output"]))
+>       assert out.shape == ans.shape, (
+            f"Shape mismatch for {task['id']}: output {out.shape}, answer {ans.shape}")
+E       AssertionError: Shape mismatch for grad_logistic: output (), answer (4,)
+E       assert () == (4,)
+E         
+E         Right contains one more item: 4
+E         
+E         Full diff:
+E         + ()
+E         - (
+E         -     4,
+E         - )
+
+/verifier/test_outputs.py:42: AssertionError
+_______________________ test_values_close[grad_logistic] _______________________
+
+task = {'description': 'Compute gradient of logistic loss.', 'id': 'grad_logistic', 'input': 'data/logistic.npz', 'output': 'grad_logistic.npy'}
+
+    @pytest.mark.parametrize("task", TASKS, ids=lambda t: t["id"])
+    def test_values_close(task):
+        """The output equals the reference within the official tolerance."""
+        out = np.load(output_path(task["output"]))
+        ans = np.load(answer_path(task["output"]))
+>       assert np.allclose(out, ans, rtol=1e-5, atol=1e-6), (
+            f"Numerical mismatch in task {task['id']}")
+E       AssertionError: Numerical mismatch in task grad_logistic
+E       assert False
+E        +  where False = <function allclose at 0x7fb3abdc1330>(array(3.078735, dtype=float32), array([ 0.11240426, -0.10001726,  0.07162964, -0.05604998], dtype=float32), rtol=1e-05, atol=1e-06)
+E        +    where <function allclose at 0x7fb3abdc1330> = np.allclose
+
+/verifier/test_outputs.py:51: AssertionError
+_________________________ test_values_close[scan_rnn] __________________________
+
+task = {'description': 'Implement RNN forward pass using scan.', 'id': 'scan_rnn', 'input': 'data/seq.npz', 'output': 'scan_rnn.npy'}
+
+    @pytest.mark.parametrize("task", TASKS, ids=lambda t: t["id"])
+    def test_values_close(task):
+        """The output equals the reference within the official tolerance."""
+        out = np.load(output_path(task["output"]))
+        ans = np.load(answer_path(task["output"]))
+>       assert np.allclose(out, ans, rtol=1e-5, atol=1e-6), (
+            f"Numerical mismatch in task {task['id']}")
+E       AssertionError: Numerical mismatch in task scan_rnn
+E       assert False
+E        +  where False = <function allclose at 0x7fb3abdc1330>(array([[-0.23037538,  0.18334961, -0.12748951],\n       [-0.15040152,  0.21358176, -0.04881809],\n       [ 0.03719312,  0.38871554,  0.03757339],\n       [-0.21184602,  0.16900638, -0.16189124],\n       [-0.44301695,  0.18075086, -0.1937376 ],\n       [ 0.14163178,  0.30030054, -0.02481196],\n       [ 0.26390889,  0.17739561,  0.00884633],\n       [ 0.16434091,  0.16079667, -0.00534825],\n       [ 0.04639954,  0.25600502,  0.04139073],\n       [ 0.14839818,  0.25790405,  0.14379391],\n       [ 0.12263589,  0.11348492, -0.03900531],\n       [-0.27522159,  0.18111001, -0.16076015],\n       [-0.08593646,  0.31478974,  0.01349276],\n       [-0.02661705,  0.32880354,  0.04736613],\n       [-0.11294948,  0.27031046, -0.14747845]]), array([[ 0.02227813,  0.23903336, -0.06972826],\n       [-0.06156877,  0.02670798,  0.19132422],\n       [-0.10677335,  0.33601922,  0.00593391],\n       [ 0.06878959,  0.22799061, -0.08124287],\n       [-0.07474226,  0.1141666 ,  0.05781045],\n       [ 0.04067588,  0.33232263, -0.07879423],\n       [ 0.18960792,  0.23774767, -0.08200723],\n       [ 0.16905037,  0.22852509, -0.08887285],\n       [-0.02073633,  0.17982349,  0.07021419],\n       [-0.06473007, -0.09923299,  0.3611631 ],\n       [ 0.23464085,  0.09205001, -0.0103507 ],\n       [ 0.03995526,  0.28869665, -0.1495286 ],\n       [-0.15779282,  0.12896548,  0.18940124],\n       [-0.12126   ,  0.11655682,  0.20249192],\n       [ 0.07264529,  0.46141875, -0.27692565]], dtype=float32), rtol=1e-05, atol=1e-06)
+E        +    where <function allclose at 0x7fb3abdc1330> = np.allclose
+
+/verifier/test_outputs.py:51: AssertionError
+__________________________ test_values_close[jit_mlp] __________________________
+
+task = {'description': 'Implement and JIT compile a 2-layer MLP.', 'id': 'jit_mlp', 'input': 'data/mlp.npz', 'output': 'jit_mlp.npy'}
+
+    @pytest.mark.parametrize("task", TASKS, ids=lambda t: t["id"])
+    def test_values_close(task):
+        """The output equals the reference within the official tolerance."""
+        out = np.load(output_path(task["output"]))
+        ans = np.load(answer_path(task["output"]))
+>       assert np.allclose(out, ans, rtol=1e-5, atol=1e-6), (
+            f"Numerical mismatch in task {task['id']}")
+E       AssertionError: Numerical mismatch in task jit_mlp
+E       assert False
+E        +  where False = <function allclose at 0x7fb3abdc1330>(array([[-0.00904498, -0.0122278 ],\n       [ 0.01657552, -0.04109444],\n       [ 0.09479758, -0.04210801],\n       [ 0.02145964, -0.0410281 ],\n       [ 0.0278675 ,  0.05739611],\n       [-0.0484144 ,  0.05327639],\n       [-0.02728485,  0.03144067],\n       [-0.01597631, -0.00496577]], dtype=float32), array([[-0.0513665 ,  0.05811364],\n       [-0.04591793,  0.03966586],\n       [-0.07444491,  0.02187082],\n       [-0.04690513,  0.02958641],\n       [-0.06997631,  0.1072258 ],\n       [-0.09311429,  0.0630042 ],\n       [-0.05988615,  0.04832265],\n       [-0.06672809,  0.03961332]], dtype=float32), rtol=1e-05, atol=1e-06)
+E        +    where <function allclose at 0x7fb3abdc1330> = np.allclose
+
+/verifier/test_outputs.py:51: AssertionError
+==================================== PASSES ====================================
+----------------- generated xml file: /logs/verifier/junit.xml -----------------
+=========================== short test summary info ============================
+PASSED ../verifier/test_outputs.py::test_output_exists[basic_reduce]
+PASSED ../verifier/test_outputs.py::test_output_exists[map_square]
+PASSED ../verifier/test_outputs.py::test_output_exists[grad_logistic]
+PASSED ../verifier/test_outputs.py::test_output_exists[scan_rnn]
+PASSED ../verifier/test_outputs.py::test_output_exists[jit_mlp]
+PASSED ../verifier/test_outputs.py::test_shape_matches[basic_reduce]
+PASSED ../verifier/test_outputs.py::test_shape_matches[map_square]
+PASSED ../verifier/test_outputs.py::test_shape_matches[scan_rnn]
+PASSED ../verifier/test_outputs.py::test_shape_matches[jit_mlp]
+PASSED ../verifier/test_outputs.py::test_values_close[basic_reduce]
+PASSED ../verifier/test_outputs.py::test_values_close[map_square]
+FAILED ../verifier/test_outputs.py::test_shape_matches[grad_logistic] - Asser...
+FAILED ../verifier/test_outputs.py::test_values_close[grad_logistic] - Assert...
+FAILED ../verifier/test_outputs.py::test_values_close[scan_rnn] - AssertionEr...
+FAILED ../verifier/test_outputs.py::test_values_close[jit_mlp] - AssertionErr...
+========================= 4 failed, 11 passed in 0.34s =========================
+TOTAL: 50.00 / 100.00
+  -4.00  test_shape_matches[grad_logistic]  [failed]  AssertionError: Shape mismatch for grad_logistic: output (), answer (4,)
+assert () == (4,)
+  
+  Right contains one more item: 4
+  
+  Full diff:
+  + ()
+  - (
+  -     4,
+  - )
+  -15.00  test_values_close[grad_logistic]  [failed]  AssertionError: Numerical mismatch in task grad_logistic
+assert False
+ +  where False = <function allclose at 0x7fb3abdc1330>(array(3.078735, dtype=float32), array([ 0.11240426, -0.10001726,  0.07162964, -0.05604998], dtype=float32), rtol=1e-05, atol=1e-06)
+ +    where <function allclose at 0x7fb3ab
+  -16.00  test_values_close[scan_rnn]  [failed]  AssertionError: Numerical mismatch in task scan_rnn
+assert False
+ +  where False = <function allclose at 0x7fb3abdc1330>(array([[-0.23037538,  0.18334961, -0.12748951],\n       [-0.15040152,  0.21358176, -0.04881809],\n       [ 0.03719312,  0.38871554,  0.03757339],\n       [-0.21184602,  0.16900638
+  -15.00  test_values_close[jit_mlp]  [failed]  AssertionError: Numerical mismatch in task jit_mlp
+assert False
+ +  where False = <function allclose at 0x7fb3abdc1330>(array([[-0.00904498, -0.0122278 ],\n       [ 0.01657552, -0.04109444],\n       [ 0.09479758, -0.04210801],\n       [ 0.02145964, -0.0410281 ],\n       [ 0.0278675 ,  0.05739611],\n
+
+
+--- STDERR ---
+Downloading pygments (1.2MiB)
+Downloading numpy (15.6MiB)
+ Downloading pygments
+ Downloading numpy
+Installed 6 packages in 42ms
+

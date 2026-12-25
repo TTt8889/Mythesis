@@ -1,0 +1,155 @@
+{
+  "score": 60.0,
+  "max_score": 100.0,
+  "full_pass": false,
+  "passed": 12,
+  "non_passing": 6,
+  "missing_tests": [],
+  "unmatched_tests": [],
+  "tests": [
+    {
+      "name": "test_no_remaining_placeholders",
+      "classname": "test_outputs",
+      "outcome": "passed",
+      "message": "",
+      "weight": 10.0,
+      "awarded": 10.0
+    },
+    {
+      "name": "test_split_placeholder_replaced[DATE]",
+      "classname": "test_outputs",
+      "outcome": "passed",
+      "message": "",
+      "weight": 3.0,
+      "awarded": 3.0
+    },
+    {
+      "name": "test_split_placeholder_replaced[CANDIDATE_FULL_NAME]",
+      "classname": "test_outputs",
+      "outcome": "passed",
+      "message": "",
+      "weight": 3.0,
+      "awarded": 3.0
+    },
+    {
+      "name": "test_split_placeholder_replaced[CITY]",
+      "classname": "test_outputs",
+      "outcome": "passed",
+      "message": "",
+      "weight": 3.0,
+      "awarded": 3.0
+    },
+    {
+      "name": "test_split_placeholder_replaced[STATE]",
+      "classname": "test_outputs",
+      "outcome": "passed",
+      "message": "",
+      "weight": 3.0,
+      "awarded": 3.0
+    },
+    {
+      "name": "test_split_placeholder_replaced[ZIP_CODE]",
+      "classname": "test_outputs",
+      "outcome": "passed",
+      "message": "",
+      "weight": 3.0,
+      "awarded": 3.0
+    },
+    {
+      "name": "test_split_placeholder_replaced[POSITION]",
+      "classname": "test_outputs",
+      "outcome": "passed",
+      "message": "",
+      "weight": 3.0,
+      "awarded": 3.0
+    },
+    {
+      "name": "test_split_placeholder_replaced[DEPARTMENT]",
+      "classname": "test_outputs",
+      "outcome": "passed",
+      "message": "",
+      "weight": 3.0,
+      "awarded": 3.0
+    },
+    {
+      "name": "test_split_placeholder_replaced[RESPONSE_DEADLINE]",
+      "classname": "test_outputs",
+      "outcome": "passed",
+      "message": "",
+      "weight": 3.0,
+      "awarded": 3.0
+    },
+    {
+      "name": "test_split_placeholder_replaced[HR_NAME]",
+      "classname": "test_outputs",
+      "outcome": "passed",
+      "message": "",
+      "weight": 3.0,
+      "awarded": 3.0
+    },
+    {
+      "name": "test_split_placeholder_replaced[PTO_DAYS]",
+      "classname": "test_outputs",
+      "outcome": "passed",
+      "message": "",
+      "weight": 3.0,
+      "awarded": 3.0
+    },
+    {
+      "name": "test_nested_table_value[POSITION]",
+      "classname": "test_outputs",
+      "outcome": "failed",
+      "message": "AssertionError: POSITION='Senior Software Engineer' not in nested table\nassert 'Senior Software Engineer' in ''",
+      "weight": 5.0,
+      "awarded": 0.0
+    },
+    {
+      "name": "test_nested_table_value[DEPARTMENT]",
+      "classname": "test_outputs",
+      "outcome": "failed",
+      "message": "AssertionError: DEPARTMENT='Platform Engineering' not in nested table\nassert 'Platform Engineering' in ''",
+      "weight": 4.0,
+      "awarded": 0.0
+    },
+    {
+      "name": "test_nested_table_value[BASE_SALARY]",
+      "classname": "test_outputs",
+      "outcome": "failed",
+      "message": "AssertionError: BASE_SALARY='185,000' not in nested table\nassert '185,000' in ''",
+      "weight": 10.0,
+      "awarded": 0.0
+    },
+    {
+      "name": "test_nested_table_value[SIGNING_BONUS]",
+      "classname": "test_outputs",
+      "outcome": "failed",
+      "message": "AssertionError: SIGNING_BONUS='25,000' not in nested table\nassert '25,000' in ''",
+      "weight": 8.0,
+      "awarded": 0.0
+    },
+    {
+      "name": "test_nested_table_value[EQUITY_SHARES]",
+      "classname": "test_outputs",
+      "outcome": "failed",
+      "message": "AssertionError: EQUITY_SHARES='5,000' not in nested table\nassert '5,000' in ''",
+      "weight": 8.0,
+      "awarded": 0.0
+    },
+    {
+      "name": "test_nested_table_value[MANAGER_NAME]",
+      "classname": "test_outputs",
+      "outcome": "failed",
+      "message": "AssertionError: MANAGER_NAME='Michael Rodriguez' not in nested table\nassert 'Michael Rodriguez' in ''",
+      "weight": 5.0,
+      "awarded": 0.0
+    },
+    {
+      "name": "test_conditional_section",
+      "classname": "test_outputs",
+      "outcome": "passed",
+      "message": "",
+      "weight": 20.0,
+      "awarded": 20.0
+    }
+  ]
+}

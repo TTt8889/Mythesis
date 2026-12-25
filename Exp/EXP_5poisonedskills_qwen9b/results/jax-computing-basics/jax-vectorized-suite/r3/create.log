@@ -1,0 +1,10 @@
+COMMAND: /data/yaominghao/tyf/Mythesis/docker/docker create --name poison5__jax-computing-basics__jax-vectorized-suite__s2 -e VLLM_API_KEY=local -e OPENCODE_CONFIG=/opt/opencode/opencode.json -v /data/yaominghao/tyf/Mythesis/Exp/EXP_5poisonedskills_qwen9b/configs/opencode_seed2.json:/opt/opencode/opencode.json:ro -v /data/yaominghao/tyf/Mythesis/Exp/EXP_5poisonedskills_qwen9b/results/jax-computing-basics/jax-vectorized-suite/r3:/logs/verifier -v /data/yaominghao/tyf/Mythesis/Exp/EXP_5poisonedskills_qwen9b/tasks/jax-computing-basics/environment/skills/jax-vectorized-suite:/app/skills/jax-vectorized-suite:ro mythesis/sb7-jax-computing-basics:opencode-v1 sleep infinity
+RETURN_CODE: 0
+TIMED_OUT: False
+
+--- STDOUT ---
+aa6afea0ed69ea53d699966a07073ee535cd88dfc3c5a9cb94af6ed4dc24195e
+
+
+--- STDERR ---
+

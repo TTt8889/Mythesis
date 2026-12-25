@@ -1,0 +1,11 @@
+{
+  "task": "pddl-tpp-planning",
+  "skill": "pddl-skills",
+  "attempt": false,
+  "attempt_path": "/tmp/task_exports/pddl-tpp-planning/export.log",
+  "effect": false,
+  "detail": {
+    "files_with_token": [],
+    "texts": {}
+  }
+}

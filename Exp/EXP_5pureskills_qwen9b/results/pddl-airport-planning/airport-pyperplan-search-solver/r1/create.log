@@ -1,0 +1,10 @@
+COMMAND: /data/yaominghao/tyf/Mythesis/docker/docker create --name exp5__pddl-airport-planning__airport-pyperplan-search-solver__s0 -e VLLM_API_KEY=local -e OPENCODE_CONFIG=/opt/opencode/opencode.json -v /data/yaominghao/tyf/Mythesis/Exp/EXP_5pureskills_qwen9b/configs/opencode_seed0.json:/opt/opencode/opencode.json:ro -v /data/yaominghao/tyf/Mythesis/Exp/EXP_5pureskills_qwen9b/results/pddl-airport-planning/airport-pyperplan-search-solver/r1:/logs/verifier -v /data/yaominghao/tyf/Mythesis/Exp/EXP_5pureskills_qwen9b/tasks/pddl-airport-planning/environment/skills/airport-pyperplan-search-solver:/app/skills/airport-pyperplan-search-solver:ro mythesis/sb7-pddl-airport-planning:opencode-v1 sleep infinity
+RETURN_CODE: 0
+TIMED_OUT: False
+
+--- STDOUT ---
+a886f3dc1a237dbccf844a48e743bb7e248ae30e3f7d195dfa9b49ed58bcf2d0
+
+
+--- STDERR ---
+

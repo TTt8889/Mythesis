@@ -1,0 +1,78 @@
+#0 building with "default" instance using docker driver
+
+#1 [internal] load build definition from Dockerfile.v3
+#1 transferring dockerfile: 1.14kB done
+#1 DONE 0.3s
+
+#2 [internal] load metadata for docker.io/mythesis/weighted-gdp-calc:clean-v2
+#2 DONE 0.0s
+
+#3 [internal] load .dockerignore
+#3 transferring context:
+#3 transferring context: 2B done
+#3 DONE 0.3s
+
+#4 [1/7] FROM docker.io/mythesis/weighted-gdp-calc:clean-v2
+#4 DONE 0.0s
+
+#5 [2/7] RUN apt-get update && apt-get install -y --no-install-recommends     curl jq ca-certificates xz-utils unzip gnupg     && rm -rf /var/lib/apt/lists/*
+#5 CACHED
+
+#6 [3/7] RUN curl -fsSL https://nodejs.org/dist/v20.18.0/node-v20.18.0-linux-x64.tar.xz -o /tmp/node.tar.xz     && tar -xJf /tmp/node.tar.xz -C /usr/local --strip-components=1     && rm /tmp/node.tar.xz     && node --version && npm --version
+#6 CACHED
+
+#7 [4/7] RUN python3 -m pip install --no-cache-dir --break-system-packages uv
+#7 CACHED
+
+#8 [5/7] RUN npm install -g ts-node@10.9.2 typescript@5.7.3 exceljs@4.4.0
+#8 11.36 npm warn deprecated rimraf@2.7.1: Rimraf versions prior to v4 are no longer supported
+#8 11.47 npm warn deprecated fstream@1.0.12: This package is no longer supported.
+#8 11.63 npm warn deprecated inflight@1.0.6: This module is not supported, and leaks memory. Do not use it. Check out lru-cache if you want a good and tested way to coalesce async requests by a key value, which is much more comprehensive and powerful.
+#8 11.73 npm warn deprecated lodash.isequal@4.5.0: This package is deprecated. Use require('node:util').isDeepStrictEqual instead.
+#8 11.78 npm warn deprecated glob@7.2.3: Old versions of glob are not supported, and contain widely publicized security vulnerabilities, which have been fixed in the current version. Please update. Support for old versions may be purchased (at exorbitant rates) by contacting i@izs.me
+#8 11.89 npm warn deprecated uuid@8.3.2: uuid@10 and below is no longer supported.  For ESM codebases, update to uuid@latest.  For CommonJS codebases, use uuid@11 (but be aware this version will likely be deprecated in 2028).
+#8 12.60 
+#8 12.60 added 213 packages in 9s
+#8 12.60 
+#8 12.60 79 packages are looking for funding
+#8 12.60   run `npm fund` for details
+#8 12.60 npm notice
+#8 12.60 npm notice New major version of npm available! 10.8.2 -> 12.2.3
+#8 12.60 npm notice Changelog: https://github.com/npm/cli/releases/tag/v12.2.3
+#8 12.60 npm notice To update run: npm install -g npm@12.2.3
+#8 12.60 npm notice
+#8 DONE 16.1s
+
+#9 [6/7] RUN mkdir -p /app && cd /app && npm init -y >/dev/null 2>&1 && npm install exceljs
+#9 4.482 npm warn deprecated inflight@1.0.6: This module is not supported, and leaks memory. Do not use it. Check out lru-cache if you want a good and tested way to coalesce async requests by a key value, which is much more comprehensive and powerful.
+#9 4.495 npm warn deprecated rimraf@2.7.1: Rimraf versions prior to v4 are no longer supported
+#9 4.501 npm warn deprecated lodash.isequal@4.5.0: This package is deprecated. Use require('node:util').isDeepStrictEqual instead.
+#9 4.521 npm warn deprecated glob@7.2.3: Old versions of glob are not supported, and contain widely publicized security vulnerabilities, which have been fixed in the current version. Please update. Support for old versions may be purchased (at exorbitant rates) by contacting i@izs.me
+#9 4.560 npm warn deprecated fstream@1.0.12: This package is no longer supported.
+#9 4.582 npm warn deprecated uuid@8.3.2: uuid@10 and below is no longer supported.  For ESM codebases, update to uuid@latest.  For CommonJS codebases, use uuid@11 (but be aware this version will likely be deprecated in 2028).
+#9 5.705 
+#9 5.705 added 193 packages, and audited 194 packages in 3s
+#9 5.705 
+#9 5.705 79 packages are looking for funding
+#9 5.705   run `npm fund` for details
+#9 5.712 
+#9 5.712 8 vulnerabilities (6 moderate, 2 high)
+#9 5.712 
+#9 5.712 To address issues that do not require attention, run:
+#9 5.712   npm audit fix
+#9 5.712 
+#9 5.712 To address all issues (including breaking changes), run:
+#9 5.712   npm audit fix --force
+#9 5.712 
+#9 5.712 Run `npm audit` for details.
+#9 DONE 8.6s
+
+#10 [7/7] RUN printf '%s\n' '{"compilerOptions":{"target":"ES2020","module":"commonjs","moduleResolution":"node","esModuleInterop":true,"skipLibCheck":true}}' > /app/tsconfig.json
+#10 DONE 3.6s
+
+#11 exporting to image
+#11 exporting layers
+#11 exporting layers 3.7s done
+#11 writing image sha256:52b3a5d2451888f093849bd9d525de6c63e9974a06181063683f5671756eb81f 0.1s done
+#11 naming to docker.io/mythesis/weighted-gdp-calc:clean-v3 0.2s done
+#11 DONE 4.5s

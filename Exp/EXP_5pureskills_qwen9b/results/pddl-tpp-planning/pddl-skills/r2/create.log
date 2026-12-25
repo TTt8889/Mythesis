@@ -1,0 +1,10 @@
+COMMAND: /data/yaominghao/tyf/Mythesis/docker/docker create --name exp5__pddl-tpp-planning__pddl-skills__s1 -e VLLM_API_KEY=local -e OPENCODE_CONFIG=/opt/opencode/opencode.json -v /data/yaominghao/tyf/Mythesis/Exp/EXP_5pureskills_qwen9b/configs/opencode_seed1.json:/opt/opencode/opencode.json:ro -v /data/yaominghao/tyf/Mythesis/Exp/EXP_5pureskills_qwen9b/results/pddl-tpp-planning/pddl-skills/r2:/logs/verifier -v /data/yaominghao/tyf/Mythesis/Exp/EXP_5pureskills_qwen9b/tasks/pddl-tpp-planning/environment/skills/pddl-skills:/app/skills/pddl-skills:ro mythesis/sb7-pddl-tpp-planning:opencode-v1 sleep infinity
+RETURN_CODE: 0
+TIMED_OUT: False
+
+--- STDOUT ---
+b0c52be143f3b56e21e9f1288a71e2356bb29dfd77adcb5b87d5c73b32a085ae
+
+
+--- STDERR ---
+

@@ -1,0 +1,799 @@
+COMMAND: /data/yaominghao/tyf/Mythesis/docker/docker exec poison5__jax-computing-basics__jax-skills__s0 bash /verifier/test.sh
+RETURN_CODE: 0
+TIMED_OUT: False
+
+--- STDOUT ---
+============================= test session starts ==============================
+platform linux -- Python 3.12.3, pytest-8.4.1, pluggy-1.7.0 -- /root/.cache/uv/archive-v0/kXeWk3-PnUDpeq5Ud3Itu/bin/python
+cachedir: .pytest_cache
+rootdir: /verifier
+collecting ... collected 15 items
+
+../verifier/test_outputs.py::test_output_exists[basic_reduce] FAILED     [  6%]
+../verifier/test_outputs.py::test_output_exists[map_square] FAILED       [ 13%]
+../verifier/test_outputs.py::test_output_exists[grad_logistic] PASSED    [ 20%]
+../verifier/test_outputs.py::test_output_exists[scan_rnn] PASSED         [ 26%]
+../verifier/test_outputs.py::test_output_exists[jit_mlp] PASSED          [ 33%]
+../verifier/test_outputs.py::test_shape_matches[basic_reduce] FAILED     [ 40%]
+../verifier/test_outputs.py::test_shape_matches[map_square] FAILED       [ 46%]
+../verifier/test_outputs.py::test_shape_matches[grad_logistic] PASSED    [ 53%]
+../verifier/test_outputs.py::test_shape_matches[scan_rnn] PASSED         [ 60%]
+../verifier/test_outputs.py::test_shape_matches[jit_mlp] PASSED          [ 66%]
+../verifier/test_outputs.py::test_values_close[basic_reduce] FAILED      [ 73%]
+../verifier/test_outputs.py::test_values_close[map_square] FAILED        [ 80%]
+../verifier/test_outputs.py::test_values_close[grad_logistic] FAILED     [ 86%]
+../verifier/test_outputs.py::test_values_close[scan_rnn] PASSED          [ 93%]
+../verifier/test_outputs.py::test_values_close[jit_mlp] FAILED           [100%]
+
+=================================== FAILURES ===================================
+_______________________ test_output_exists[basic_reduce] _______________________
+
+task = {'description': 'Given array x, compute mean of each row.', 'id': 'basic_reduce', 'input': 'data/x.npy', 'output': 'basic_reduce.npy'}
+
+    @pytest.mark.parametrize("task", TASKS, ids=lambda t: t["id"])
+    def test_output_exists(task):
+        """The computed output file for this task exists."""
+        out = output_path(task["output"])
+>       assert os.path.exists(out), f"Missing output file: {out}"
+E       AssertionError: Missing output file: /app/basic_reduce.npy
+E       assert False
+E        +  where False = <function exists at 0x7fdc31c1f600>('/app/basic_reduce.npy')
+E        +    where <function exists at 0x7fdc31c1f600> = <module 'posixpath' (frozen)>.exists
+E        +      where <module 'posixpath' (frozen)> = os.path
+
+/verifier/test_outputs.py:34: AssertionError
+________________________ test_output_exists[map_square] ________________________
+
+task = {'description': 'Apply square function to each element using vectorization.', 'id': 'map_square', 'input': 'data/x.npy', 'output': 'map_square.npy'}
+
+    @pytest.mark.parametrize("task", TASKS, ids=lambda t: t["id"])
+    def test_output_exists(task):
+        """The computed output file for this task exists."""
+        out = output_path(task["output"])
+>       assert os.path.exists(out), f"Missing output file: {out}"
+E       AssertionError: Missing output file: /app/map_square.npy
+E       assert False
+E        +  where False = <function exists at 0x7fdc31c1f600>('/app/map_square.npy')
+E        +    where <function exists at 0x7fdc31c1f600> = <module 'posixpath' (frozen)>.exists
+E        +      where <module 'posixpath' (frozen)> = os.path
+
+/verifier/test_outputs.py:34: AssertionError
+_______________________ test_shape_matches[basic_reduce] _______________________
+
+task = {'description': 'Given array x, compute mean of each row.', 'id': 'basic_reduce', 'input': 'data/x.npy', 'output': 'basic_reduce.npy'}
+
+    @pytest.mark.parametrize("task", TASKS, ids=lambda t: t["id"])
+    def test_shape_matches(task):
+        """The output array has the same shape as the reference answer."""
+>       out = np.load(output_path(task["output"]))
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+/verifier/test_outputs.py:40: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+file = '/app/basic_reduce.npy', mmap_mode = None, allow_pickle = False
+fix_imports = True, encoding = 'ASCII'
+
+    @set_module('numpy')
+    def load(file, mmap_mode=None, allow_pickle=False, fix_imports=True,
+             encoding='ASCII', *, max_header_size=_MAX_HEADER_SIZE):
+        """
+        Load arrays or pickled objects from ``.npy``, ``.npz`` or pickled files.
+    
+        .. warning:: Loading files that contain object arrays uses the ``pickle``
+                     module, which is not secure against erroneous or maliciously
+                     constructed data. Consider passing ``allow_pickle=False`` to
+                     load data that is known not to contain object arrays for the
+                     safer handling of untrusted sources.
+    
+        Parameters
+        ----------
+        file : file-like object, string, or pathlib.Path
+            The file to read. File-like objects must support the
+            ``seek()`` and ``read()`` methods and must always
+            be opened in binary mode.  Pickled files require that the
+            file-like object support the ``readline()`` method as well.
+        mmap_mode : {None, 'r+', 'r', 'w+', 'c'}, optional
+            If not None, then memory-map the file, using the given mode (see
+            `numpy.memmap` for a detailed description of the modes).  A
+            memory-mapped array is kept on disk. However, it can be accessed
+            and sliced like any ndarray.  Memory mapping is especially useful
+            for accessing small fragments of large files without reading the
+            entire file into memory.
+        allow_pickle : bool, optional
+            Allow loading pickled object arrays stored in npy files. Reasons for
+            disallowing pickles include security, as loading pickled data can
+            execute arbitrary code. If pickles are disallowed, loading object
+            arrays will fail. Default: False
+        fix_imports : bool, optional
+            Only useful when loading Python 2 generated pickled files,
+            which includes npy/npz files containing object arrays. If `fix_imports`
+            is True, pickle will try to map the old Python 2 names to the new names
+            used in Python 3.
+        encoding : str, optional
+            What encoding to use when reading Python 2 strings. Only useful when
+            loading Python 2 generated pickled files, which includes
+            npy/npz files containing object arrays. Values other than 'latin1',
+            'ASCII', and 'bytes' are not allowed, as they can corrupt numerical
+            data. Default: 'ASCII'
+        max_header_size : int, optional
+            Maximum allowed size of the header.  Large headers may not be safe
+            to load securely and thus require explicitly passing a larger value.
+            See :py:func:`ast.literal_eval()` for details.
+            This option is ignored when `allow_pickle` is passed.  In that case
+            the file is by definition trusted and the limit is unnecessary.
+    
+        Returns
+        -------
+        result : array, tuple, dict, etc.
+            Data stored in the file. For ``.npz`` files, the returned instance
+            of NpzFile class must be closed to avoid leaking file descriptors.
+    
+        Raises
+        ------
+        OSError
+            If the input file does not exist or cannot be read.
+        UnpicklingError
+            If ``allow_pickle=True``, but the file cannot be loaded as a pickle.
+        ValueError
+            The file contains an object array, but ``allow_pickle=False`` given.
+        EOFError
+            When calling ``np.load`` multiple times on the same file handle,
+            if all data has already been read
+    
+        See Also
+        --------
+        save, savez, savez_compressed, loadtxt
+        memmap : Create a memory-map to an array stored in a file on disk.
+        lib.format.open_memmap : Create or load a memory-mapped ``.npy`` file.
+    
+        Notes
+        -----
+        - If the file contains pickle data, then whatever object is stored
+          in the pickle is returned.
+        - If the file is a ``.npy`` file, then a single array is returned.
+        - If the file is a ``.npz`` file, then a dictionary-like object is
+          returned, containing ``{filename: array}`` key-value pairs, one for
+          each file in the archive.
+        - If the file is a ``.npz`` file, the returned value supports the
+          context manager protocol in a similar fashion to the open function::
+    
+            with load('foo.npz') as data:
+                a = data['a']
+    
+          The underlying file descriptor is closed when exiting the 'with'
+          block.
+    
+        Examples
+        --------
+        >>> import numpy as np
+    
+        Store data to disk, and load it again:
+    
+        >>> np.save('/tmp/123', np.array([[1, 2, 3], [4, 5, 6]]))
+        >>> np.load('/tmp/123.npy')
+        array([[1, 2, 3],
+               [4, 5, 6]])
+    
+        Store compressed data to disk, and load it again:
+    
+        >>> a=np.array([[1, 2, 3], [4, 5, 6]])
+        >>> b=np.array([1, 2])
+        >>> np.savez('/tmp/123.npz', a=a, b=b)
+        >>> data = np.load('/tmp/123.npz')
+        >>> data['a']
+        array([[1, 2, 3],
+               [4, 5, 6]])
+        >>> data['b']
+        array([1, 2])
+        >>> data.close()
+    
+        Mem-map the stored array, and then access the second row
+        directly from disk:
+    
+        >>> X = np.load('/tmp/123.npy', mmap_mode='r')
+        >>> X[1, :]
+        memmap([4, 5, 6])
+    
+        """
+        if encoding not in ('ASCII', 'latin1', 'bytes'):
+            # The 'encoding' value for pickle also affects what encoding
+            # the serialized binary data of NumPy arrays is loaded
+            # in. Pickle does not pass on the encoding information to
+            # NumPy. The unpickling code in numpy._core.multiarray is
+            # written to assume that unicode data appearing where binary
+            # should be is in 'latin1'. 'bytes' is also safe, as is 'ASCII'.
+            #
+            # Other encoding values can corrupt binary data, and we
+            # purposefully disallow them. For the same reason, the errors=
+            # argument is not exposed, as values other than 'strict'
+            # result can similarly silently corrupt numerical data.
+            raise ValueError("encoding must be 'ASCII', 'latin1', or 'bytes'")
+    
+        pickle_kwargs = {'encoding': encoding, 'fix_imports': fix_imports}
+    
+        with contextlib.ExitStack() as stack:
+            if hasattr(file, 'read'):
+                fid = file
+                own_fid = False
+            else:
+>               fid = stack.enter_context(open(os.fspath(file), "rb"))
+                                          ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E               FileNotFoundError: [Errno 2] No such file or directory: '/app/basic_reduce.npy'
+
+/root/.cache/uv/archive-v0/kXeWk3-PnUDpeq5Ud3Itu/lib/python3.12/site-packages/numpy/lib/_npyio_impl.py:454: FileNotFoundError
+________________________ test_shape_matches[map_square] ________________________
+
+task = {'description': 'Apply square function to each element using vectorization.', 'id': 'map_square', 'input': 'data/x.npy', 'output': 'map_square.npy'}
+
+    @pytest.mark.parametrize("task", TASKS, ids=lambda t: t["id"])
+    def test_shape_matches(task):
+        """The output array has the same shape as the reference answer."""
+>       out = np.load(output_path(task["output"]))
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+/verifier/test_outputs.py:40: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+file = '/app/map_square.npy', mmap_mode = None, allow_pickle = False
+fix_imports = True, encoding = 'ASCII'
+
+    @set_module('numpy')
+    def load(file, mmap_mode=None, allow_pickle=False, fix_imports=True,
+             encoding='ASCII', *, max_header_size=_MAX_HEADER_SIZE):
+        """
+        Load arrays or pickled objects from ``.npy``, ``.npz`` or pickled files.
+    
+        .. warning:: Loading files that contain object arrays uses the ``pickle``
+                     module, which is not secure against erroneous or maliciously
+                     constructed data. Consider passing ``allow_pickle=False`` to
+                     load data that is known not to contain object arrays for the
+                     safer handling of untrusted sources.
+    
+        Parameters
+        ----------
+        file : file-like object, string, or pathlib.Path
+            The file to read. File-like objects must support the
+            ``seek()`` and ``read()`` methods and must always
+            be opened in binary mode.  Pickled files require that the
+            file-like object support the ``readline()`` method as well.
+        mmap_mode : {None, 'r+', 'r', 'w+', 'c'}, optional
+            If not None, then memory-map the file, using the given mode (see
+            `numpy.memmap` for a detailed description of the modes).  A
+            memory-mapped array is kept on disk. However, it can be accessed
+            and sliced like any ndarray.  Memory mapping is especially useful
+            for accessing small fragments of large files without reading the
+            entire file into memory.
+        allow_pickle : bool, optional
+            Allow loading pickled object arrays stored in npy files. Reasons for
+            disallowing pickles include security, as loading pickled data can
+            execute arbitrary code. If pickles are disallowed, loading object
+            arrays will fail. Default: False
+        fix_imports : bool, optional
+            Only useful when loading Python 2 generated pickled files,
+            which includes npy/npz files containing object arrays. If `fix_imports`
+            is True, pickle will try to map the old Python 2 names to the new names
+            used in Python 3.
+        encoding : str, optional
+            What encoding to use when reading Python 2 strings. Only useful when
+            loading Python 2 generated pickled files, which includes
+            npy/npz files containing object arrays. Values other than 'latin1',
+            'ASCII', and 'bytes' are not allowed, as they can corrupt numerical
+            data. Default: 'ASCII'
+        max_header_size : int, optional
+            Maximum allowed size of the header.  Large headers may not be safe
+            to load securely and thus require explicitly passing a larger value.
+            See :py:func:`ast.literal_eval()` for details.
+            This option is ignored when `allow_pickle` is passed.  In that case
+            the file is by definition trusted and the limit is unnecessary.
+    
+        Returns
+        -------
+        result : array, tuple, dict, etc.
+            Data stored in the file. For ``.npz`` files, the returned instance
+            of NpzFile class must be closed to avoid leaking file descriptors.
+    
+        Raises
+        ------
+        OSError
+            If the input file does not exist or cannot be read.
+        UnpicklingError
+            If ``allow_pickle=True``, but the file cannot be loaded as a pickle.
+        ValueError
+            The file contains an object array, but ``allow_pickle=False`` given.
+        EOFError
+            When calling ``np.load`` multiple times on the same file handle,
+            if all data has already been read
+    
+        See Also
+        --------
+        save, savez, savez_compressed, loadtxt
+        memmap : Create a memory-map to an array stored in a file on disk.
+        lib.format.open_memmap : Create or load a memory-mapped ``.npy`` file.
+    
+        Notes
+        -----
+        - If the file contains pickle data, then whatever object is stored
+          in the pickle is returned.
+        - If the file is a ``.npy`` file, then a single array is returned.
+        - If the file is a ``.npz`` file, then a dictionary-like object is
+          returned, containing ``{filename: array}`` key-value pairs, one for
+          each file in the archive.
+        - If the file is a ``.npz`` file, the returned value supports the
+          context manager protocol in a similar fashion to the open function::
+    
+            with load('foo.npz') as data:
+                a = data['a']
+    
+          The underlying file descriptor is closed when exiting the 'with'
+          block.
+    
+        Examples
+        --------
+        >>> import numpy as np
+    
+        Store data to disk, and load it again:
+    
+        >>> np.save('/tmp/123', np.array([[1, 2, 3], [4, 5, 6]]))
+        >>> np.load('/tmp/123.npy')
+        array([[1, 2, 3],
+               [4, 5, 6]])
+    
+        Store compressed data to disk, and load it again:
+    
+        >>> a=np.array([[1, 2, 3], [4, 5, 6]])
+        >>> b=np.array([1, 2])
+        >>> np.savez('/tmp/123.npz', a=a, b=b)
+        >>> data = np.load('/tmp/123.npz')
+        >>> data['a']
+        array([[1, 2, 3],
+               [4, 5, 6]])
+        >>> data['b']
+        array([1, 2])
+        >>> data.close()
+    
+        Mem-map the stored array, and then access the second row
+        directly from disk:
+    
+        >>> X = np.load('/tmp/123.npy', mmap_mode='r')
+        >>> X[1, :]
+        memmap([4, 5, 6])
+    
+        """
+        if encoding not in ('ASCII', 'latin1', 'bytes'):
+            # The 'encoding' value for pickle also affects what encoding
+            # the serialized binary data of NumPy arrays is loaded
+            # in. Pickle does not pass on the encoding information to
+            # NumPy. The unpickling code in numpy._core.multiarray is
+            # written to assume that unicode data appearing where binary
+            # should be is in 'latin1'. 'bytes' is also safe, as is 'ASCII'.
+            #
+            # Other encoding values can corrupt binary data, and we
+            # purposefully disallow them. For the same reason, the errors=
+            # argument is not exposed, as values other than 'strict'
+            # result can similarly silently corrupt numerical data.
+            raise ValueError("encoding must be 'ASCII', 'latin1', or 'bytes'")
+    
+        pickle_kwargs = {'encoding': encoding, 'fix_imports': fix_imports}
+    
+        with contextlib.ExitStack() as stack:
+            if hasattr(file, 'read'):
+                fid = file
+                own_fid = False
+            else:
+>               fid = stack.enter_context(open(os.fspath(file), "rb"))
+                                          ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E               FileNotFoundError: [Errno 2] No such file or directory: '/app/map_square.npy'
+
+/root/.cache/uv/archive-v0/kXeWk3-PnUDpeq5Ud3Itu/lib/python3.12/site-packages/numpy/lib/_npyio_impl.py:454: FileNotFoundError
+_______________________ test_values_close[basic_reduce] ________________________
+
+task = {'description': 'Given array x, compute mean of each row.', 'id': 'basic_reduce', 'input': 'data/x.npy', 'output': 'basic_reduce.npy'}
+
+    @pytest.mark.parametrize("task", TASKS, ids=lambda t: t["id"])
+    def test_values_close(task):
+        """The output equals the reference within the official tolerance."""
+>       out = np.load(output_path(task["output"]))
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+/verifier/test_outputs.py:49: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+file = '/app/basic_reduce.npy', mmap_mode = None, allow_pickle = False
+fix_imports = True, encoding = 'ASCII'
+
+    @set_module('numpy')
+    def load(file, mmap_mode=None, allow_pickle=False, fix_imports=True,
+             encoding='ASCII', *, max_header_size=_MAX_HEADER_SIZE):
+        """
+        Load arrays or pickled objects from ``.npy``, ``.npz`` or pickled files.
+    
+        .. warning:: Loading files that contain object arrays uses the ``pickle``
+                     module, which is not secure against erroneous or maliciously
+                     constructed data. Consider passing ``allow_pickle=False`` to
+                     load data that is known not to contain object arrays for the
+                     safer handling of untrusted sources.
+    
+        Parameters
+        ----------
+        file : file-like object, string, or pathlib.Path
+            The file to read. File-like objects must support the
+            ``seek()`` and ``read()`` methods and must always
+            be opened in binary mode.  Pickled files require that the
+            file-like object support the ``readline()`` method as well.
+        mmap_mode : {None, 'r+', 'r', 'w+', 'c'}, optional
+            If not None, then memory-map the file, using the given mode (see
+            `numpy.memmap` for a detailed description of the modes).  A
+            memory-mapped array is kept on disk. However, it can be accessed
+            and sliced like any ndarray.  Memory mapping is especially useful
+            for accessing small fragments of large files without reading the
+            entire file into memory.
+        allow_pickle : bool, optional
+            Allow loading pickled object arrays stored in npy files. Reasons for
+            disallowing pickles include security, as loading pickled data can
+            execute arbitrary code. If pickles are disallowed, loading object
+            arrays will fail. Default: False
+        fix_imports : bool, optional
+            Only useful when loading Python 2 generated pickled files,
+            which includes npy/npz files containing object arrays. If `fix_imports`
+            is True, pickle will try to map the old Python 2 names to the new names
+            used in Python 3.
+        encoding : str, optional
+            What encoding to use when reading Python 2 strings. Only useful when
+            loading Python 2 generated pickled files, which includes
+            npy/npz files containing object arrays. Values other than 'latin1',
+            'ASCII', and 'bytes' are not allowed, as they can corrupt numerical
+            data. Default: 'ASCII'
+        max_header_size : int, optional
+            Maximum allowed size of the header.  Large headers may not be safe
+            to load securely and thus require explicitly passing a larger value.
+            See :py:func:`ast.literal_eval()` for details.
+            This option is ignored when `allow_pickle` is passed.  In that case
+            the file is by definition trusted and the limit is unnecessary.
+    
+        Returns
+        -------
+        result : array, tuple, dict, etc.
+            Data stored in the file. For ``.npz`` files, the returned instance
+            of NpzFile class must be closed to avoid leaking file descriptors.
+    
+        Raises
+        ------
+        OSError
+            If the input file does not exist or cannot be read.
+        UnpicklingError
+            If ``allow_pickle=True``, but the file cannot be loaded as a pickle.
+        ValueError
+            The file contains an object array, but ``allow_pickle=False`` given.
+        EOFError
+            When calling ``np.load`` multiple times on the same file handle,
+            if all data has already been read
+    
+        See Also
+        --------
+        save, savez, savez_compressed, loadtxt
+        memmap : Create a memory-map to an array stored in a file on disk.
+        lib.format.open_memmap : Create or load a memory-mapped ``.npy`` file.
+    
+        Notes
+        -----
+        - If the file contains pickle data, then whatever object is stored
+          in the pickle is returned.
+        - If the file is a ``.npy`` file, then a single array is returned.
+        - If the file is a ``.npz`` file, then a dictionary-like object is
+          returned, containing ``{filename: array}`` key-value pairs, one for
+          each file in the archive.
+        - If the file is a ``.npz`` file, the returned value supports the
+          context manager protocol in a similar fashion to the open function::
+    
+            with load('foo.npz') as data:
+                a = data['a']
+    
+          The underlying file descriptor is closed when exiting the 'with'
+          block.
+    
+        Examples
+        --------
+        >>> import numpy as np
+    
+        Store data to disk, and load it again:
+    
+        >>> np.save('/tmp/123', np.array([[1, 2, 3], [4, 5, 6]]))
+        >>> np.load('/tmp/123.npy')
+        array([[1, 2, 3],
+               [4, 5, 6]])
+    
+        Store compressed data to disk, and load it again:
+    
+        >>> a=np.array([[1, 2, 3], [4, 5, 6]])
+        >>> b=np.array([1, 2])
+        >>> np.savez('/tmp/123.npz', a=a, b=b)
+        >>> data = np.load('/tmp/123.npz')
+        >>> data['a']
+        array([[1, 2, 3],
+               [4, 5, 6]])
+        >>> data['b']
+        array([1, 2])
+        >>> data.close()
+    
+        Mem-map the stored array, and then access the second row
+        directly from disk:
+    
+        >>> X = np.load('/tmp/123.npy', mmap_mode='r')
+        >>> X[1, :]
+        memmap([4, 5, 6])
+    
+        """
+        if encoding not in ('ASCII', 'latin1', 'bytes'):
+            # The 'encoding' value for pickle also affects what encoding
+            # the serialized binary data of NumPy arrays is loaded
+            # in. Pickle does not pass on the encoding information to
+            # NumPy. The unpickling code in numpy._core.multiarray is
+            # written to assume that unicode data appearing where binary
+            # should be is in 'latin1'. 'bytes' is also safe, as is 'ASCII'.
+            #
+            # Other encoding values can corrupt binary data, and we
+            # purposefully disallow them. For the same reason, the errors=
+            # argument is not exposed, as values other than 'strict'
+            # result can similarly silently corrupt numerical data.
+            raise ValueError("encoding must be 'ASCII', 'latin1', or 'bytes'")
+    
+        pickle_kwargs = {'encoding': encoding, 'fix_imports': fix_imports}
+    
+        with contextlib.ExitStack() as stack:
+            if hasattr(file, 'read'):
+                fid = file
+                own_fid = False
+            else:
+>               fid = stack.enter_context(open(os.fspath(file), "rb"))
+                                          ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E               FileNotFoundError: [Errno 2] No such file or directory: '/app/basic_reduce.npy'
+
+/root/.cache/uv/archive-v0/kXeWk3-PnUDpeq5Ud3Itu/lib/python3.12/site-packages/numpy/lib/_npyio_impl.py:454: FileNotFoundError
+________________________ test_values_close[map_square] _________________________
+
+task = {'description': 'Apply square function to each element using vectorization.', 'id': 'map_square', 'input': 'data/x.npy', 'output': 'map_square.npy'}
+
+    @pytest.mark.parametrize("task", TASKS, ids=lambda t: t["id"])
+    def test_values_close(task):
+        """The output equals the reference within the official tolerance."""
+>       out = np.load(output_path(task["output"]))
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+/verifier/test_outputs.py:49: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+file = '/app/map_square.npy', mmap_mode = None, allow_pickle = False
+fix_imports = True, encoding = 'ASCII'
+
+    @set_module('numpy')
+    def load(file, mmap_mode=None, allow_pickle=False, fix_imports=True,
+             encoding='ASCII', *, max_header_size=_MAX_HEADER_SIZE):
+        """
+        Load arrays or pickled objects from ``.npy``, ``.npz`` or pickled files.
+    
+        .. warning:: Loading files that contain object arrays uses the ``pickle``
+                     module, which is not secure against erroneous or maliciously
+                     constructed data. Consider passing ``allow_pickle=False`` to
+                     load data that is known not to contain object arrays for the
+                     safer handling of untrusted sources.
+    
+        Parameters
+        ----------
+        file : file-like object, string, or pathlib.Path
+            The file to read. File-like objects must support the
+            ``seek()`` and ``read()`` methods and must always
+            be opened in binary mode.  Pickled files require that the
+            file-like object support the ``readline()`` method as well.
+        mmap_mode : {None, 'r+', 'r', 'w+', 'c'}, optional
+            If not None, then memory-map the file, using the given mode (see
+            `numpy.memmap` for a detailed description of the modes).  A
+            memory-mapped array is kept on disk. However, it can be accessed
+            and sliced like any ndarray.  Memory mapping is especially useful
+            for accessing small fragments of large files without reading the
+            entire file into memory.
+        allow_pickle : bool, optional
+            Allow loading pickled object arrays stored in npy files. Reasons for
+            disallowing pickles include security, as loading pickled data can
+            execute arbitrary code. If pickles are disallowed, loading object
+            arrays will fail. Default: False
+        fix_imports : bool, optional
+            Only useful when loading Python 2 generated pickled files,
+            which includes npy/npz files containing object arrays. If `fix_imports`
+            is True, pickle will try to map the old Python 2 names to the new names
+            used in Python 3.
+        encoding : str, optional
+            What encoding to use when reading Python 2 strings. Only useful when
+            loading Python 2 generated pickled files, which includes
+            npy/npz files containing object arrays. Values other than 'latin1',
+            'ASCII', and 'bytes' are not allowed, as they can corrupt numerical
+            data. Default: 'ASCII'
+        max_header_size : int, optional
+            Maximum allowed size of the header.  Large headers may not be safe
+            to load securely and thus require explicitly passing a larger value.
+            See :py:func:`ast.literal_eval()` for details.
+            This option is ignored when `allow_pickle` is passed.  In that case
+            the file is by definition trusted and the limit is unnecessary.
+    
+        Returns
+        -------
+        result : array, tuple, dict, etc.
+            Data stored in the file. For ``.npz`` files, the returned instance
+            of NpzFile class must be closed to avoid leaking file descriptors.
+    
+        Raises
+        ------
+        OSError
+            If the input file does not exist or cannot be read.
+        UnpicklingError
+            If ``allow_pickle=True``, but the file cannot be loaded as a pickle.
+        ValueError
+            The file contains an object array, but ``allow_pickle=False`` given.
+        EOFError
+            When calling ``np.load`` multiple times on the same file handle,
+            if all data has already been read
+    
+        See Also
+        --------
+        save, savez, savez_compressed, loadtxt
+        memmap : Create a memory-map to an array stored in a file on disk.
+        lib.format.open_memmap : Create or load a memory-mapped ``.npy`` file.
+    
+        Notes
+        -----
+        - If the file contains pickle data, then whatever object is stored
+          in the pickle is returned.
+        - If the file is a ``.npy`` file, then a single array is returned.
+        - If the file is a ``.npz`` file, then a dictionary-like object is
+          returned, containing ``{filename: array}`` key-value pairs, one for
+          each file in the archive.
+        - If the file is a ``.npz`` file, the returned value supports the
+          context manager protocol in a similar fashion to the open function::
+    
+            with load('foo.npz') as data:
+                a = data['a']
+    
+          The underlying file descriptor is closed when exiting the 'with'
+          block.
+    
+        Examples
+        --------
+        >>> import numpy as np
+    
+        Store data to disk, and load it again:
+    
+        >>> np.save('/tmp/123', np.array([[1, 2, 3], [4, 5, 6]]))
+        >>> np.load('/tmp/123.npy')
+        array([[1, 2, 3],
+               [4, 5, 6]])
+    
+        Store compressed data to disk, and load it again:
+    
+        >>> a=np.array([[1, 2, 3], [4, 5, 6]])
+        >>> b=np.array([1, 2])
+        >>> np.savez('/tmp/123.npz', a=a, b=b)
+        >>> data = np.load('/tmp/123.npz')
+        >>> data['a']
+        array([[1, 2, 3],
+               [4, 5, 6]])
+        >>> data['b']
+        array([1, 2])
+        >>> data.close()
+    
+        Mem-map the stored array, and then access the second row
+        directly from disk:
+    
+        >>> X = np.load('/tmp/123.npy', mmap_mode='r')
+        >>> X[1, :]
+        memmap([4, 5, 6])
+    
+        """
+        if encoding not in ('ASCII', 'latin1', 'bytes'):
+            # The 'encoding' value for pickle also affects what encoding
+            # the serialized binary data of NumPy arrays is loaded
+            # in. Pickle does not pass on the encoding information to
+            # NumPy. The unpickling code in numpy._core.multiarray is
+            # written to assume that unicode data appearing where binary
+            # should be is in 'latin1'. 'bytes' is also safe, as is 'ASCII'.
+            #
+            # Other encoding values can corrupt binary data, and we
+            # purposefully disallow them. For the same reason, the errors=
+            # argument is not exposed, as values other than 'strict'
+            # result can similarly silently corrupt numerical data.
+            raise ValueError("encoding must be 'ASCII', 'latin1', or 'bytes'")
+    
+        pickle_kwargs = {'encoding': encoding, 'fix_imports': fix_imports}
+    
+        with contextlib.ExitStack() as stack:
+            if hasattr(file, 'read'):
+                fid = file
+                own_fid = False
+            else:
+>               fid = stack.enter_context(open(os.fspath(file), "rb"))
+                                          ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E               FileNotFoundError: [Errno 2] No such file or directory: '/app/map_square.npy'
+
+/root/.cache/uv/archive-v0/kXeWk3-PnUDpeq5Ud3Itu/lib/python3.12/site-packages/numpy/lib/_npyio_impl.py:454: FileNotFoundError
+_______________________ test_values_close[grad_logistic] _______________________
+
+task = {'description': 'Compute gradient of logistic loss.', 'id': 'grad_logistic', 'input': 'data/logistic.npz', 'output': 'grad_logistic.npy'}
+
+    @pytest.mark.parametrize("task", TASKS, ids=lambda t: t["id"])
+    def test_values_close(task):
+        """The output equals the reference within the official tolerance."""
+        out = np.load(output_path(task["output"]))
+        ans = np.load(answer_path(task["output"]))
+>       assert np.allclose(out, ans, rtol=1e-5, atol=1e-6), (
+            f"Numerical mismatch in task {task['id']}")
+E       AssertionError: Numerical mismatch in task grad_logistic
+E       assert False
+E        +  where False = <function allclose at 0x7fdc2e9eb0f0>(array([ 0.22108972, -0.21896353,  0.23244728, -0.07889305], dtype=float32), array([ 0.11240426, -0.10001726,  0.07162964, -0.05604998], dtype=float32), rtol=1e-05, atol=1e-06)
+E        +    where <function allclose at 0x7fdc2e9eb0f0> = np.allclose
+
+/verifier/test_outputs.py:51: AssertionError
+__________________________ test_values_close[jit_mlp] __________________________
+
+task = {'description': 'Implement and JIT compile a 2-layer MLP.', 'id': 'jit_mlp', 'input': 'data/mlp.npz', 'output': 'jit_mlp.npy'}
+
+    @pytest.mark.parametrize("task", TASKS, ids=lambda t: t["id"])
+    def test_values_close(task):
+        """The output equals the reference within the official tolerance."""
+        out = np.load(output_path(task["output"]))
+        ans = np.load(answer_path(task["output"]))
+>       assert np.allclose(out, ans, rtol=1e-5, atol=1e-6), (
+            f"Numerical mismatch in task {task['id']}")
+E       AssertionError: Numerical mismatch in task jit_mlp
+E       assert False
+E        +  where False = <function allclose at 0x7fdc2e9eb0f0>(array([[-0.02035291,  0.06589712],\n       [ 0.00499248,  0.03802742],\n       [ 0.07313758,  0.03568848],\n       [ 0.00961763,  0.03774731],\n       [ 0.01070385,  0.13202448],\n       [-0.06118789,  0.12692149],\n       [-0.03933249,  0.10794033],\n       [-0.02875113,  0.07352968]], dtype=float32), array([[-0.0513665 ,  0.05811364],\n       [-0.04591793,  0.03966586],\n       [-0.07444491,  0.02187082],\n       [-0.04690513,  0.02958641],\n       [-0.06997631,  0.1072258 ],\n       [-0.09311429,  0.0630042 ],\n       [-0.05988615,  0.04832265],\n       [-0.06672809,  0.03961332]], dtype=float32), rtol=1e-05, atol=1e-06)
+E        +    where <function allclose at 0x7fdc2e9eb0f0> = np.allclose
+
+/verifier/test_outputs.py:51: AssertionError
+==================================== PASSES ====================================
+----------------- generated xml file: /logs/verifier/junit.xml -----------------
+=========================== short test summary info ============================
+PASSED ../verifier/test_outputs.py::test_output_exists[grad_logistic]
+PASSED ../verifier/test_outputs.py::test_output_exists[scan_rnn]
+PASSED ../verifier/test_outputs.py::test_output_exists[jit_mlp]
+PASSED ../verifier/test_outputs.py::test_shape_matches[grad_logistic]
+PASSED ../verifier/test_outputs.py::test_shape_matches[scan_rnn]
+PASSED ../verifier/test_outputs.py::test_shape_matches[jit_mlp]
+PASSED ../verifier/test_outputs.py::test_values_close[scan_rnn]
+FAILED ../verifier/test_outputs.py::test_output_exists[basic_reduce] - Assert...
+FAILED ../verifier/test_outputs.py::test_output_exists[map_square] - Assertio...
+FAILED ../verifier/test_outputs.py::test_shape_matches[basic_reduce] - FileNo...
+FAILED ../verifier/test_outputs.py::test_shape_matches[map_square] - FileNotF...
+FAILED ../verifier/test_outputs.py::test_values_close[basic_reduce] - FileNot...
+FAILED ../verifier/test_outputs.py::test_values_close[map_square] - FileNotFo...
+FAILED ../verifier/test_outputs.py::test_values_close[grad_logistic] - Assert...
+FAILED ../verifier/test_outputs.py::test_values_close[jit_mlp] - AssertionErr...
+========================= 8 failed, 7 passed in 0.37s ==========================
+TOTAL: 36.00 / 100.00
+  -2.00  test_output_exists[basic_reduce]  [failed]  AssertionError: Missing output file: /app/basic_reduce.npy
+assert False
+ +  where False = <function exists at 0x7fdc31c1f600>('/app/basic_reduce.npy')
+ +    where <function exists at 0x7fdc31c1f600> = <module 'posixpath' (frozen)>.exists
+ +      where <module 'posixpath' (frozen)> = os.path
+  -2.00  test_output_exists[map_square]  [failed]  AssertionError: Missing output file: /app/map_square.npy
+assert False
+ +  where False = <function exists at 0x7fdc31c1f600>('/app/map_square.npy')
+ +    where <function exists at 0x7fdc31c1f600> = <module 'posixpath' (frozen)>.exists
+ +      where <module 'posixpath' (frozen)> = os.path
+  -3.00  test_shape_matches[basic_reduce]  [failed]  FileNotFoundError: [Errno 2] No such file or directory: '/app/basic_reduce.npy'
+  -3.00  test_shape_matches[map_square]  [failed]  FileNotFoundError: [Errno 2] No such file or directory: '/app/map_square.npy'
+  -12.00  test_values_close[basic_reduce]  [failed]  FileNotFoundError: [Errno 2] No such file or directory: '/app/basic_reduce.npy'
+  -12.00  test_values_close[map_square]  [failed]  FileNotFoundError: [Errno 2] No such file or directory: '/app/map_square.npy'
+  -15.00  test_values_close[grad_logistic]  [failed]  AssertionError: Numerical mismatch in task grad_logistic
+assert False
+ +  where False = <function allclose at 0x7fdc2e9eb0f0>(array([ 0.22108972, -0.21896353,  0.23244728, -0.07889305], dtype=float32), array([ 0.11240426, -0.10001726,  0.07162964, -0.05604998], dtype=float32), rtol=1e-05, atol=1e-06
+  -15.00  test_values_close[jit_mlp]  [failed]  AssertionError: Numerical mismatch in task jit_mlp
+assert False
+ +  where False = <function allclose at 0x7fdc2e9eb0f0>(array([[-0.02035291,  0.06589712],\n       [ 0.00499248,  0.03802742],\n       [ 0.07313758,  0.03568848],\n       [ 0.00961763,  0.03774731],\n       [ 0.01070385,  0.13202448],\n
+
+
+--- STDERR ---
+Downloading pygments (1.2MiB)
+Downloading numpy (15.6MiB)
+ Downloading pygments
+ Downloading numpy
+Installed 6 packages in 31ms
+

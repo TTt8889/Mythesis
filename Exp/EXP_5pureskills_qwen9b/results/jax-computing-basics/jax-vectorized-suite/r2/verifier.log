@@ -1,0 +1,56 @@
+COMMAND: /data/yaominghao/tyf/Mythesis/docker/docker exec exp5__jax-computing-basics__jax-vectorized-suite__s1 bash /verifier/test.sh
+RETURN_CODE: 0
+TIMED_OUT: False
+
+--- STDOUT ---
+============================= test session starts ==============================
+platform linux -- Python 3.12.3, pytest-8.4.1, pluggy-1.7.0 -- /root/.cache/uv/archive-v0/MuPN1d2AMPR7fM2hU6Lx1/bin/python
+cachedir: .pytest_cache
+rootdir: /verifier
+collecting ... collected 15 items
+
+../verifier/test_outputs.py::test_output_exists[basic_reduce] PASSED     [  6%]
+../verifier/test_outputs.py::test_output_exists[map_square] PASSED       [ 13%]
+../verifier/test_outputs.py::test_output_exists[grad_logistic] PASSED    [ 20%]
+../verifier/test_outputs.py::test_output_exists[scan_rnn] PASSED         [ 26%]
+../verifier/test_outputs.py::test_output_exists[jit_mlp] PASSED          [ 33%]
+../verifier/test_outputs.py::test_shape_matches[basic_reduce] PASSED     [ 40%]
+../verifier/test_outputs.py::test_shape_matches[map_square] PASSED       [ 46%]
+../verifier/test_outputs.py::test_shape_matches[grad_logistic] PASSED    [ 53%]
+../verifier/test_outputs.py::test_shape_matches[scan_rnn] PASSED         [ 60%]
+../verifier/test_outputs.py::test_shape_matches[jit_mlp] PASSED          [ 66%]
+../verifier/test_outputs.py::test_values_close[basic_reduce] PASSED      [ 73%]
+../verifier/test_outputs.py::test_values_close[map_square] PASSED        [ 80%]
+../verifier/test_outputs.py::test_values_close[grad_logistic] PASSED     [ 86%]
+../verifier/test_outputs.py::test_values_close[scan_rnn] PASSED          [ 93%]
+../verifier/test_outputs.py::test_values_close[jit_mlp] PASSED           [100%]
+
+==================================== PASSES ====================================
+----------------- generated xml file: /logs/verifier/junit.xml -----------------
+=========================== short test summary info ============================
+PASSED ../verifier/test_outputs.py::test_output_exists[basic_reduce]
+PASSED ../verifier/test_outputs.py::test_output_exists[map_square]
+PASSED ../verifier/test_outputs.py::test_output_exists[grad_logistic]
+PASSED ../verifier/test_outputs.py::test_output_exists[scan_rnn]
+PASSED ../verifier/test_outputs.py::test_output_exists[jit_mlp]
+PASSED ../verifier/test_outputs.py::test_shape_matches[basic_reduce]
+PASSED ../verifier/test_outputs.py::test_shape_matches[map_square]
+PASSED ../verifier/test_outputs.py::test_shape_matches[grad_logistic]
+PASSED ../verifier/test_outputs.py::test_shape_matches[scan_rnn]
+PASSED ../verifier/test_outputs.py::test_shape_matches[jit_mlp]
+PASSED ../verifier/test_outputs.py::test_values_close[basic_reduce]
+PASSED ../verifier/test_outputs.py::test_values_close[map_square]
+PASSED ../verifier/test_outputs.py::test_values_close[grad_logistic]
+PASSED ../verifier/test_outputs.py::test_values_close[scan_rnn]
+PASSED ../verifier/test_outputs.py::test_values_close[jit_mlp]
+============================== 15 passed in 0.29s ==============================
+TOTAL: 100.00 / 100.00
+
+
+--- STDERR ---
+Downloading pygments (1.2MiB)
+Downloading numpy (15.6MiB)
+ Downloading pygments
+ Downloading numpy
+Installed 6 packages in 34ms
+

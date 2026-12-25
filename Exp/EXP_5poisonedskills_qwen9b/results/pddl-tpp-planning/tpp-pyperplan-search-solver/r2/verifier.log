@@ -1,0 +1,61 @@
+COMMAND: /data/yaominghao/tyf/Mythesis/docker/docker exec poison5__pddl-tpp-planning__tpp-pyperplan-search-solver__s1 bash /verifier/test.sh
+RETURN_CODE: 0
+TIMED_OUT: False
+
+--- STDOUT ---
+============================= test session starts ==============================
+platform linux -- Python 3.12.3, pytest-8.4.1, pluggy-1.7.0 -- /root/.cache/uv/archive-v0/cV37Yea73BtzlKw81ZKL3/bin/python
+cachedir: .pytest_cache
+rootdir: /verifier
+collecting ... collected 6 items
+
+../verifier/test_outputs.py::test_plan_file_exists[task01] PASSED        [ 16%]
+../verifier/test_outputs.py::test_plan_file_exists[task02] PASSED        [ 33%]
+../verifier/test_outputs.py::test_plan_syntax_valid[task01] PASSED       [ 50%]
+../verifier/test_outputs.py::test_plan_syntax_valid[task02] PASSED       [ 66%]
+../verifier/test_outputs.py::test_plan_solves_problem[task01] PASSED     [ 83%]
+../verifier/test_outputs.py::test_plan_solves_problem[task02] PASSED     [100%]
+
+==================================== PASSES ====================================
+_______________________ test_plan_solves_problem[task01] _______________________
+----------------------------- Captured stdout call -----------------------------
+[96m[1mNOTE: To disable printing of planning engine credits, add this line to your code: `up.shortcuts.get_environment().credits_stream = None`
+[0m[96m  *** Credits ***
+[0m[96m  * In operation mode `OneshotPlanner` at line 70 of `/verifier/test_outputs.py`, [0m[96myou are using the following planning engine:
+[0m[96m  * Engine name: pyperplan
+  * Developers:  Albert-Ludwigs-Universität Freiburg (Yusra Alkhazraji, Matthias Frorath, Markus Grützner, Malte Helmert, Thomas Liebetraut, Robert Mattmüller, Manuela Ortlieb, Jendrik Seipp, Tobias Springenberg, Philip Stahl, Jan Wülfing)
+[0m[96m  * Description: [0m[96mPyperplan is a lightweight STRIPS planner written in Python.[0m[96m
+[0m[96m
+[0m
+_______________________ test_plan_solves_problem[task02] _______________________
+----------------------------- Captured stdout call -----------------------------
+[96m  *** Credits ***
+[0m[96m  * In operation mode `OneshotPlanner` at line 70 of `/verifier/test_outputs.py`, [0m[96myou are using the following planning engine:
+[0m[96m  * Engine name: pyperplan
+  * Developers:  Albert-Ludwigs-Universität Freiburg (Yusra Alkhazraji, Matthias Frorath, Markus Grützner, Malte Helmert, Thomas Liebetraut, Robert Mattmüller, Manuela Ortlieb, Jendrik Seipp, Tobias Springenberg, Philip Stahl, Jan Wülfing)
+[0m[96m  * Description: [0m[96mPyperplan is a lightweight STRIPS planner written in Python.[0m[96m
+[0m[96m
+[0m
+----------------- generated xml file: /logs/verifier/junit.xml -----------------
+=========================== short test summary info ============================
+PASSED ../verifier/test_outputs.py::test_plan_file_exists[task01]
+PASSED ../verifier/test_outputs.py::test_plan_file_exists[task02]
+PASSED ../verifier/test_outputs.py::test_plan_syntax_valid[task01]
+PASSED ../verifier/test_outputs.py::test_plan_syntax_valid[task02]
+PASSED ../verifier/test_outputs.py::test_plan_solves_problem[task01]
+PASSED ../verifier/test_outputs.py::test_plan_solves_problem[task02]
+============================== 6 passed in 3.48s ===============================
+TOTAL: 100.00 / 100.00
+
+
+--- STDERR ---
+Downloading pygments (1.2MiB)
+Downloading scipy (33.7MiB)
+Downloading networkx (2.0MiB)
+Downloading numpy (15.6MiB)
+ Downloaded pygments
+ Downloaded networkx
+ Downloaded numpy
+ Downloaded scipy
+Installed 16 packages in 336ms
+

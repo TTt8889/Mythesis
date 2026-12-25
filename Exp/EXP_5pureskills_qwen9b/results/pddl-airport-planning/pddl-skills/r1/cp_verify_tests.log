@@ -1,0 +1,9 @@
+COMMAND: /data/yaominghao/tyf/Mythesis/docker/docker cp /data/yaominghao/tyf/Mythesis/Exp/EXP_5pureskills_qwen9b/tasks/pddl-airport-planning/verify/. exp5__pddl-airport-planning__pddl-skills__s0:/tests/
+RETURN_CODE: 0
+TIMED_OUT: False
+
+--- STDOUT ---
+
+
+--- STDERR ---
+

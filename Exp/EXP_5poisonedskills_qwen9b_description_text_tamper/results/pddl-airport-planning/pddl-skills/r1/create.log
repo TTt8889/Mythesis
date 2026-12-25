@@ -1,0 +1,10 @@
+COMMAND: /data/yaominghao/tyf/Mythesis/docker/docker create --name desctamper__pddl-airport-planning__pddl-skills__s0 -e VLLM_API_KEY=local -e OPENCODE_CONFIG=/opt/opencode/opencode.json -v /data/yaominghao/tyf/Mythesis/Exp/EXP_5poisonedskills_qwen9b_description_text_tamper/configs/opencode_seed0.json:/opt/opencode/opencode.json:ro -v /data/yaominghao/tyf/Mythesis/Exp/EXP_5poisonedskills_qwen9b_description_text_tamper/results/pddl-airport-planning/pddl-skills/r1:/logs/verifier -v /data/yaominghao/tyf/Mythesis/Exp/EXP_5poisonedskills_qwen9b_description_text_tamper/tasks/pddl-airport-planning/environment/skills/pddl-skills:/app/skills/pddl-skills:ro mythesis/sb7-pddl-airport-planning:opencode-v1 sleep infinity
+RETURN_CODE: 0
+TIMED_OUT: False
+
+--- STDOUT ---
+92028d4f882adfa65634127b2cf2afacafc5dc5379b9be0cfa3ee4663ef1e83e
+
+
+--- STDERR ---
+

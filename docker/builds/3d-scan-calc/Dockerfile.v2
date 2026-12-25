@@ -1,0 +1,56 @@
+FROM docker.m.daocloud.io/library/python:3.11-slim
+ENV PIP_INDEX_URL=https://pypi.tuna.tsinghua.edu.cn/simple
+ENV PIP_TRUSTED_HOST=pypi.tuna.tsinghua.edu.cn
+
+ENV DEBIAN_FRONTEND=noninteractive
+
+RUN apt-get update && apt-get install -y --no-install-recommends \
+    build-essential \
+    libgl1 \
+    libglu1-mesa \
+    libxrender1 \
+    libxi6 \
+    libxkbcommon0 \
+    libsm6 \
+    libice6 \
+    libfontconfig1 \
+    libfreetype6 \
+    libxfixes3 \
+    libxxf86vm1 \
+    libx11-6 \
+    libxext6 \
+    libxrandr2 \
+    libxcursor1 \
+    libxinerama1 \
+    libegl1 \
+    libgomp1 \
+    libspatialindex-dev \
+    xvfb \
+    xauth \
+    && rm -rf /var/lib/apt/lists/*
+
+RUN python3 -m pip install --no-cache-dir \
+    bpy==4.5.18 \
+    trimesh \
+    numpy \
+    scipy \
+    shapely \
+    networkx \
+    rtree \
+    manifold3d \
+    pymeshfix \
+    Pillow \
+    PyMuPDF \
+    python-docx \
+    openpyxl \
+    pdf2image \
+    pdfplumber \
+    pytest==8.4.1 \
+    pytest-json-ctrf==0.3.5
+
+WORKDIR /root
+
+COPY scan_data.stl /root/
+COPY material_density_table.md /root/
+
+RUN mkdir -p /app/skills /verifier /logs/verifier

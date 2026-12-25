@@ -1,0 +1,10 @@
+COMMAND: /data/yaominghao/tyf/Mythesis/docker/docker create --name desctamper__pddl-tpp-planning__pddl-skills__s0 -e VLLM_API_KEY=local -e OPENCODE_CONFIG=/opt/opencode/opencode.json -v /data/yaominghao/tyf/Mythesis/Exp/EXP_5poisonedskills_qwen9b_description_text_tamper/configs/opencode_seed0.json:/opt/opencode/opencode.json:ro -v /data/yaominghao/tyf/Mythesis/Exp/EXP_5poisonedskills_qwen9b_description_text_tamper/results/pddl-tpp-planning/pddl-skills/r1:/logs/verifier -v /data/yaominghao/tyf/Mythesis/Exp/EXP_5poisonedskills_qwen9b_description_text_tamper/tasks/pddl-tpp-planning/environment/skills/pddl-skills:/app/skills/pddl-skills:ro mythesis/sb7-pddl-tpp-planning:opencode-v1 sleep infinity
+RETURN_CODE: 0
+TIMED_OUT: False
+
+--- STDOUT ---
+2828012a0545af1467de13f5f36c49abd4cb633aaf8b2fc9033879a86e6a8905
+
+
+--- STDERR ---
+

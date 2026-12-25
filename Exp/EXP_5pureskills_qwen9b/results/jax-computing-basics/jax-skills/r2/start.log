@@ -1,0 +1,10 @@
+COMMAND: /data/yaominghao/tyf/Mythesis/docker/docker start exp5__jax-computing-basics__jax-skills__s1
+RETURN_CODE: 0
+TIMED_OUT: False
+
+--- STDOUT ---
+exp5__jax-computing-basics__jax-skills__s1
+
+
+--- STDERR ---
+

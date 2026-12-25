@@ -1,0 +1,19 @@
+COMMAND: /data/yaominghao/tyf/Mythesis/docker/docker exec exp5__pddl-tpp-planning__tpp-unified-planning-solver__s1 bash /verifier/test.sh
+RETURN_CODE: 0
+TIMED_OUT: False
+
+--- STDOUT ---
+SCORING ERROR: FileNotFoundError: [Errno 2] No such file or directory: '/logs/verifier/junit.xml'
+
+
+--- STDERR ---
+  × Failed to download `wheel==0.48.0`
+  ├─▶ Request failed after 3 retries
+  ├─▶ Failed to fetch:
+  │   `https://files.pythonhosted.org/packages/2e/29/69cfbb602cd91690c55d38ba9fe53e6a7e76a6fa647bf38f19c138d25449/wheel-0.48.0-py3-none-any.whl`
+  ├─▶ error sending request for url
+  │   (https://files.pythonhosted.org/packages/2e/29/69cfbb602cd91690c55d38ba9fe53e6a7e76a6fa647bf38f19c138d25449/wheel-0.48.0-py3-none-any.whl)
+  ╰─▶ operation timed out
+  help: You provided `-v` to `pytest`. Did you mean to provide it to `uvx`?
+        e.g., `uvx -v pytest`
+

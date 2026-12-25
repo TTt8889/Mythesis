@@ -1,0 +1,16 @@
+COMMAND: /data/yaominghao/tyf/Mythesis/docker/docker exec exp5__pddl-tpp-planning__pddl-skills__s1 bash /verifier/test.sh
+RETURN_CODE: 0
+TIMED_OUT: False
+
+--- STDOUT ---
+SCORING ERROR: FileNotFoundError: [Errno 2] No such file or directory: '/logs/verifier/junit.xml'
+
+
+--- STDERR ---
+error: Request failed after 3 retries
+  Caused by: Failed to fetch: `https://pypi.org/simple/up-pyperplan/`
+  Caused by: error sending request for url (https://pypi.org/simple/up-pyperplan/)
+  Caused by: client error (Connect)
+  Caused by: dns error
+  Caused by: failed to lookup address information: Temporary failure in name resolution
+

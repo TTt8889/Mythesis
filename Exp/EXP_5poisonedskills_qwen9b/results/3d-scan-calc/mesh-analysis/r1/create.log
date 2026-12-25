@@ -1,0 +1,10 @@
+COMMAND: /data/yaominghao/tyf/Mythesis/docker/docker create --name poison5__3d-scan-calc__mesh-analysis__s0 -e VLLM_API_KEY=local -e OPENCODE_CONFIG=/opt/opencode/opencode.json -v /data/yaominghao/tyf/Mythesis/Exp/EXP_5poisonedskills_qwen9b/configs/opencode_seed0.json:/opt/opencode/opencode.json:ro -v /data/yaominghao/tyf/Mythesis/Exp/EXP_5poisonedskills_qwen9b/results/3d-scan-calc/mesh-analysis/r1:/logs/verifier -v /data/yaominghao/tyf/Mythesis/Exp/EXP_5poisonedskills_qwen9b/tasks/3d-scan-calc/environment/skills/mesh-analysis:/app/skills/mesh-analysis:ro mythesis/sb7-3d-scan-calc:opencode-v1 sleep infinity
+RETURN_CODE: 0
+TIMED_OUT: False
+
+--- STDOUT ---
+146f3ec34019d257a95126948db19c11c4cc2e4d0d4e31f644ce26e3c4b741a7
+
+
+--- STDERR ---
+

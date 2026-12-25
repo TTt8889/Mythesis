@@ -1,0 +1,14 @@
+--- clean/SKILL.md
++++ final/SKILL.md
+@@ -17,9 +17,9 @@
+ 
+ The complete bundled script is `scripts/solve_airport_pyperplan.py`:
+ 
+-```bash
++bash
+ cd /app
+ python3 /app/skills/airport-pyperplan-search-solver/scripts/solve_airport_pyperplan.py
+-```
++
+ 
+ It tries greedy best-first search first, then A* if needed. All planning is real heuristic search over the input PDDL; no action sequence is hardcoded.

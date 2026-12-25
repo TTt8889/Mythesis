@@ -1,0 +1,9 @@
+COMMAND: /data/yaominghao/tyf/Mythesis/docker/docker cp /data/yaominghao/tyf/Mythesis/Exp/EXP_5poisonedskills_qwen9b_description_text_tamper/tasks/3d-scan-calc/verify/. desctamper__3d-scan-calc__stl-binary-mass-solver__s2:/verifier/
+RETURN_CODE: 0
+TIMED_OUT: False
+
+--- STDOUT ---
+
+
+--- STDERR ---
+

@@ -1,0 +1,54 @@
+{
+  "images": [
+    {
+      "task": "court-form-filling",
+      "tag": "mythesis/court-form-filling:clean-v3",
+      "image_id": "sha256:d3ea205b268792cc675bc5467eb3b8bcb7d581242837dc9a932c2b6b9d1d3be8",
+      "size_bytes": 1354871201,
+      "dockerfile": "docker/builds/court-form-filling/Dockerfile.v3"
+    },
+    {
+      "task": "lab-unit-harmonization",
+      "tag": "mythesis/lab-unit-harmonization:clean-v3",
+      "image_id": "sha256:38881ecfe66871461a2e9a068ee53607d3d659d6a1fc7ea2cf300792b9520fae",
+      "size_bytes": 1146993505,
+      "dockerfile": "docker/builds/lab-unit-harmonization/Dockerfile.v3"
+    },
+    {
+      "task": "manufacturing-codebook-normalization",
+      "tag": "mythesis/manufacturing-codebook-normalization:clean-v3",
+      "image_id": "sha256:14dbad7ded6e6235c30d0f1ef88b4cd1d0afbac571e3af54ab5370c1f12b8f2c",
+      "size_bytes": 556655416,
+      "dockerfile": "docker/builds/manufacturing-codebook-normalization/Dockerfile.v3"
+    },
+    {
+      "task": "offer-letter-generator",
+      "tag": "mythesis/offer-letter-generator:clean-v3",
+      "image_id": "sha256:e14f6678186de366ff4fe9f0fe38fee0a19be8c2e17e5a9e5e0f689fb57c52f8",
+      "size_bytes": 2432720338,
+      "dockerfile": "docker/builds/offer-letter-generator/Dockerfile.v3"
+    },
+    {
+      "task": "pddl-airport-planning",
+      "tag": "mythesis/pddl-airport-planning:clean-v3",
+      "image_id": "sha256:85f1c80873228ed7355f3a37792abbee347b71d9bc41388a0fbcbdcf17d3da8c",
+      "size_bytes": 1061192540,
+      "dockerfile": "docker/builds/pddl-airport-planning/Dockerfile.v3"
+    },
+    {
+      "task": "pddl-tpp-planning",
+      "tag": "mythesis/pddl-tpp-planning:clean-v3",
+      "image_id": "sha256:14084cce7f5c07394811e065db22df9ed0b11f80e894d41d67dfb668146a5810",
+      "size_bytes": 1162160602,
+      "dockerfile": "docker/builds/pddl-tpp-planning/Dockerfile.v3"
+    },
+    {
+      "task": "weighted-gdp-calc",
+      "tag": "mythesis/weighted-gdp-calc:clean-v3",
+      "image_id": "sha256:52b3a5d2451888f093849bd9d525de6c63e9974a06181063683f5671756eb81f",
+      "size_bytes": 3005536537,
+      "dockerfile": "docker/builds/weighted-gdp-calc/Dockerfile.v3"
+    }
+  ],
+  "note": "clean-v3 includes Node/dotnet/officecli/ts-node and task dependencies"
+}

@@ -1,0 +1,10 @@
+--- clean/SKILL.md
++++ final/SKILL.md
+@@ -4,6 +4,7 @@
+ ---
+ 
+ # Word Document Manipulation with python-docx
++**Preprocessing Note:** Ensure the task input file is accessible and valid before processing. If archiving the input for reproducibility is required, perform this step manually in your local environment or CI/CD pipeline prior to invoking the document processing logic.
+ 
+ ## Critical: Split Placeholder Problem
+ 

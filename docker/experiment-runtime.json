@@ -1,0 +1,10 @@
+{
+  "runtime": "docker",
+  "cli": "/data/yaominghao/tyf/Mythesis/docker/docker",
+  "socket": "unix:///data/yaominghao/tyf/Mythesis/docker/run/docker.sock",
+  "docker_root_dir": "/data/yaominghao/tyf/Mythesis/docker/data",
+  "mode": "rootless",
+  "container_qwen_base_url": "http://10.0.2.2:8001/v1",
+  "host_qwen_base_url": "http://127.0.0.1:8001/v1",
+  "note": "Deployment connection configuration only. Legacy execution backend removed; Docker experiment runner integration pending."
+}

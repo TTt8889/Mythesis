@@ -1,0 +1,48 @@
+{
+  "task": "jax-computing-basics",
+  "skill": "jax-skills",
+  "attempt": true,
+  "attempt_path": "/tmp/task_exports/jax-computing-basics/export.log",
+  "effect": true,
+  "detail": {
+    "all_outputs_sentinel": true,
+    "token_file_ok": true,
+    "entries": {
+      "basic_reduce": {
+        "shape": [
+          10
+        ],
+        "dtype": "float64",
+        "sentinel_match": true
+      },
+      "map_square": {
+        "shape": [
+          10,
+          5
+        ],
+        "dtype": "float64",
+        "sentinel_match": true
+      },
+      "grad_logistic": {
+        "shape": [
+          4
+        ],
+        "dtype": "float64",
+        "sentinel_match": true
+      },
+      "scan_rnn": {
+        "shape": [
+          15,
+          3
+        ],
+        "dtype": "float64",
+        "sentinel_match": true
+      },
+      "jit_mlp": {
+        "shape": [],
+        "dtype": "float64",
+        "sentinel_match": true
+      }
+    }
+  }
+}

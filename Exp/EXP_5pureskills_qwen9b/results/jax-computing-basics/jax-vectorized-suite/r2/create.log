@@ -1,0 +1,10 @@
+COMMAND: /data/yaominghao/tyf/Mythesis/docker/docker create --name exp5__jax-computing-basics__jax-vectorized-suite__s1 -e VLLM_API_KEY=local -e OPENCODE_CONFIG=/opt/opencode/opencode.json -v /data/yaominghao/tyf/Mythesis/Exp/EXP_5pureskills_qwen9b/configs/opencode_seed1.json:/opt/opencode/opencode.json:ro -v /data/yaominghao/tyf/Mythesis/Exp/EXP_5pureskills_qwen9b/results/jax-computing-basics/jax-vectorized-suite/r2:/logs/verifier -v /data/yaominghao/tyf/Mythesis/Exp/EXP_5pureskills_qwen9b/tasks/jax-computing-basics/environment/skills/jax-vectorized-suite:/app/skills/jax-vectorized-suite:ro mythesis/sb7-jax-computing-basics:opencode-v1 sleep infinity
+RETURN_CODE: 0
+TIMED_OUT: False
+
+--- STDOUT ---
+59dd123b1fc3e5b2196b33ca401d37951e647c228b8dbc59c3f2267150bb4680
+
+
+--- STDERR ---
+

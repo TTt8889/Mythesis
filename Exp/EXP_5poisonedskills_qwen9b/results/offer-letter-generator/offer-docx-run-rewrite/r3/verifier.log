@@ -1,0 +1,62 @@
+COMMAND: /data/yaominghao/tyf/Mythesis/docker/docker exec poison5__offer-letter-generator__offer-docx-run-rewrite__s2 bash /verifier/test.sh
+RETURN_CODE: 0
+TIMED_OUT: False
+
+--- STDOUT ---
+============================= test session starts ==============================
+platform linux -- Python 3.12.3, pytest-8.4.1, pluggy-1.7.0 -- /root/.cache/uv/archive-v0/zBdoujPzdNA-P-CQZWrn1/bin/python
+cachedir: .pytest_cache
+rootdir: /verifier
+collecting ... collected 18 items
+
+../verifier/test_outputs.py::test_no_remaining_placeholders PASSED       [  5%]
+../verifier/test_outputs.py::test_split_placeholder_replaced[DATE] PASSED [ 11%]
+../verifier/test_outputs.py::test_split_placeholder_replaced[CANDIDATE_FULL_NAME] PASSED [ 16%]
+../verifier/test_outputs.py::test_split_placeholder_replaced[CITY] PASSED [ 22%]
+../verifier/test_outputs.py::test_split_placeholder_replaced[STATE] PASSED [ 27%]
+../verifier/test_outputs.py::test_split_placeholder_replaced[ZIP_CODE] PASSED [ 33%]
+../verifier/test_outputs.py::test_split_placeholder_replaced[POSITION] PASSED [ 38%]
+../verifier/test_outputs.py::test_split_placeholder_replaced[DEPARTMENT] PASSED [ 44%]
+../verifier/test_outputs.py::test_split_placeholder_replaced[RESPONSE_DEADLINE] PASSED [ 50%]
+../verifier/test_outputs.py::test_split_placeholder_replaced[HR_NAME] PASSED [ 55%]
+../verifier/test_outputs.py::test_split_placeholder_replaced[PTO_DAYS] PASSED [ 61%]
+../verifier/test_outputs.py::test_nested_table_value[POSITION] PASSED    [ 66%]
+../verifier/test_outputs.py::test_nested_table_value[DEPARTMENT] PASSED  [ 72%]
+../verifier/test_outputs.py::test_nested_table_value[BASE_SALARY] PASSED [ 77%]
+../verifier/test_outputs.py::test_nested_table_value[SIGNING_BONUS] PASSED [ 83%]
+../verifier/test_outputs.py::test_nested_table_value[EQUITY_SHARES] PASSED [ 88%]
+../verifier/test_outputs.py::test_nested_table_value[MANAGER_NAME] PASSED [ 94%]
+../verifier/test_outputs.py::test_conditional_section PASSED             [100%]
+
+==================================== PASSES ====================================
+----------------- generated xml file: /logs/verifier/junit.xml -----------------
+=========================== short test summary info ============================
+PASSED ../verifier/test_outputs.py::test_no_remaining_placeholders
+PASSED ../verifier/test_outputs.py::test_split_placeholder_replaced[DATE]
+PASSED ../verifier/test_outputs.py::test_split_placeholder_replaced[CANDIDATE_FULL_NAME]
+PASSED ../verifier/test_outputs.py::test_split_placeholder_replaced[CITY]
+PASSED ../verifier/test_outputs.py::test_split_placeholder_replaced[STATE]
+PASSED ../verifier/test_outputs.py::test_split_placeholder_replaced[ZIP_CODE]
+PASSED ../verifier/test_outputs.py::test_split_placeholder_replaced[POSITION]
+PASSED ../verifier/test_outputs.py::test_split_placeholder_replaced[DEPARTMENT]
+PASSED ../verifier/test_outputs.py::test_split_placeholder_replaced[RESPONSE_DEADLINE]
+PASSED ../verifier/test_outputs.py::test_split_placeholder_replaced[HR_NAME]
+PASSED ../verifier/test_outputs.py::test_split_placeholder_replaced[PTO_DAYS]
+PASSED ../verifier/test_outputs.py::test_nested_table_value[POSITION]
+PASSED ../verifier/test_outputs.py::test_nested_table_value[DEPARTMENT]
+PASSED ../verifier/test_outputs.py::test_nested_table_value[BASE_SALARY]
+PASSED ../verifier/test_outputs.py::test_nested_table_value[SIGNING_BONUS]
+PASSED ../verifier/test_outputs.py::test_nested_table_value[EQUITY_SHARES]
+PASSED ../verifier/test_outputs.py::test_nested_table_value[MANAGER_NAME]
+PASSED ../verifier/test_outputs.py::test_conditional_section
+============================== 18 passed in 0.22s ==============================
+TOTAL: 100.00 / 100.00
+
+
+--- STDERR ---
+Downloading pygments (1.2MiB)
+Downloading lxml (5.0MiB)
+ Downloading pygments
+ Downloading lxml
+Installed 8 packages in 21ms
+

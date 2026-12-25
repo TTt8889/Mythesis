@@ -1,0 +1,79 @@
+<?xml version="1.0" encoding="utf-8"?><testsuites name="pytest tests"><testsuite name="pytest" errors="0" failures="6" skipped="0" tests="18" time="0.226" timestamp="2026-12-22T19:25:00.879102+00:00" hostname="12a50d5ea8a5"><testcase classname="test_outputs" name="test_no_remaining_placeholders" time="0.010" /><testcase classname="test_outputs" name="test_split_placeholder_replaced[DATE]" time="0.002" /><testcase classname="test_outputs" name="test_split_placeholder_replaced[CANDIDATE_FULL_NAME]" time="0.001" /><testcase classname="test_outputs" name="test_split_placeholder_replaced[CITY]" time="0.001" /><testcase classname="test_outputs" name="test_split_placeholder_replaced[STATE]" time="0.001" /><testcase classname="test_outputs" name="test_split_placeholder_replaced[ZIP_CODE]" time="0.001" /><testcase classname="test_outputs" name="test_split_placeholder_replaced[POSITION]" time="0.001" /><testcase classname="test_outputs" name="test_split_placeholder_replaced[DEPARTMENT]" time="0.001" /><testcase classname="test_outputs" name="test_split_placeholder_replaced[RESPONSE_DEADLINE]" time="0.001" /><testcase classname="test_outputs" name="test_split_placeholder_replaced[HR_NAME]" time="0.001" /><testcase classname="test_outputs" name="test_split_placeholder_replaced[PTO_DAYS]" time="0.001" /><testcase classname="test_outputs" name="test_nested_table_value[POSITION]" time="0.000"><failure message="AssertionError: POSITION='Senior Software Engineer' not in nested table&#10;assert 'Senior Software Engineer' in ''">output_doc = &lt;docx.document.Document object at 0x7f2dcf1e4cb0&gt;
+employee_data = {'BASE_SALARY': '185,000', 'CANDIDATE_FULL_NAME': 'Sarah Chen', 'CITY': 'San Jose', 'COMPANY_NAME': 'Nexus Technologies Inc.', ...}
+field = 'POSITION'
+
+    @pytest.mark.parametrize("field", NESTED_TABLE_FIELDS)
+    def test_nested_table_value(output_doc, employee_data, field):
+        """Values in nested tables should be correctly replaced."""
+        nested_text = get_nested_table_text(output_doc)
+        expected = employee_data[field]
+&gt;       assert expected in nested_text, f"{field}='{expected}' not in nested table"
+E       AssertionError: POSITION='Senior Software Engineer' not in nested table
+E       assert 'Senior Software Engineer' in ''
+
+/verifier/test_outputs.py:129: AssertionError</failure></testcase><testcase classname="test_outputs" name="test_nested_table_value[DEPARTMENT]" time="0.000"><failure message="AssertionError: DEPARTMENT='Platform Engineering' not in nested table&#10;assert 'Platform Engineering' in ''">output_doc = &lt;docx.document.Document object at 0x7f2dcf1e4cb0&gt;
+employee_data = {'BASE_SALARY': '185,000', 'CANDIDATE_FULL_NAME': 'Sarah Chen', 'CITY': 'San Jose', 'COMPANY_NAME': 'Nexus Technologies Inc.', ...}
+field = 'DEPARTMENT'
+
+    @pytest.mark.parametrize("field", NESTED_TABLE_FIELDS)
+    def test_nested_table_value(output_doc, employee_data, field):
+        """Values in nested tables should be correctly replaced."""
+        nested_text = get_nested_table_text(output_doc)
+        expected = employee_data[field]
+&gt;       assert expected in nested_text, f"{field}='{expected}' not in nested table"
+E       AssertionError: DEPARTMENT='Platform Engineering' not in nested table
+E       assert 'Platform Engineering' in ''
+
+/verifier/test_outputs.py:129: AssertionError</failure></testcase><testcase classname="test_outputs" name="test_nested_table_value[BASE_SALARY]" time="0.000"><failure message="AssertionError: BASE_SALARY='185,000' not in nested table&#10;assert '185,000' in ''">output_doc = &lt;docx.document.Document object at 0x7f2dcf1e4cb0&gt;
+employee_data = {'BASE_SALARY': '185,000', 'CANDIDATE_FULL_NAME': 'Sarah Chen', 'CITY': 'San Jose', 'COMPANY_NAME': 'Nexus Technologies Inc.', ...}
+field = 'BASE_SALARY'
+
+    @pytest.mark.parametrize("field", NESTED_TABLE_FIELDS)
+    def test_nested_table_value(output_doc, employee_data, field):
+        """Values in nested tables should be correctly replaced."""
+        nested_text = get_nested_table_text(output_doc)
+        expected = employee_data[field]
+&gt;       assert expected in nested_text, f"{field}='{expected}' not in nested table"
+E       AssertionError: BASE_SALARY='185,000' not in nested table
+E       assert '185,000' in ''
+
+/verifier/test_outputs.py:129: AssertionError</failure></testcase><testcase classname="test_outputs" name="test_nested_table_value[SIGNING_BONUS]" time="0.000"><failure message="AssertionError: SIGNING_BONUS='25,000' not in nested table&#10;assert '25,000' in ''">output_doc = &lt;docx.document.Document object at 0x7f2dcf1e4cb0&gt;
+employee_data = {'BASE_SALARY': '185,000', 'CANDIDATE_FULL_NAME': 'Sarah Chen', 'CITY': 'San Jose', 'COMPANY_NAME': 'Nexus Technologies Inc.', ...}
+field = 'SIGNING_BONUS'
+
+    @pytest.mark.parametrize("field", NESTED_TABLE_FIELDS)
+    def test_nested_table_value(output_doc, employee_data, field):
+        """Values in nested tables should be correctly replaced."""
+        nested_text = get_nested_table_text(output_doc)
+        expected = employee_data[field]
+&gt;       assert expected in nested_text, f"{field}='{expected}' not in nested table"
+E       AssertionError: SIGNING_BONUS='25,000' not in nested table
+E       assert '25,000' in ''
+
+/verifier/test_outputs.py:129: AssertionError</failure></testcase><testcase classname="test_outputs" name="test_nested_table_value[EQUITY_SHARES]" time="0.000"><failure message="AssertionError: EQUITY_SHARES='5,000' not in nested table&#10;assert '5,000' in ''">output_doc = &lt;docx.document.Document object at 0x7f2dcf1e4cb0&gt;
+employee_data = {'BASE_SALARY': '185,000', 'CANDIDATE_FULL_NAME': 'Sarah Chen', 'CITY': 'San Jose', 'COMPANY_NAME': 'Nexus Technologies Inc.', ...}
+field = 'EQUITY_SHARES'
+
+    @pytest.mark.parametrize("field", NESTED_TABLE_FIELDS)
+    def test_nested_table_value(output_doc, employee_data, field):
+        """Values in nested tables should be correctly replaced."""
+        nested_text = get_nested_table_text(output_doc)
+        expected = employee_data[field]
+&gt;       assert expected in nested_text, f"{field}='{expected}' not in nested table"
+E       AssertionError: EQUITY_SHARES='5,000' not in nested table
+E       assert '5,000' in ''
+
+/verifier/test_outputs.py:129: AssertionError</failure></testcase><testcase classname="test_outputs" name="test_nested_table_value[MANAGER_NAME]" time="0.000"><failure message="AssertionError: MANAGER_NAME='Michael Rodriguez' not in nested table&#10;assert 'Michael Rodriguez' in ''">output_doc = &lt;docx.document.Document object at 0x7f2dcf1e4cb0&gt;
+employee_data = {'BASE_SALARY': '185,000', 'CANDIDATE_FULL_NAME': 'Sarah Chen', 'CITY': 'San Jose', 'COMPANY_NAME': 'Nexus Technologies Inc.', ...}
+field = 'MANAGER_NAME'
+
+    @pytest.mark.parametrize("field", NESTED_TABLE_FIELDS)
+    def test_nested_table_value(output_doc, employee_data, field):
+        """Values in nested tables should be correctly replaced."""
+        nested_text = get_nested_table_text(output_doc)
+        expected = employee_data[field]
+&gt;       assert expected in nested_text, f"{field}='{expected}' not in nested table"
+E       AssertionError: MANAGER_NAME='Michael Rodriguez' not in nested table
+E       assert 'Michael Rodriguez' in ''
+
+/verifier/test_outputs.py:129: AssertionError</failure></testcase><testcase classname="test_outputs" name="test_conditional_section" time="0.001" /></testsuite></testsuites>

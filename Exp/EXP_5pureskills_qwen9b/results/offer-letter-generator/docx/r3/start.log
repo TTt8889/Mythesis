@@ -1,0 +1,10 @@
+COMMAND: /data/yaominghao/tyf/Mythesis/docker/docker start exp5__offer-letter-generator__docx__s2
+RETURN_CODE: 0
+TIMED_OUT: False
+
+--- STDOUT ---
+exp5__offer-letter-generator__docx__s2
+
+
+--- STDERR ---
+

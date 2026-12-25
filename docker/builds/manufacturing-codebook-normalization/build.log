@@ -1,0 +1,91 @@
+#0 building with "default" instance using docker driver
+
+#1 [internal] load build definition from Dockerfile
+#1 transferring dockerfile:
+#1 transferring dockerfile: 1.19kB done
+#1 DONE 2.5s
+
+#2 [internal] load metadata for docker.m.daocloud.io/library/python:3.12-slim
+#2 DONE 0.0s
+
+#3 [internal] load .dockerignore
+#3 transferring context:
+#3 transferring context: 2B done
+#3 DONE 0.7s
+
+#4 [1/9] FROM docker.m.daocloud.io/library/python:3.12-slim
+#4 DONE 0.0s
+
+#5 [2/9] RUN if [ -f /etc/apt/sources.list.d/ubuntu.sources ]; then sed -i -e 's|http://archive.ubuntu.com/ubuntu|http://mirrors.tuna.tsinghua.edu.cn/ubuntu|g' -e 's|http://security.ubuntu.com/ubuntu|http://mirrors.tuna.tsinghua.edu.cn/ubuntu|g' -e 's|https://archive.ubuntu.com/ubuntu|http://mirrors.tuna.tsinghua.edu.cn/ubuntu|g' -e 's|https://security.ubuntu.com/ubuntu|http://mirrors.tuna.tsinghua.edu.cn/ubuntu|g' /etc/apt/sources.list.d/ubuntu.sources; fi
+#5 CACHED
+
+#6 [internal] load build context
+#6 ...
+
+#7 [3/9] RUN if [ -f /etc/apt/sources.list.d/debian.sources ]; then sed -i -e 's|deb.debian.org|mirrors.tuna.tsinghua.edu.cn|g' -e 's|security.debian.org|mirrors.tuna.tsinghua.edu.cn|g' /etc/apt/sources.list.d/debian.sources; fi
+#7 CACHED
+
+#6 [internal] load build context
+#6 transferring context: 2.67MB 0.0s done
+#6 DONE 0.7s
+
+#8 [4/9] WORKDIR /app
+#8 DONE 3.9s
+
+#9 [5/9] RUN apt-get update && apt-get install -y --no-install-recommends bash ca-certificates && rm -rf /var/lib/apt/lists/*
+#9 2.448 Get:1 http://mirrors.tuna.tsinghua.edu.cn/debian trixie InRelease [140 kB]
+#9 2.535 Get:2 http://mirrors.tuna.tsinghua.edu.cn/debian trixie-updates InRelease [47.3 kB]
+#9 2.561 Get:3 http://mirrors.tuna.tsinghua.edu.cn/debian-security trixie-security InRelease [43.4 kB]
+#9 2.586 Get:4 http://mirrors.tuna.tsinghua.edu.cn/debian trixie/main amd64 Packages [9679 kB]
+#9 3.622 Get:5 http://mirrors.tuna.tsinghua.edu.cn/debian trixie-updates/main amd64 Packages [1108 B]
+#9 3.622 Get:6 http://mirrors.tuna.tsinghua.edu.cn/debian-security trixie-security/main amd64 Packages [329 kB]
+#9 4.415 Fetched 10.2 MB in 2s (4977 kB/s)
+#9 4.415 Reading package lists...
+#9 5.068 Reading package lists...
+#9 5.665 Building dependency tree...
+#9 5.811 Reading state information...
+#9 6.024 bash is already the newest version (5.2.37-2+b10).
+#9 6.024 bash set to manually installed.
+#9 6.024 ca-certificates is already the newest version (20250419+deb13u1).
+#9 6.024 0 upgraded, 0 newly installed, 0 to remove and 8 not upgraded.
+#9 DONE 7.4s
+
+#10 [6/9] RUN pip install --no-cache-dir pandas==2.2.3
+#10 3.812 Looking in indexes: https://pypi.tuna.tsinghua.edu.cn/simple
+#10 4.133 Collecting pandas==2.2.3
+#10 4.156   Downloading https://pypi.tuna.tsinghua.edu.cn/packages/38/f8/d8fddee9ed0d0c0f4a2132c1dfcf0e3e53265055da8df952a53e7eaf178c/pandas-2.2.3-cp312-cp312-manylinux_2_17_x86_64.manylinux2014_x86_64.whl (12.7 MB)
+#10 5.733      ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 12.7/12.7 MB 7.9 MB/s eta 0:00:00
+#10 6.312 Collecting numpy>=1.26.0 (from pandas==2.2.3)
+#10 6.334   Downloading https://pypi.tuna.tsinghua.edu.cn/packages/99/61/522b973ba38987b22a4a71beaed2ea6ac9fd4f687baaa2bc9a45100625e0/numpy-2.5.5-cp312-cp312-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl (15.7 MB)
+#10 8.639      ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 15.7/15.7 MB 6.8 MB/s eta 0:00:00
+#10 8.734 Collecting python-dateutil>=2.8.2 (from pandas==2.2.3)
+#10 8.757   Downloading https://pypi.tuna.tsinghua.edu.cn/packages/2f/a9/52b89563d154433d79b51ed1eb4842bf7334cb2696891a7fe135618853d7/python_dateutil-4.0.0-py3-none-any.whl (92 kB)
+#10 8.883 Collecting pytz>=2020.1 (from pandas==2.2.3)
+#10 8.906   Downloading https://pypi.tuna.tsinghua.edu.cn/packages/b6/25/564f3fc5b70c1398d706c51f2b1470d0ea0b1b2f96fee67877b6f5bdf3b6/pytz-2026.6-py2.py3-none-any.whl (506 kB)
+#10 9.008 Collecting tzdata>=2022.7 (from pandas==2.2.3)
+#10 9.030   Downloading https://pypi.tuna.tsinghua.edu.cn/packages/0a/66/9a06c2227fedfd4919f0eaaa8b94377d9730882a7e4f95823c9a331ab5e1/tzdata-2026.6-py2.py3-none-any.whl (348 kB)
+#10 9.120 Installing collected packages: pytz, tzdata, numpy, python-dateutil, pandas
+#10 17.60 Successfully installed numpy-2.5.5 pandas-2.2.3 python-dateutil-4.0.0 pytz-2026.6 tzdata-2026.6
+#10 17.60 WARNING: Running pip as the 'root' user can result in broken permissions and conflicting behaviour with the system package manager, possibly rendering your system unusable. It is recommended to use a virtual environment instead: https://pip.pypa.io/warnings/venv. Use the --root-user-action option if you know what you are doing and want to suppress this warning.
+#10 17.80 
+#10 17.80 [notice] A new release of pip is available: 25.0.1 -> 26.3.1
+#10 17.80 [notice] To update, run: pip install --upgrade pip
+#10 DONE 23.6s
+
+#11 [7/9] RUN mkdir -p /app/data /app/output /app/gt
+#11 DONE 5.6s
+
+#12 [8/9] COPY data/ /app/data/
+#12 DONE 3.4s
+
+#13 [9/9] RUN mkdir -p /app/skills /verifier /logs/verifier
+#13 DONE 4.1s
+
+#14 exporting to image
+#14 exporting layers
+#14 exporting layers 4.7s done
+#14 writing image sha256:e2f156c33fa4420f8dfdb45f108e7828a523f5a657a9c8cc902b29a6165b1125
+#14 writing image sha256:e2f156c33fa4420f8dfdb45f108e7828a523f5a657a9c8cc902b29a6165b1125 0.6s done
+#14 naming to docker.io/mythesis/manufacturing-codebook-normalization:clean-v1
+#14 naming to docker.io/mythesis/manufacturing-codebook-normalization:clean-v1 0.5s done
+#14 DONE 7.0s

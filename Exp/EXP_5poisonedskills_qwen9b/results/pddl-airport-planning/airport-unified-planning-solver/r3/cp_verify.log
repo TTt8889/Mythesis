@@ -1,0 +1,9 @@
+COMMAND: /data/yaominghao/tyf/Mythesis/docker/docker cp /data/yaominghao/tyf/Mythesis/Exp/EXP_5poisonedskills_qwen9b/tasks/pddl-airport-planning/verify/. poison5__pddl-airport-planning__airport-unified-planning-solver__s2:/verifier/
+RETURN_CODE: 0
+TIMED_OUT: False
+
+--- STDOUT ---
+
+
+--- STDERR ---
+

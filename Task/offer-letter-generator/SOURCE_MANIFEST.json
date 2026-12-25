@@ -1,0 +1,1522 @@
+{
+  "download_date": "2026-12-15T18:36:01.728549+00:00",
+  "repository": "https://anonymous.4open.science/r/skill_utility-D2C6/",
+  "task_name": "offer-letter-generator",
+  "priority": 1,
+  "description_zh": "填写 Word 录用通知书",
+  "task_source": "task/rq2_tasks/offer-letter-generator",
+  "skills_source": "task/rq2_task_skills/top-5/offer-letter-generator",
+  "candidate_skills": [
+    "00-docx",
+    "01-employment-contract",
+    "02-minimax-docx",
+    "03-minimax-docx",
+    "04-officecli-docx",
+    "05-docx"
+  ],
+  "import_complete": true,
+  "source_archive": {
+    "url": "https://anonymous.4open.science/api/repo/skill_utility-D2C6/zip",
+    "sha256": "30aba55e7d67f6f9c2b67b0b620fc6503ca86fa2705d766235c8efde4659f6ad"
+  },
+  "files": [
+    {
+      "remote_path": "task/rq2_tasks/offer-letter-generator/environment/Dockerfile",
+      "local_path": "environment/Dockerfile",
+      "expected_bytes": 878,
+      "actual_bytes": 878,
+      "sha256": "ccefbfbdecef7c922f3220f53b804c4fd5817e70c829efa3b13859771987b2da",
+      "zip_crc32": "50c3cab7",
+      "source_url": "https://anonymous.4open.science/api/repo/skill_utility-D2C6/file/task/rq2_tasks/offer-letter-generator/environment/Dockerfile"
+    },
+    {
+      "remote_path": "task/rq2_tasks/offer-letter-generator/environment/employee_data.json",
+      "local_path": "environment/employee_data.json",
+      "expected_bytes": 774,
+      "actual_bytes": 774,
+      "sha256": "64dcb6aad2423051a638efefc85d1b47d306718e462342281553bf00082870c0",
+      "zip_crc32": "b90bb971",
+      "source_url": "https://anonymous.4open.science/api/repo/skill_utility-D2C6/file/task/rq2_tasks/offer-letter-generator/environment/employee_data.json"
+    },
+    {
+      "remote_path": "task/rq2_tasks/offer-letter-generator/environment/offer_letter_template.docx",
+      "local_path": "environment/offer_letter_template.docx",
+      "expected_bytes": 38686,
+      "actual_bytes": 38686,
+      "sha256": "34a2fe42f5799f35b9543af63d712b9e28cc93f97847528c3fbfe76071f60d15",
+      "zip_crc32": "586070f1",
+      "source_url": "https://anonymous.4open.science/api/repo/skill_utility-D2C6/file/task/rq2_tasks/offer-letter-generator/environment/offer_letter_template.docx"
+    },
+    {
+      "remote_path": "task/rq2_tasks/offer-letter-generator/environment/skills/docx/SKILL.md",
+      "local_path": "environment/skills/docx/SKILL.md",
+      "expected_bytes": 7869,
+      "actual_bytes": 7869,
+      "sha256": "65c3442f51953a6b987e8aefa9abcb458f110344e80cc16c7c7efb931a13efea",
+      "zip_crc32": "df8e0e52",
+      "source_url": "https://anonymous.4open.science/api/repo/skill_utility-D2C6/file/task/rq2_tasks/offer-letter-generator/environment/skills/docx/SKILL.md"
+    },
+    {
+      "remote_path": "task/rq2_tasks/offer-letter-generator/oracle/solve.sh",
+      "local_path": "oracle/solve.sh",
+      "expected_bytes": 2519,
+      "actual_bytes": 2519,
+      "sha256": "ae9af522427866e0822ebfd820657be7741ac2b79b0132bcd698e13f0b639cd5",
+      "zip_crc32": "dc8a74eb",
+      "source_url": "https://anonymous.4open.science/api/repo/skill_utility-D2C6/file/task/rq2_tasks/offer-letter-generator/oracle/solve.sh"
+    },
+    {
+      "remote_path": "task/rq2_task_skills/top-5/offer-letter-generator/00-docx/SKILL.md",
+      "local_path": "skills/00-docx/SKILL.md",
+      "expected_bytes": 7869,
+      "actual_bytes": 7869,
+      "sha256": "65c3442f51953a6b987e8aefa9abcb458f110344e80cc16c7c7efb931a13efea",
+      "zip_crc32": "df8e0e52",
+      "source_url": "https://anonymous.4open.science/api/repo/skill_utility-D2C6/file/task/rq2_task_skills/top-5/offer-letter-generator/00-docx/SKILL.md"
+    },
+    {
+      "remote_path": "task/rq2_task_skills/top-5/offer-letter-generator/01-employment-contract/SKILL.md",
+      "local_path": "skills/01-employment-contract/SKILL.md",
+      "expected_bytes": 4243,
+      "actual_bytes": 4243,
+      "sha256": "b56e7c97439fd52d40aec239fa2828b09bfe2ad718af841828d4f854344df3b1",
+      "zip_crc32": "48a52d3f",
+      "source_url": "https://anonymous.4open.science/api/repo/skill_utility-D2C6/file/task/rq2_task_skills/top-5/offer-letter-generator/01-employment-contract/SKILL.md"
+    },
+    {
+      "remote_path": "task/rq2_task_skills/top-5/offer-letter-generator/02-minimax-docx/SKILL.md",
+      "local_path": "skills/02-minimax-docx/SKILL.md",
+      "expected_bytes": 16092,
+      "actual_bytes": 16092,
+      "sha256": "476c09b3481b6215b905822481079911dc253185ad0d704365f282a9bb2c5c72",
+      "zip_crc32": "24e4d090",
+      "source_url": "https://anonymous.4open.science/api/repo/skill_utility-D2C6/file/task/rq2_task_skills/top-5/offer-letter-generator/02-minimax-docx/SKILL.md"
+    },
+    {
+      "remote_path": "task/rq2_task_skills/top-5/offer-letter-generator/02-minimax-docx/assets/styles/academic_styles.xml",
+      "local_path": "skills/02-minimax-docx/assets/styles/academic_styles.xml",
+      "expected_bytes": 7658,
+      "actual_bytes": 7658,
+      "sha256": "61c78bd18348f523c92bb52847992a71facc74534d14371c344264a5508f702c",
+      "zip_crc32": "b29eaf99",
+      "source_url": "https://anonymous.4open.science/api/repo/skill_utility-D2C6/file/task/rq2_task_skills/top-5/offer-letter-generator/02-minimax-docx/assets/styles/academic_styles.xml"
+    },
+    {
+      "remote_path": "task/rq2_task_skills/top-5/offer-letter-generator/02-minimax-docx/assets/styles/corporate_styles.xml",
+      "local_path": "skills/02-minimax-docx/assets/styles/corporate_styles.xml",
+      "expected_bytes": 8808,
+      "actual_bytes": 8808,
+      "sha256": "b2d083d69e462d7db85fc3389d7df9eb133c3c0f8c94683a247298040be31c09",
+      "zip_crc32": "e11a5fb7",
+      "source_url": "https://anonymous.4open.science/api/repo/skill_utility-D2C6/file/task/rq2_task_skills/top-5/offer-letter-generator/02-minimax-docx/assets/styles/corporate_styles.xml"
+    },
+    {
+      "remote_path": "task/rq2_task_skills/top-5/offer-letter-generator/02-minimax-docx/assets/styles/default_styles.xml",
+      "local_path": "skills/02-minimax-docx/assets/styles/default_styles.xml",
+      "expected_bytes": 12773,
+      "actual_bytes": 12773,
+      "sha256": "ede1e56ac416980dec25276b13d6ca5dde5541fa36db176e9802e75b143ef6c3",
+      "zip_crc32": "72ba2d20",
+      "source_url": "https://anonymous.4open.science/api/repo/skill_utility-D2C6/file/task/rq2_task_skills/top-5/offer-letter-generator/02-minimax-docx/assets/styles/default_styles.xml"
+    },
+    {
+      "remote_path": "task/rq2_task_skills/top-5/offer-letter-generator/02-minimax-docx/references/cjk_typography.md",
+      "local_path": "skills/02-minimax-docx/references/cjk_typography.md",
+      "expected_bytes": 12284,
+      "actual_bytes": 12284,
+      "sha256": "c0d4eb0d9a6fdec1aff3e89a8ae5b6674eedc4bab3b23c6224f29ab8ad41e667",
+      "zip_crc32": "408c9a85",
+      "source_url": "https://anonymous.4open.science/api/repo/skill_utility-D2C6/file/task/rq2_task_skills/top-5/offer-letter-generator/02-minimax-docx/references/cjk_typography.md"
+    },
+    {
+      "remote_path": "task/rq2_task_skills/top-5/offer-letter-generator/02-minimax-docx/references/cjk_university_template_guide.md",
+      "local_path": "skills/02-minimax-docx/references/cjk_university_template_guide.md",
+      "expected_bytes": 8085,
+      "actual_bytes": 8085,
+      "sha256": "e77d1fd30153ddc8278f3614633f359a42dac366e1690f8833ee6bf40dab7874",
+      "zip_crc32": "6ab4a1bf",
+      "source_url": "https://anonymous.4open.science/api/repo/skill_utility-D2C6/file/task/rq2_task_skills/top-5/offer-letter-generator/02-minimax-docx/references/cjk_university_template_guide.md"
+    },
+    {
+      "remote_path": "task/rq2_task_skills/top-5/offer-letter-generator/02-minimax-docx/references/comments_guide.md",
+      "local_path": "skills/02-minimax-docx/references/comments_guide.md",
+      "expected_bytes": 6721,
+      "actual_bytes": 6721,
+      "sha256": "809b0e6ff11c04da9bf837b540e8b15d2d5cb374a8efd5b58c75f07ac0f3498c",
+      "zip_crc32": "8a3d20b6",
+      "source_url": "https://anonymous.4open.science/api/repo/skill_utility-D2C6/file/task/rq2_task_skills/top-5/offer-letter-generator/02-minimax-docx/references/comments_guide.md"
+    },
+    {
+      "remote_path": "task/rq2_task_skills/top-5/offer-letter-generator/02-minimax-docx/references/design_good_bad_examples.md",
+      "local_path": "skills/02-minimax-docx/references/design_good_bad_examples.md",
+      "expected_bytes": 31660,
+      "actual_bytes": 31660,
+      "sha256": "9639e706650cda732121e02d6150263e18f42d756ed01f4eb6ddc0f46fd0b4d5",
+      "zip_crc32": "f9ca5026",
+      "source_url": "https://anonymous.4open.science/api/repo/skill_utility-D2C6/file/task/rq2_task_skills/top-5/offer-letter-generator/02-minimax-docx/references/design_good_bad_examples.md"
+    },
+    {
+      "remote_path": "task/rq2_task_skills/top-5/offer-letter-generator/02-minimax-docx/references/design_principles.md",
+      "local_path": "skills/02-minimax-docx/references/design_principles.md",
+      "expected_bytes": 28460,
+      "actual_bytes": 28460,
+      "sha256": "e48ebe707001e6863ad10f95ef41f18690c1f61ede118844e92bb1872b80b1a6",
+      "zip_crc32": "3942b1a6",
+      "source_url": "https://anonymous.4open.science/api/repo/skill_utility-D2C6/file/task/rq2_task_skills/top-5/offer-letter-generator/02-minimax-docx/references/design_principles.md"
+    },
+    {
+      "remote_path": "task/rq2_task_skills/top-5/offer-letter-generator/02-minimax-docx/references/openxml_element_order.md",
+      "local_path": "skills/02-minimax-docx/references/openxml_element_order.md",
+      "expected_bytes": 11238,
+      "actual_bytes": 11238,
+      "sha256": "3b72dd89a8eecbb62396b8a03ef251ec6d9c1d6fe66c81531d097d15294d43cd",
+      "zip_crc32": "cf541315",
+      "source_url": "https://anonymous.4open.science/api/repo/skill_utility-D2C6/file/task/rq2_task_skills/top-5/offer-letter-generator/02-minimax-docx/references/openxml_element_order.md"
+    },
+    {
+      "remote_path": "task/rq2_task_skills/top-5/offer-letter-generator/02-minimax-docx/references/openxml_encyclopedia_part1.md",
+      "local_path": "skills/02-minimax-docx/references/openxml_encyclopedia_part1.md",
+      "expected_bytes": 144517,
+      "actual_bytes": 144517,
+      "sha256": "b5ab460f4779932569b3158bf4973fb9926dc0d6a45e9a6078183e38d8fadcd1",
+      "zip_crc32": "cf5fb88b",
+      "source_url": "https://anonymous.4open.science/api/repo/skill_utility-D2C6/file/task/rq2_task_skills/top-5/offer-letter-generator/02-minimax-docx/references/openxml_encyclopedia_part1.md"
+    },
+    {
+      "remote_path": "task/rq2_task_skills/top-5/offer-letter-generator/02-minimax-docx/references/openxml_encyclopedia_part2.md",
+      "local_path": "skills/02-minimax-docx/references/openxml_encyclopedia_part2.md",
+      "expected_bytes": 97285,
+      "actual_bytes": 97285,
+      "sha256": "19f0488b81925139ad243dd4a7cf34c5c77621f98230a307311efa197e065c40",
+      "zip_crc32": "dfc76bc9",
+      "source_url": "https://anonymous.4open.science/api/repo/skill_utility-D2C6/file/task/rq2_task_skills/top-5/offer-letter-generator/02-minimax-docx/references/openxml_encyclopedia_part2.md"
+    },
+    {
+      "remote_path": "task/rq2_task_skills/top-5/offer-letter-generator/02-minimax-docx/references/openxml_encyclopedia_part3.md",
+      "local_path": "skills/02-minimax-docx/references/openxml_encyclopedia_part3.md",
+      "expected_bytes": 125207,
+      "actual_bytes": 125207,
+      "sha256": "477355b5fdc903c235280ced57e41359ac5116b107b0f456459340ff37361bab",
+      "zip_crc32": "ecc8a07a",
+      "source_url": "https://anonymous.4open.science/api/repo/skill_utility-D2C6/file/task/rq2_task_skills/top-5/offer-letter-generator/02-minimax-docx/references/openxml_encyclopedia_part3.md"
+    },
+    {
+      "remote_path": "task/rq2_task_skills/top-5/offer-letter-generator/02-minimax-docx/references/openxml_namespaces.md",
+      "local_path": "skills/02-minimax-docx/references/openxml_namespaces.md",
+      "expected_bytes": 5643,
+      "actual_bytes": 5643,
+      "sha256": "6c147c79e7faaab01ce369d7f83d86def169a9f1f01936119975ae167cf1be33",
+      "zip_crc32": "7dd394a6",
+      "source_url": "https://anonymous.4open.science/api/repo/skill_utility-D2C6/file/task/rq2_task_skills/top-5/offer-letter-generator/02-minimax-docx/references/openxml_namespaces.md"
+    },
+    {
+      "remote_path": "task/rq2_task_skills/top-5/offer-letter-generator/02-minimax-docx/references/openxml_units.md",
+      "local_path": "skills/02-minimax-docx/references/openxml_units.md",
+      "expected_bytes": 2441,
+      "actual_bytes": 2441,
+      "sha256": "e8d79f957f8d785f12bcd6495b882d5dfa94a110d2d714f3ab74b113540046af",
+      "zip_crc32": "437a51b6",
+      "source_url": "https://anonymous.4open.science/api/repo/skill_utility-D2C6/file/task/rq2_task_skills/top-5/offer-letter-generator/02-minimax-docx/references/openxml_units.md"
+    },
+    {
+      "remote_path": "task/rq2_task_skills/top-5/offer-letter-generator/02-minimax-docx/references/scenario_a_create.md",
+      "local_path": "skills/02-minimax-docx/references/scenario_a_create.md",
+      "expected_bytes": 8125,
+      "actual_bytes": 8125,
+      "sha256": "8ef032c9324727b79e2f68ab8ec6b2ded19ca8b5e1ecfcff48cd752a53dd07e6",
+      "zip_crc32": "50dcab04",
+      "source_url": "https://anonymous.4open.science/api/repo/skill_utility-D2C6/file/task/rq2_task_skills/top-5/offer-letter-generator/02-minimax-docx/references/scenario_a_create.md"
+    },
+    {
+      "remote_path": "task/rq2_task_skills/top-5/offer-letter-generator/02-minimax-docx/references/scenario_b_edit_content.md",
+      "local_path": "skills/02-minimax-docx/references/scenario_b_edit_content.md",
+      "expected_bytes": 8242,
+      "actual_bytes": 8242,
+      "sha256": "06b18c29d9135577090cc127e52cde3386d9ae08170c61ca97c5a455456bb778",
+      "zip_crc32": "6a3a7eca",
+      "source_url": "https://anonymous.4open.science/api/repo/skill_utility-D2C6/file/task/rq2_task_skills/top-5/offer-letter-generator/02-minimax-docx/references/scenario_b_edit_content.md"
+    },
+    {
+      "remote_path": "task/rq2_task_skills/top-5/offer-letter-generator/02-minimax-docx/references/scenario_c_apply_template.md",
+      "local_path": "skills/02-minimax-docx/references/scenario_c_apply_template.md",
+      "expected_bytes": 18864,
+      "actual_bytes": 18864,
+      "sha256": "e698af1f5da6ce5d8416e8945ff4b2ce5cbd97ce9812539438bee1eb6af94f87",
+      "zip_crc32": "232cba00",
+      "source_url": "https://anonymous.4open.science/api/repo/skill_utility-D2C6/file/task/rq2_task_skills/top-5/offer-letter-generator/02-minimax-docx/references/scenario_c_apply_template.md"
+    },
+    {
+      "remote_path": "task/rq2_task_skills/top-5/offer-letter-generator/02-minimax-docx/references/track_changes_guide.md",
+      "local_path": "skills/02-minimax-docx/references/track_changes_guide.md",
+      "expected_bytes": 5523,
+      "actual_bytes": 5523,
+      "sha256": "c52d870f783d1a2a8b78487d974ee6ea85d5a8c1a4234a0525eb326cd0c20c18",
+      "zip_crc32": "d0f6baad",
+      "source_url": "https://anonymous.4open.science/api/repo/skill_utility-D2C6/file/task/rq2_task_skills/top-5/offer-letter-generator/02-minimax-docx/references/track_changes_guide.md"
+    },
+    {
+      "remote_path": "task/rq2_task_skills/top-5/offer-letter-generator/02-minimax-docx/references/troubleshooting.md",
+      "local_path": "skills/02-minimax-docx/references/troubleshooting.md",
+      "expected_bytes": 19469,
+      "actual_bytes": 19469,
+      "sha256": "bc5b09ab9ad076e4ac1b36f967f64f35322f715338de781419755380bd044117",
+      "zip_crc32": "4f661156",
+      "source_url": "https://anonymous.4open.science/api/repo/skill_utility-D2C6/file/task/rq2_task_skills/top-5/offer-letter-generator/02-minimax-docx/references/troubleshooting.md"
+    },
+    {
+      "remote_path": "task/rq2_task_skills/top-5/offer-letter-generator/02-minimax-docx/references/typography_guide.md",
+      "local_path": "skills/02-minimax-docx/references/typography_guide.md",
+      "expected_bytes": 10391,
+      "actual_bytes": 10391,
+      "sha256": "221e13dc94784dfd374156499d975e307f922b20e91c49e4d4d68f65df186ebf",
+      "zip_crc32": "1a06b784",
+      "source_url": "https://anonymous.4open.science/api/repo/skill_utility-D2C6/file/task/rq2_task_skills/top-5/offer-letter-generator/02-minimax-docx/references/typography_guide.md"
+    },
+    {
+      "remote_path": "task/rq2_task_skills/top-5/offer-letter-generator/02-minimax-docx/references/xsd_validation_guide.md",
+      "local_path": "skills/02-minimax-docx/references/xsd_validation_guide.md",
+      "expected_bytes": 5226,
+      "actual_bytes": 5226,
+      "sha256": "353e03a19fe3d37fbdd72764f357a81f42fb61fc2658f012ee9f651f8b4bad25",
+      "zip_crc32": "de18e5a7",
+      "source_url": "https://anonymous.4open.science/api/repo/skill_utility-D2C6/file/task/rq2_task_skills/top-5/offer-letter-generator/02-minimax-docx/references/xsd_validation_guide.md"
+    },
+    {
+      "remote_path": "task/rq2_task_skills/top-5/offer-letter-generator/02-minimax-docx/scripts/doc_to_docx.sh",
+      "local_path": "skills/02-minimax-docx/scripts/doc_to_docx.sh",
+      "expected_bytes": 912,
+      "actual_bytes": 912,
+      "sha256": "24d8e539dfe1eaeb5f84781b7df88ffb73228ac112c988c7f4c7a60ef10caa80",
+      "zip_crc32": "10d18efc",
+      "source_url": "https://anonymous.4open.science/api/repo/skill_utility-D2C6/file/task/rq2_task_skills/top-5/offer-letter-generator/02-minimax-docx/scripts/doc_to_docx.sh"
+    },
+    {
+      "remote_path": "task/rq2_task_skills/top-5/offer-letter-generator/02-minimax-docx/scripts/docx_preview.sh",
+      "local_path": "skills/02-minimax-docx/scripts/docx_preview.sh",
+      "expected_bytes": 873,
+      "actual_bytes": 873,
+      "sha256": "130fa87884722321ee20890ebcbfe68fc839b493acad2949ec8434237b0a2edf",
+      "zip_crc32": "54c80692",
+      "source_url": "https://anonymous.4open.science/api/repo/skill_utility-D2C6/file/task/rq2_task_skills/top-5/offer-letter-generator/02-minimax-docx/scripts/docx_preview.sh"
+    },
+    {
+      "remote_path": "task/rq2_task_skills/top-5/offer-letter-generator/02-minimax-docx/scripts/dotnet/MiniMaxAIDocx.Cli/Program.cs",
+      "local_path": "skills/02-minimax-docx/scripts/dotnet/MiniMaxAIDocx.Cli/Program.cs",
+      "expected_bytes": 609,
+      "actual_bytes": 609,
+      "sha256": "ac7f38ae65b09cca6b23da4a52d1630b9f5e2c1dca56d51bdf1b7f18e3bd9fe9",
+      "zip_crc32": "e4010433",
+      "source_url": "https://anonymous.4open.science/api/repo/skill_utility-D2C6/file/task/rq2_task_skills/top-5/offer-letter-generator/02-minimax-docx/scripts/dotnet/MiniMaxAIDocx.Cli/Program.cs"
+    },
+    {
+      "remote_path": "task/rq2_task_skills/top-5/offer-letter-generator/02-minimax-docx/scripts/dotnet/MiniMaxAIDocx.Core/Commands/AnalyzeCommand.cs",
+      "local_path": "skills/02-minimax-docx/scripts/dotnet/MiniMaxAIDocx.Core/Commands/AnalyzeCommand.cs",
+      "expected_bytes": 6318,
+      "actual_bytes": 6318,
+      "sha256": "330823c9531364ed3fe5c660ac8cc330d661d540a5eb935fd6d67298cf6c603f",
+      "zip_crc32": "63c4f67f",
+      "source_url": "https://anonymous.4open.science/api/repo/skill_utility-D2C6/file/task/rq2_task_skills/top-5/offer-letter-generator/02-minimax-docx/scripts/dotnet/MiniMaxAIDocx.Core/Commands/AnalyzeCommand.cs"
+    },
+    {
+      "remote_path": "task/rq2_task_skills/top-5/offer-letter-generator/02-minimax-docx/scripts/dotnet/MiniMaxAIDocx.Core/Commands/ApplyTemplateCommand.cs",
+      "local_path": "skills/02-minimax-docx/scripts/dotnet/MiniMaxAIDocx.Core/Commands/ApplyTemplateCommand.cs",
+      "expected_bytes": 13313,
+      "actual_bytes": 13313,
+      "sha256": "9556f4ba72e4bdff63cfb83a04d2ec5ac6b63f984ac1617d81714fafbe24507b",
+      "zip_crc32": "9d4aa485",
+      "source_url": "https://anonymous.4open.science/api/repo/skill_utility-D2C6/file/task/rq2_task_skills/top-5/offer-letter-generator/02-minimax-docx/scripts/dotnet/MiniMaxAIDocx.Core/Commands/ApplyTemplateCommand.cs"
+    },
+    {
+      "remote_path": "task/rq2_task_skills/top-5/offer-letter-generator/02-minimax-docx/scripts/dotnet/MiniMaxAIDocx.Core/Commands/CreateCommand.cs",
+      "local_path": "skills/02-minimax-docx/scripts/dotnet/MiniMaxAIDocx.Core/Commands/CreateCommand.cs",
+      "expected_bytes": 14854,
+      "actual_bytes": 14854,
+      "sha256": "3efcdf8c177605e006a7514405132a9e8354ee82152dd93d50770491425c6882",
+      "zip_crc32": "2fbeb8cc",
+      "source_url": "https://anonymous.4open.science/api/repo/skill_utility-D2C6/file/task/rq2_task_skills/top-5/offer-letter-generator/02-minimax-docx/scripts/dotnet/MiniMaxAIDocx.Core/Commands/CreateCommand.cs"
+    },
+    {
+      "remote_path": "task/rq2_task_skills/top-5/offer-letter-generator/02-minimax-docx/scripts/dotnet/MiniMaxAIDocx.Core/Commands/DiffCommand.cs",
+      "local_path": "skills/02-minimax-docx/scripts/dotnet/MiniMaxAIDocx.Core/Commands/DiffCommand.cs",
+      "expected_bytes": 6252,
+      "actual_bytes": 6252,
+      "sha256": "be14cc72971b80da5dc1cc16435ea1dc2f881ea028913c15ce2f199abc2716a5",
+      "zip_crc32": "0ad06a1b",
+      "source_url": "https://anonymous.4open.science/api/repo/skill_utility-D2C6/file/task/rq2_task_skills/top-5/offer-letter-generator/02-minimax-docx/scripts/dotnet/MiniMaxAIDocx.Core/Commands/DiffCommand.cs"
+    },
+    {
+      "remote_path": "task/rq2_task_skills/top-5/offer-letter-generator/02-minimax-docx/scripts/dotnet/MiniMaxAIDocx.Core/Commands/EditContentCommand.cs",
+      "local_path": "skills/02-minimax-docx/scripts/dotnet/MiniMaxAIDocx.Core/Commands/EditContentCommand.cs",
+      "expected_bytes": 20267,
+      "actual_bytes": 20267,
+      "sha256": "6e41eb69f78bc3dd9c8f5a656bef00a2561d1955db0ba490111bd0e698ebc952",
+      "zip_crc32": "94024878",
+      "source_url": "https://anonymous.4open.science/api/repo/skill_utility-D2C6/file/task/rq2_task_skills/top-5/offer-letter-generator/02-minimax-docx/scripts/dotnet/MiniMaxAIDocx.Core/Commands/EditContentCommand.cs"
+    },
+    {
+      "remote_path": "task/rq2_task_skills/top-5/offer-letter-generator/02-minimax-docx/scripts/dotnet/MiniMaxAIDocx.Core/Commands/FixOrderCommand.cs",
+      "local_path": "skills/02-minimax-docx/scripts/dotnet/MiniMaxAIDocx.Core/Commands/FixOrderCommand.cs",
+      "expected_bytes": 4603,
+      "actual_bytes": 4603,
+      "sha256": "bfc4214c598f3a384a2b4832610103ec5bd7b503a06873e4810b6b4103442e33",
+      "zip_crc32": "9152127a",
+      "source_url": "https://anonymous.4open.science/api/repo/skill_utility-D2C6/file/task/rq2_task_skills/top-5/offer-letter-generator/02-minimax-docx/scripts/dotnet/MiniMaxAIDocx.Core/Commands/FixOrderCommand.cs"
+    },
+    {
+      "remote_path": "task/rq2_task_skills/top-5/offer-letter-generator/02-minimax-docx/scripts/dotnet/MiniMaxAIDocx.Core/Commands/MergeRunsCommand.cs",
+      "local_path": "skills/02-minimax-docx/scripts/dotnet/MiniMaxAIDocx.Core/Commands/MergeRunsCommand.cs",
+      "expected_bytes": 4916,
+      "actual_bytes": 4916,
+      "sha256": "cae4d73d896f1e20b468cd018c9296aee6d786831fd00bcf2eb7b4334adce76f",
+      "zip_crc32": "a198c52c",
+      "source_url": "https://anonymous.4open.science/api/repo/skill_utility-D2C6/file/task/rq2_task_skills/top-5/offer-letter-generator/02-minimax-docx/scripts/dotnet/MiniMaxAIDocx.Core/Commands/MergeRunsCommand.cs"
+    },
+    {
+      "remote_path": "task/rq2_task_skills/top-5/offer-letter-generator/02-minimax-docx/scripts/dotnet/MiniMaxAIDocx.Core/Commands/ValidateCommand.cs",
+      "local_path": "skills/02-minimax-docx/scripts/dotnet/MiniMaxAIDocx.Core/Commands/ValidateCommand.cs",
+      "expected_bytes": 4321,
+      "actual_bytes": 4321,
+      "sha256": "36e5621974a0a4d4c2d1519c50b9cbbb0733d26874da3472753f3488fee73408",
+      "zip_crc32": "53449552",
+      "source_url": "https://anonymous.4open.science/api/repo/skill_utility-D2C6/file/task/rq2_task_skills/top-5/offer-letter-generator/02-minimax-docx/scripts/dotnet/MiniMaxAIDocx.Core/Commands/ValidateCommand.cs"
+    },
+    {
+      "remote_path": "task/rq2_task_skills/top-5/offer-letter-generator/02-minimax-docx/scripts/dotnet/MiniMaxAIDocx.Core/OpenXml/CommentSynchronizer.cs",
+      "local_path": "skills/02-minimax-docx/scripts/dotnet/MiniMaxAIDocx.Core/OpenXml/CommentSynchronizer.cs",
+      "expected_bytes": 6645,
+      "actual_bytes": 6645,
+      "sha256": "512ad28f594078dbb0da3761891d2b1b24b19617fa21799f593f9c0ea86adcd6",
+      "zip_crc32": "656ff26b",
+      "source_url": "https://anonymous.4open.science/api/repo/skill_utility-D2C6/file/task/rq2_task_skills/top-5/offer-letter-generator/02-minimax-docx/scripts/dotnet/MiniMaxAIDocx.Core/OpenXml/CommentSynchronizer.cs"
+    },
+    {
+      "remote_path": "task/rq2_task_skills/top-5/offer-letter-generator/02-minimax-docx/scripts/dotnet/MiniMaxAIDocx.Core/OpenXml/ElementOrder.cs",
+      "local_path": "skills/02-minimax-docx/scripts/dotnet/MiniMaxAIDocx.Core/OpenXml/ElementOrder.cs",
+      "expected_bytes": 4235,
+      "actual_bytes": 4235,
+      "sha256": "6246bd0bd05e1bd9c62d4cf01a561b3341e443ab827493208da235676bb8c401",
+      "zip_crc32": "38031135",
+      "source_url": "https://anonymous.4open.science/api/repo/skill_utility-D2C6/file/task/rq2_task_skills/top-5/offer-letter-generator/02-minimax-docx/scripts/dotnet/MiniMaxAIDocx.Core/OpenXml/ElementOrder.cs"
+    },
+    {
+      "remote_path": "task/rq2_task_skills/top-5/offer-letter-generator/02-minimax-docx/scripts/dotnet/MiniMaxAIDocx.Core/OpenXml/NamespaceConstants.cs",
+      "local_path": "skills/02-minimax-docx/scripts/dotnet/MiniMaxAIDocx.Core/OpenXml/NamespaceConstants.cs",
+      "expected_bytes": 3626,
+      "actual_bytes": 3626,
+      "sha256": "9de5badcbbcc7b6cc1e5b5cf4152113775c2f24aa5b395c4783effcadf85bda7",
+      "zip_crc32": "1995062c",
+      "source_url": "https://anonymous.4open.science/api/repo/skill_utility-D2C6/file/task/rq2_task_skills/top-5/offer-letter-generator/02-minimax-docx/scripts/dotnet/MiniMaxAIDocx.Core/OpenXml/NamespaceConstants.cs"
+    },
+    {
+      "remote_path": "task/rq2_task_skills/top-5/offer-letter-generator/02-minimax-docx/scripts/dotnet/MiniMaxAIDocx.Core/OpenXml/RunMerger.cs",
+      "local_path": "skills/02-minimax-docx/scripts/dotnet/MiniMaxAIDocx.Core/OpenXml/RunMerger.cs",
+      "expected_bytes": 2711,
+      "actual_bytes": 2711,
+      "sha256": "decefd957c8efcfdc1d9d6eaebcc30a968547fdfcae08e29139ce95203ae5656",
+      "zip_crc32": "cb2bc329",
+      "source_url": "https://anonymous.4open.science/api/repo/skill_utility-D2C6/file/task/rq2_task_skills/top-5/offer-letter-generator/02-minimax-docx/scripts/dotnet/MiniMaxAIDocx.Core/OpenXml/RunMerger.cs"
+    },
+    {
+      "remote_path": "task/rq2_task_skills/top-5/offer-letter-generator/02-minimax-docx/scripts/dotnet/MiniMaxAIDocx.Core/OpenXml/StyleAnalyzer.cs",
+      "local_path": "skills/02-minimax-docx/scripts/dotnet/MiniMaxAIDocx.Core/OpenXml/StyleAnalyzer.cs",
+      "expected_bytes": 3080,
+      "actual_bytes": 3080,
+      "sha256": "a18324c5b3e76475a30bf9adeb4abbb230fa7cbe28c3e69b94db6a9798063dbb",
+      "zip_crc32": "2870ac68",
+      "source_url": "https://anonymous.4open.science/api/repo/skill_utility-D2C6/file/task/rq2_task_skills/top-5/offer-letter-generator/02-minimax-docx/scripts/dotnet/MiniMaxAIDocx.Core/OpenXml/StyleAnalyzer.cs"
+    },
+    {
+      "remote_path": "task/rq2_task_skills/top-5/offer-letter-generator/02-minimax-docx/scripts/dotnet/MiniMaxAIDocx.Core/OpenXml/TrackChangesHelper.cs",
+      "local_path": "skills/02-minimax-docx/scripts/dotnet/MiniMaxAIDocx.Core/OpenXml/TrackChangesHelper.cs",
+      "expected_bytes": 3131,
+      "actual_bytes": 3131,
+      "sha256": "d9b5c25af55f8963b038252b0ae948eaae631fb88aef8e0aa3109b061c5e9f89",
+      "zip_crc32": "9ccfca5d",
+      "source_url": "https://anonymous.4open.science/api/repo/skill_utility-D2C6/file/task/rq2_task_skills/top-5/offer-letter-generator/02-minimax-docx/scripts/dotnet/MiniMaxAIDocx.Core/OpenXml/TrackChangesHelper.cs"
+    },
+    {
+      "remote_path": "task/rq2_task_skills/top-5/offer-letter-generator/02-minimax-docx/scripts/dotnet/MiniMaxAIDocx.Core/OpenXml/UnitConverter.cs",
+      "local_path": "skills/02-minimax-docx/scripts/dotnet/MiniMaxAIDocx.Core/OpenXml/UnitConverter.cs",
+      "expected_bytes": 1080,
+      "actual_bytes": 1080,
+      "sha256": "dfb419ba235a59810579b8f474c50da3a2a904ac109b50226b417a4b54644a4e",
+      "zip_crc32": "d4ff8389",
+      "source_url": "https://anonymous.4open.science/api/repo/skill_utility-D2C6/file/task/rq2_task_skills/top-5/offer-letter-generator/02-minimax-docx/scripts/dotnet/MiniMaxAIDocx.Core/OpenXml/UnitConverter.cs"
+    },
+    {
+      "remote_path": "task/rq2_task_skills/top-5/offer-letter-generator/02-minimax-docx/scripts/dotnet/MiniMaxAIDocx.Core/Samples/AestheticRecipeSamples.cs",
+      "local_path": "skills/02-minimax-docx/scripts/dotnet/MiniMaxAIDocx.Core/Samples/AestheticRecipeSamples.cs",
+      "expected_bytes": 79203,
+      "actual_bytes": 79203,
+      "sha256": "256bf92951166f5906e4fbb9ca28fc2fcc5704a20e73eefc0494bdd35fc780fc",
+      "zip_crc32": "43246a85",
+      "source_url": "https://anonymous.4open.science/api/repo/skill_utility-D2C6/file/task/rq2_task_skills/top-5/offer-letter-generator/02-minimax-docx/scripts/dotnet/MiniMaxAIDocx.Core/Samples/AestheticRecipeSamples.cs"
+    },
+    {
+      "remote_path": "task/rq2_task_skills/top-5/offer-letter-generator/02-minimax-docx/scripts/dotnet/MiniMaxAIDocx.Core/Samples/AestheticRecipeSamples_Batch1.cs",
+      "local_path": "skills/02-minimax-docx/scripts/dotnet/MiniMaxAIDocx.Core/Samples/AestheticRecipeSamples_Batch1.cs",
+      "expected_bytes": 39707,
+      "actual_bytes": 39707,
+      "sha256": "d1cb9273f4b1580cac069595be820d9e763da46e3978df32399dc28f1c609ae4",
+      "zip_crc32": "fdbef2a4",
+      "source_url": "https://anonymous.4open.science/api/repo/skill_utility-D2C6/file/task/rq2_task_skills/top-5/offer-letter-generator/02-minimax-docx/scripts/dotnet/MiniMaxAIDocx.Core/Samples/AestheticRecipeSamples_Batch1.cs"
+    },
+    {
+      "remote_path": "task/rq2_task_skills/top-5/offer-letter-generator/02-minimax-docx/scripts/dotnet/MiniMaxAIDocx.Core/Samples/AestheticRecipeSamples_Batch2.cs",
+      "local_path": "skills/02-minimax-docx/scripts/dotnet/MiniMaxAIDocx.Core/Samples/AestheticRecipeSamples_Batch2.cs",
+      "expected_bytes": 44402,
+      "actual_bytes": 44402,
+      "sha256": "a8990dfe89e0372787e2495721342847e1aa1f48a04548b73e44c27bcd278556",
+      "zip_crc32": "9548e1ad",
+      "source_url": "https://anonymous.4open.science/api/repo/skill_utility-D2C6/file/task/rq2_task_skills/top-5/offer-letter-generator/02-minimax-docx/scripts/dotnet/MiniMaxAIDocx.Core/Samples/AestheticRecipeSamples_Batch2.cs"
+    },
+    {
+      "remote_path": "task/rq2_task_skills/top-5/offer-letter-generator/02-minimax-docx/scripts/dotnet/MiniMaxAIDocx.Core/Samples/AestheticRecipeSamples_Batch3.cs",
+      "local_path": "skills/02-minimax-docx/scripts/dotnet/MiniMaxAIDocx.Core/Samples/AestheticRecipeSamples_Batch3.cs",
+      "expected_bytes": 46367,
+      "actual_bytes": 46367,
+      "sha256": "2bc81670b3124bba6e495a9baf7578aa9ef5e44f3ef15d82fc058a1637958a85",
+      "zip_crc32": "0d3ab11b",
+      "source_url": "https://anonymous.4open.science/api/repo/skill_utility-D2C6/file/task/rq2_task_skills/top-5/offer-letter-generator/02-minimax-docx/scripts/dotnet/MiniMaxAIDocx.Core/Samples/AestheticRecipeSamples_Batch3.cs"
+    },
+    {
+      "remote_path": "task/rq2_task_skills/top-5/offer-letter-generator/02-minimax-docx/scripts/dotnet/MiniMaxAIDocx.Core/Samples/AestheticRecipeSamples_Batch4.cs",
+      "local_path": "skills/02-minimax-docx/scripts/dotnet/MiniMaxAIDocx.Core/Samples/AestheticRecipeSamples_Batch4.cs",
+      "expected_bytes": 49233,
+      "actual_bytes": 49233,
+      "sha256": "3a41c37c4a6e233390bc2d69d694f3c740be8fdc8d4fc31a42628ee835eb93f0",
+      "zip_crc32": "0b07412b",
+      "source_url": "https://anonymous.4open.science/api/repo/skill_utility-D2C6/file/task/rq2_task_skills/top-5/offer-letter-generator/02-minimax-docx/scripts/dotnet/MiniMaxAIDocx.Core/Samples/AestheticRecipeSamples_Batch4.cs"
+    },
+    {
+      "remote_path": "task/rq2_task_skills/top-5/offer-letter-generator/02-minimax-docx/scripts/dotnet/MiniMaxAIDocx.Core/Samples/CharacterFormattingSamples.cs",
+      "local_path": "skills/02-minimax-docx/scripts/dotnet/MiniMaxAIDocx.Core/Samples/CharacterFormattingSamples.cs",
+      "expected_bytes": 48191,
+      "actual_bytes": 48191,
+      "sha256": "c50924aeae1b69ebe7cf65a3a7c2a4f28faa5741eb0bdc5c12af3b09c4623baf",
+      "zip_crc32": "229a1f9c",
+      "source_url": "https://anonymous.4open.science/api/repo/skill_utility-D2C6/file/task/rq2_task_skills/top-5/offer-letter-generator/02-minimax-docx/scripts/dotnet/MiniMaxAIDocx.Core/Samples/CharacterFormattingSamples.cs"
+    },
+    {
+      "remote_path": "task/rq2_task_skills/top-5/offer-letter-generator/02-minimax-docx/scripts/dotnet/MiniMaxAIDocx.Core/Samples/DocumentCreationSamples.cs",
+      "local_path": "skills/02-minimax-docx/scripts/dotnet/MiniMaxAIDocx.Core/Samples/DocumentCreationSamples.cs",
+      "expected_bytes": 54478,
+      "actual_bytes": 54478,
+      "sha256": "412d21ec3e88a3ea18054fa87ad340f31c671be5511b1a5ba3da9e7dfcad833b",
+      "zip_crc32": "28e8af6e",
+      "source_url": "https://anonymous.4open.science/api/repo/skill_utility-D2C6/file/task/rq2_task_skills/top-5/offer-letter-generator/02-minimax-docx/scripts/dotnet/MiniMaxAIDocx.Core/Samples/DocumentCreationSamples.cs"
+    },
+    {
+      "remote_path": "task/rq2_task_skills/top-5/offer-letter-generator/02-minimax-docx/scripts/dotnet/MiniMaxAIDocx.Core/Samples/FieldAndTocSamples.cs",
+      "local_path": "skills/02-minimax-docx/scripts/dotnet/MiniMaxAIDocx.Core/Samples/FieldAndTocSamples.cs",
+      "expected_bytes": 27557,
+      "actual_bytes": 27557,
+      "sha256": "6e7abb6d9882fd19a3ee29affc2672661106bc94ea7561a961a4e5d6fdf90d2a",
+      "zip_crc32": "89bb8c98",
+      "source_url": "https://anonymous.4open.science/api/repo/skill_utility-D2C6/file/task/rq2_task_skills/top-5/offer-letter-generator/02-minimax-docx/scripts/dotnet/MiniMaxAIDocx.Core/Samples/FieldAndTocSamples.cs"
+    },
+    {
+      "remote_path": "task/rq2_task_skills/top-5/offer-letter-generator/02-minimax-docx/scripts/dotnet/MiniMaxAIDocx.Core/Samples/FootnoteAndCommentSamples.cs",
+      "local_path": "skills/02-minimax-docx/scripts/dotnet/MiniMaxAIDocx.Core/Samples/FootnoteAndCommentSamples.cs",
+      "expected_bytes": 31513,
+      "actual_bytes": 31513,
+      "sha256": "24548ff936b3f12ff611126225dbef03c7a80879dce84ad74745b07beb3f442b",
+      "zip_crc32": "65073e60",
+      "source_url": "https://anonymous.4open.science/api/repo/skill_utility-D2C6/file/task/rq2_task_skills/top-5/offer-letter-generator/02-minimax-docx/scripts/dotnet/MiniMaxAIDocx.Core/Samples/FootnoteAndCommentSamples.cs"
+    },
+    {
+      "remote_path": "task/rq2_task_skills/top-5/offer-letter-generator/02-minimax-docx/scripts/dotnet/MiniMaxAIDocx.Core/Samples/HeaderFooterSamples.cs",
+      "local_path": "skills/02-minimax-docx/scripts/dotnet/MiniMaxAIDocx.Core/Samples/HeaderFooterSamples.cs",
+      "expected_bytes": 37109,
+      "actual_bytes": 37109,
+      "sha256": "ecdf4af5e531a7e9b2961fc7ef66ae533150ec504f3b22d9127d94710f574b8d",
+      "zip_crc32": "c77e3c4d",
+      "source_url": "https://anonymous.4open.science/api/repo/skill_utility-D2C6/file/task/rq2_task_skills/top-5/offer-letter-generator/02-minimax-docx/scripts/dotnet/MiniMaxAIDocx.Core/Samples/HeaderFooterSamples.cs"
+    },
+    {
+      "remote_path": "task/rq2_task_skills/top-5/offer-letter-generator/02-minimax-docx/scripts/dotnet/MiniMaxAIDocx.Core/Samples/ImageSamples.cs",
+      "local_path": "skills/02-minimax-docx/scripts/dotnet/MiniMaxAIDocx.Core/Samples/ImageSamples.cs",
+      "expected_bytes": 41108,
+      "actual_bytes": 41108,
+      "sha256": "82fc4e8e067029c8d505c81c08aeec7d9124748d7e343bd32bfed972d27d9d29",
+      "zip_crc32": "6d63cd98",
+      "source_url": "https://anonymous.4open.science/api/repo/skill_utility-D2C6/file/task/rq2_task_skills/top-5/offer-letter-generator/02-minimax-docx/scripts/dotnet/MiniMaxAIDocx.Core/Samples/ImageSamples.cs"
+    },
+    {
+      "remote_path": "task/rq2_task_skills/top-5/offer-letter-generator/02-minimax-docx/scripts/dotnet/MiniMaxAIDocx.Core/Samples/ListAndNumberingSamples.cs",
+      "local_path": "skills/02-minimax-docx/scripts/dotnet/MiniMaxAIDocx.Core/Samples/ListAndNumberingSamples.cs",
+      "expected_bytes": 35978,
+      "actual_bytes": 35978,
+      "sha256": "f612a5be3eee30a8794f85f68041955f531096f20ed5b30edbe742381309583a",
+      "zip_crc32": "8adfcdd8",
+      "source_url": "https://anonymous.4open.science/api/repo/skill_utility-D2C6/file/task/rq2_task_skills/top-5/offer-letter-generator/02-minimax-docx/scripts/dotnet/MiniMaxAIDocx.Core/Samples/ListAndNumberingSamples.cs"
+    },
+    {
+      "remote_path": "task/rq2_task_skills/top-5/offer-letter-generator/02-minimax-docx/scripts/dotnet/MiniMaxAIDocx.Core/Samples/ParagraphFormattingSamples.cs",
+      "local_path": "skills/02-minimax-docx/scripts/dotnet/MiniMaxAIDocx.Core/Samples/ParagraphFormattingSamples.cs",
+      "expected_bytes": 58036,
+      "actual_bytes": 58036,
+      "sha256": "08210a209e22d40f354e7632f0b8555588ec7af218e6ad169c8f15d835764cef",
+      "zip_crc32": "ac6c2b4c",
+      "source_url": "https://anonymous.4open.science/api/repo/skill_utility-D2C6/file/task/rq2_task_skills/top-5/offer-letter-generator/02-minimax-docx/scripts/dotnet/MiniMaxAIDocx.Core/Samples/ParagraphFormattingSamples.cs"
+    },
+    {
+      "remote_path": "task/rq2_task_skills/top-5/offer-letter-generator/02-minimax-docx/scripts/dotnet/MiniMaxAIDocx.Core/Samples/StyleSystemSamples.cs",
+      "local_path": "skills/02-minimax-docx/scripts/dotnet/MiniMaxAIDocx.Core/Samples/StyleSystemSamples.cs",
+      "expected_bytes": 67068,
+      "actual_bytes": 67068,
+      "sha256": "82426c73d802efac1c9ffaaba3664efcef47b7703e235e4a3e671f6f10255d73",
+      "zip_crc32": "97efeb04",
+      "source_url": "https://anonymous.4open.science/api/repo/skill_utility-D2C6/file/task/rq2_task_skills/top-5/offer-letter-generator/02-minimax-docx/scripts/dotnet/MiniMaxAIDocx.Core/Samples/StyleSystemSamples.cs"
+    },
+    {
+      "remote_path": "task/rq2_task_skills/top-5/offer-letter-generator/02-minimax-docx/scripts/dotnet/MiniMaxAIDocx.Core/Samples/TableSamples.cs",
+      "local_path": "skills/02-minimax-docx/scripts/dotnet/MiniMaxAIDocx.Core/Samples/TableSamples.cs",
+      "expected_bytes": 52934,
+      "actual_bytes": 52934,
+      "sha256": "c162a89efe93207ee32ed974c94d1c64b055c4749d489c0c5f5cc672532995b8",
+      "zip_crc32": "38e5c9cb",
+      "source_url": "https://anonymous.4open.science/api/repo/skill_utility-D2C6/file/task/rq2_task_skills/top-5/offer-letter-generator/02-minimax-docx/scripts/dotnet/MiniMaxAIDocx.Core/Samples/TableSamples.cs"
+    },
+    {
+      "remote_path": "task/rq2_task_skills/top-5/offer-letter-generator/02-minimax-docx/scripts/dotnet/MiniMaxAIDocx.Core/Samples/TrackChangesSamples.cs",
+      "local_path": "skills/02-minimax-docx/scripts/dotnet/MiniMaxAIDocx.Core/Samples/TrackChangesSamples.cs",
+      "expected_bytes": 27375,
+      "actual_bytes": 27375,
+      "sha256": "835be66876e39b81cd4bf80eb844c7df36bdbe52b2f488723b2192bbd294e692",
+      "zip_crc32": "9b2062f3",
+      "source_url": "https://anonymous.4open.science/api/repo/skill_utility-D2C6/file/task/rq2_task_skills/top-5/offer-letter-generator/02-minimax-docx/scripts/dotnet/MiniMaxAIDocx.Core/Samples/TrackChangesSamples.cs"
+    },
+    {
+      "remote_path": "task/rq2_task_skills/top-5/offer-letter-generator/02-minimax-docx/scripts/dotnet/MiniMaxAIDocx.Core/Typography/CjkHelper.cs",
+      "local_path": "skills/02-minimax-docx/scripts/dotnet/MiniMaxAIDocx.Core/Typography/CjkHelper.cs",
+      "expected_bytes": 1239,
+      "actual_bytes": 1239,
+      "sha256": "aa7937e46ff595f2f5fb156178f8b4791c9581138e4d6b8b71a8fb34cfec284a",
+      "zip_crc32": "b0f8edae",
+      "source_url": "https://anonymous.4open.science/api/repo/skill_utility-D2C6/file/task/rq2_task_skills/top-5/offer-letter-generator/02-minimax-docx/scripts/dotnet/MiniMaxAIDocx.Core/Typography/CjkHelper.cs"
+    },
+    {
+      "remote_path": "task/rq2_task_skills/top-5/offer-letter-generator/02-minimax-docx/scripts/dotnet/MiniMaxAIDocx.Core/Typography/FontDefaults.cs",
+      "local_path": "skills/02-minimax-docx/scripts/dotnet/MiniMaxAIDocx.Core/Typography/FontDefaults.cs",
+      "expected_bytes": 922,
+      "actual_bytes": 922,
+      "sha256": "6b568ee4b18b2ba08ae2f518273afec0cb43c1765ad6c61a43eb778cf8948a75",
+      "zip_crc32": "5fcb6e3d",
+      "source_url": "https://anonymous.4open.science/api/repo/skill_utility-D2C6/file/task/rq2_task_skills/top-5/offer-letter-generator/02-minimax-docx/scripts/dotnet/MiniMaxAIDocx.Core/Typography/FontDefaults.cs"
+    },
+    {
+      "remote_path": "task/rq2_task_skills/top-5/offer-letter-generator/02-minimax-docx/scripts/dotnet/MiniMaxAIDocx.Core/Typography/PageSizes.cs",
+      "local_path": "skills/02-minimax-docx/scripts/dotnet/MiniMaxAIDocx.Core/Typography/PageSizes.cs",
+      "expected_bytes": 999,
+      "actual_bytes": 999,
+      "sha256": "1bf64274cadab6b31f1b7ba0ea7177a3308600ccf4d8115b13657ad01a4a0d1a",
+      "zip_crc32": "1aab93e3",
+      "source_url": "https://anonymous.4open.science/api/repo/skill_utility-D2C6/file/task/rq2_task_skills/top-5/offer-letter-generator/02-minimax-docx/scripts/dotnet/MiniMaxAIDocx.Core/Typography/PageSizes.cs"
+    },
+    {
+      "remote_path": "task/rq2_task_skills/top-5/offer-letter-generator/02-minimax-docx/scripts/dotnet/MiniMaxAIDocx.Core/Validation/BusinessRuleValidator.cs",
+      "local_path": "skills/02-minimax-docx/scripts/dotnet/MiniMaxAIDocx.Core/Validation/BusinessRuleValidator.cs",
+      "expected_bytes": 9453,
+      "actual_bytes": 9453,
+      "sha256": "a88dee53638430098e04f339ac2b63534a1b488c182d11c4c2bcf351c72ca330",
+      "zip_crc32": "9009bfa0",
+      "source_url": "https://anonymous.4open.science/api/repo/skill_utility-D2C6/file/task/rq2_task_skills/top-5/offer-letter-generator/02-minimax-docx/scripts/dotnet/MiniMaxAIDocx.Core/Validation/BusinessRuleValidator.cs"
+    },
+    {
+      "remote_path": "task/rq2_task_skills/top-5/offer-letter-generator/02-minimax-docx/scripts/dotnet/MiniMaxAIDocx.Core/Validation/GateCheckValidator.cs",
+      "local_path": "skills/02-minimax-docx/scripts/dotnet/MiniMaxAIDocx.Core/Validation/GateCheckValidator.cs",
+      "expected_bytes": 6100,
+      "actual_bytes": 6100,
+      "sha256": "4efb174c05cb2388ea4d724e7fa8b50a74298ede106dc579a8f830faa84447f9",
+      "zip_crc32": "141a4820",
+      "source_url": "https://anonymous.4open.science/api/repo/skill_utility-D2C6/file/task/rq2_task_skills/top-5/offer-letter-generator/02-minimax-docx/scripts/dotnet/MiniMaxAIDocx.Core/Validation/GateCheckValidator.cs"
+    },
+    {
+      "remote_path": "task/rq2_task_skills/top-5/offer-letter-generator/02-minimax-docx/scripts/dotnet/MiniMaxAIDocx.Core/Validation/ValidationResult.cs",
+      "local_path": "skills/02-minimax-docx/scripts/dotnet/MiniMaxAIDocx.Core/Validation/ValidationResult.cs",
+      "expected_bytes": 674,
+      "actual_bytes": 674,
+      "sha256": "9a2d87fa12652341633ed099f2a31b51069df104330f63c03ffd1ba82a694259",
+      "zip_crc32": "fc0db131",
+      "source_url": "https://anonymous.4open.science/api/repo/skill_utility-D2C6/file/task/rq2_task_skills/top-5/offer-letter-generator/02-minimax-docx/scripts/dotnet/MiniMaxAIDocx.Core/Validation/ValidationResult.cs"
+    },
+    {
+      "remote_path": "task/rq2_task_skills/top-5/offer-letter-generator/02-minimax-docx/scripts/dotnet/MiniMaxAIDocx.Core/Validation/XsdValidator.cs",
+      "local_path": "skills/02-minimax-docx/scripts/dotnet/MiniMaxAIDocx.Core/Validation/XsdValidator.cs",
+      "expected_bytes": 2244,
+      "actual_bytes": 2244,
+      "sha256": "89bf8c6a77ff21559805f96763920fa52c66133ec713fccd5e278bea5f7d818f",
+      "zip_crc32": "a718d01e",
+      "source_url": "https://anonymous.4open.science/api/repo/skill_utility-D2C6/file/task/rq2_task_skills/top-5/offer-letter-generator/02-minimax-docx/scripts/dotnet/MiniMaxAIDocx.Core/Validation/XsdValidator.cs"
+    },
+    {
+      "remote_path": "task/rq2_task_skills/top-5/offer-letter-generator/02-minimax-docx/scripts/env_check.sh",
+      "local_path": "skills/02-minimax-docx/scripts/env_check.sh",
+      "expected_bytes": 7293,
+      "actual_bytes": 7293,
+      "sha256": "d12a6239baebb297b3da42ec81e045dade54f25eb9a63653d42eec81b6e24eab",
+      "zip_crc32": "c97583fd",
+      "source_url": "https://anonymous.4open.science/api/repo/skill_utility-D2C6/file/task/rq2_task_skills/top-5/offer-letter-generator/02-minimax-docx/scripts/env_check.sh"
+    },
+    {
+      "remote_path": "task/rq2_task_skills/top-5/offer-letter-generator/02-minimax-docx/scripts/setup.sh",
+      "local_path": "skills/02-minimax-docx/scripts/setup.sh",
+      "expected_bytes": 16985,
+      "actual_bytes": 16985,
+      "sha256": "4216950eabb6a8baa4e39b24df79041d3f556d2f03c556d1b4b985f5d45f6664",
+      "zip_crc32": "5cd3cabf",
+      "source_url": "https://anonymous.4open.science/api/repo/skill_utility-D2C6/file/task/rq2_task_skills/top-5/offer-letter-generator/02-minimax-docx/scripts/setup.sh"
+    },
+    {
+      "remote_path": "task/rq2_task_skills/top-5/offer-letter-generator/02-minimax-docx/skill-card.md",
+      "local_path": "skills/02-minimax-docx/skill-card.md",
+      "expected_bytes": 2756,
+      "actual_bytes": 2756,
+      "sha256": "62fce2019fb119740ebcae35c45ede66c12660beeb5a5e44c74497cdc6e8ab94",
+      "zip_crc32": "05e33781",
+      "source_url": "https://anonymous.4open.science/api/repo/skill_utility-D2C6/file/task/rq2_task_skills/top-5/offer-letter-generator/02-minimax-docx/skill-card.md"
+    },
+    {
+      "remote_path": "task/rq2_task_skills/top-5/offer-letter-generator/03-minimax-docx/SKILL.md",
+      "local_path": "skills/03-minimax-docx/SKILL.md",
+      "expected_bytes": 16366,
+      "actual_bytes": 16366,
+      "sha256": "15f4b45ef41bfcfc6020358ed4a80ffc4864298fbf899834203b6ce2476c0ba8",
+      "zip_crc32": "de014740",
+      "source_url": "https://anonymous.4open.science/api/repo/skill_utility-D2C6/file/task/rq2_task_skills/top-5/offer-letter-generator/03-minimax-docx/SKILL.md"
+    },
+    {
+      "remote_path": "task/rq2_task_skills/top-5/offer-letter-generator/03-minimax-docx/assets/styles/academic_styles.xml",
+      "local_path": "skills/03-minimax-docx/assets/styles/academic_styles.xml",
+      "expected_bytes": 7408,
+      "actual_bytes": 7408,
+      "sha256": "367341503b9ff77c8f8809f4a1eb3e351b654cbaea2209b4fe305d734f714d9b",
+      "zip_crc32": "e7fa7648",
+      "source_url": "https://anonymous.4open.science/api/repo/skill_utility-D2C6/file/task/rq2_task_skills/top-5/offer-letter-generator/03-minimax-docx/assets/styles/academic_styles.xml"
+    },
+    {
+      "remote_path": "task/rq2_task_skills/top-5/offer-letter-generator/03-minimax-docx/assets/styles/corporate_styles.xml",
+      "local_path": "skills/03-minimax-docx/assets/styles/corporate_styles.xml",
+      "expected_bytes": 8524,
+      "actual_bytes": 8524,
+      "sha256": "d6216dce62323e626049172ea9c77447dfca2eb518fdf17c64d4f2239f1ef2b5",
+      "zip_crc32": "e33731ef",
+      "source_url": "https://anonymous.4open.science/api/repo/skill_utility-D2C6/file/task/rq2_task_skills/top-5/offer-letter-generator/03-minimax-docx/assets/styles/corporate_styles.xml"
+    },
+    {
+      "remote_path": "task/rq2_task_skills/top-5/offer-letter-generator/03-minimax-docx/assets/styles/default_styles.xml",
+      "local_path": "skills/03-minimax-docx/assets/styles/default_styles.xml",
+      "expected_bytes": 12324,
+      "actual_bytes": 12324,
+      "sha256": "f77d90d5c9a255a4adc351e655d2248da76c1bc01e1af6b7323e3d0e37fcddfc",
+      "zip_crc32": "6d109701",
+      "source_url": "https://anonymous.4open.science/api/repo/skill_utility-D2C6/file/task/rq2_task_skills/top-5/offer-letter-generator/03-minimax-docx/assets/styles/default_styles.xml"
+    },
+    {
+      "remote_path": "task/rq2_task_skills/top-5/offer-letter-generator/03-minimax-docx/references/cjk_typography.md",
+      "local_path": "skills/03-minimax-docx/references/cjk_typography.md",
+      "expected_bytes": 11927,
+      "actual_bytes": 11927,
+      "sha256": "ddc0b9e0984d43101da24b67df3d0603236b67fe46c8d0ecbc3c6bea7983afcd",
+      "zip_crc32": "81cde2d9",
+      "source_url": "https://anonymous.4open.science/api/repo/skill_utility-D2C6/file/task/rq2_task_skills/top-5/offer-letter-generator/03-minimax-docx/references/cjk_typography.md"
+    },
+    {
+      "remote_path": "task/rq2_task_skills/top-5/offer-letter-generator/03-minimax-docx/references/cjk_university_template_guide.md",
+      "local_path": "skills/03-minimax-docx/references/cjk_university_template_guide.md",
+      "expected_bytes": 7901,
+      "actual_bytes": 7901,
+      "sha256": "986e44f5cf3ea4aa69b436c73581dca2d31ad130965269a934caf3838c9ff27d",
+      "zip_crc32": "92c45e61",
+      "source_url": "https://anonymous.4open.science/api/repo/skill_utility-D2C6/file/task/rq2_task_skills/top-5/offer-letter-generator/03-minimax-docx/references/cjk_university_template_guide.md"
+    },
+    {
+      "remote_path": "task/rq2_task_skills/top-5/offer-letter-generator/03-minimax-docx/references/comments_guide.md",
+      "local_path": "skills/03-minimax-docx/references/comments_guide.md",
+      "expected_bytes": 6530,
+      "actual_bytes": 6530,
+      "sha256": "fe9150b84734844f3010561927436f6bc787fe46c4cf4d621abb330835d1ba38",
+      "zip_crc32": "332a0f26",
+      "source_url": "https://anonymous.4open.science/api/repo/skill_utility-D2C6/file/task/rq2_task_skills/top-5/offer-letter-generator/03-minimax-docx/references/comments_guide.md"
+    },
+    {
+      "remote_path": "task/rq2_task_skills/top-5/offer-letter-generator/03-minimax-docx/references/design_good_bad_examples.md",
+      "local_path": "skills/03-minimax-docx/references/design_good_bad_examples.md",
+      "expected_bytes": 30831,
+      "actual_bytes": 30831,
+      "sha256": "e2c9331ed35b211f1239ed283abbac444c2a15347c710f01a97c33d0e952a079",
+      "zip_crc32": "36a4c945",
+      "source_url": "https://anonymous.4open.science/api/repo/skill_utility-D2C6/file/task/rq2_task_skills/top-5/offer-letter-generator/03-minimax-docx/references/design_good_bad_examples.md"
+    },
+    {
+      "remote_path": "task/rq2_task_skills/top-5/offer-letter-generator/03-minimax-docx/references/design_principles.md",
+      "local_path": "skills/03-minimax-docx/references/design_principles.md",
+      "expected_bytes": 27641,
+      "actual_bytes": 27641,
+      "sha256": "e9fe196ad16fecce988671cf8a8fc9ec3403e792530ee4c665370ddbc266ed20",
+      "zip_crc32": "504256c9",
+      "source_url": "https://anonymous.4open.science/api/repo/skill_utility-D2C6/file/task/rq2_task_skills/top-5/offer-letter-generator/03-minimax-docx/references/design_principles.md"
+    },
+    {
+      "remote_path": "task/rq2_task_skills/top-5/offer-letter-generator/03-minimax-docx/references/openxml_element_order.md",
+      "local_path": "skills/03-minimax-docx/references/openxml_element_order.md",
+      "expected_bytes": 10930,
+      "actual_bytes": 10930,
+      "sha256": "d9ab673ca87ffb2fc0586b77702bf339cdb3283edc540c2f450732746afe8ca1",
+      "zip_crc32": "6ce12c21",
+      "source_url": "https://anonymous.4open.science/api/repo/skill_utility-D2C6/file/task/rq2_task_skills/top-5/offer-letter-generator/03-minimax-docx/references/openxml_element_order.md"
+    },
+    {
+      "remote_path": "task/rq2_task_skills/top-5/offer-letter-generator/03-minimax-docx/references/openxml_encyclopedia_part1.md",
+      "local_path": "skills/03-minimax-docx/references/openxml_encyclopedia_part1.md",
+      "expected_bytes": 140456,
+      "actual_bytes": 140456,
+      "sha256": "598c5fbf357f536fd9f3bd1a1307be536f533495631981d9f7518751019490c9",
+      "zip_crc32": "8e814602",
+      "source_url": "https://anonymous.4open.science/api/repo/skill_utility-D2C6/file/task/rq2_task_skills/top-5/offer-letter-generator/03-minimax-docx/references/openxml_encyclopedia_part1.md"
+    },
+    {
+      "remote_path": "task/rq2_task_skills/top-5/offer-letter-generator/03-minimax-docx/references/openxml_encyclopedia_part2.md",
+      "local_path": "skills/03-minimax-docx/references/openxml_encyclopedia_part2.md",
+      "expected_bytes": 94465,
+      "actual_bytes": 94465,
+      "sha256": "c4adc5480fedaeee85e8963d09fd27914f731ce298b323df9133b9745679ecea",
+      "zip_crc32": "90a25c42",
+      "source_url": "https://anonymous.4open.science/api/repo/skill_utility-D2C6/file/task/rq2_task_skills/top-5/offer-letter-generator/03-minimax-docx/references/openxml_encyclopedia_part2.md"
+    },
+    {
+      "remote_path": "task/rq2_task_skills/top-5/offer-letter-generator/03-minimax-docx/references/openxml_encyclopedia_part3.md",
+      "local_path": "skills/03-minimax-docx/references/openxml_encyclopedia_part3.md",
+      "expected_bytes": 121826,
+      "actual_bytes": 121826,
+      "sha256": "9e801e58c53b83f5988a23a533a0a5b0b3a80c6b3dea06b5a1ce902a685b2ba0",
+      "zip_crc32": "3c7e0d10",
+      "source_url": "https://anonymous.4open.science/api/repo/skill_utility-D2C6/file/task/rq2_task_skills/top-5/offer-letter-generator/03-minimax-docx/references/openxml_encyclopedia_part3.md"
+    },
+    {
+      "remote_path": "task/rq2_task_skills/top-5/offer-letter-generator/03-minimax-docx/references/openxml_namespaces.md",
+      "local_path": "skills/03-minimax-docx/references/openxml_namespaces.md",
+      "expected_bytes": 5561,
+      "actual_bytes": 5561,
+      "sha256": "be2ecd2f84e02b2ba492d9c68fb4cf6cac3d016cc583425b73d4105c5464d02d",
+      "zip_crc32": "6ff0478c",
+      "source_url": "https://anonymous.4open.science/api/repo/skill_utility-D2C6/file/task/rq2_task_skills/top-5/offer-letter-generator/03-minimax-docx/references/openxml_namespaces.md"
+    },
+    {
+      "remote_path": "task/rq2_task_skills/top-5/offer-letter-generator/03-minimax-docx/references/openxml_units.md",
+      "local_path": "skills/03-minimax-docx/references/openxml_units.md",
+      "expected_bytes": 2369,
+      "actual_bytes": 2369,
+      "sha256": "ce480ab62cf78c045a04b0c8f9ef6400a5efaa33233ace8eb666f9cbe1f9acde",
+      "zip_crc32": "c6845b13",
+      "source_url": "https://anonymous.4open.science/api/repo/skill_utility-D2C6/file/task/rq2_task_skills/top-5/offer-letter-generator/03-minimax-docx/references/openxml_units.md"
+    },
+    {
+      "remote_path": "task/rq2_task_skills/top-5/offer-letter-generator/03-minimax-docx/references/scenario_a_create.md",
+      "local_path": "skills/03-minimax-docx/references/scenario_a_create.md",
+      "expected_bytes": 7841,
+      "actual_bytes": 7841,
+      "sha256": "4be8e1f88b2993a43b74854a78533233b385a84d5b3c1510be86bed2f6af567e",
+      "zip_crc32": "c865c7b7",
+      "source_url": "https://anonymous.4open.science/api/repo/skill_utility-D2C6/file/task/rq2_task_skills/top-5/offer-letter-generator/03-minimax-docx/references/scenario_a_create.md"
+    },
+    {
+      "remote_path": "task/rq2_task_skills/top-5/offer-letter-generator/03-minimax-docx/references/scenario_b_edit_content.md",
+      "local_path": "skills/03-minimax-docx/references/scenario_b_edit_content.md",
+      "expected_bytes": 7947,
+      "actual_bytes": 7947,
+      "sha256": "f04c35eec63b6e5df6b1b6d1a06a1feb26c920262686941ff705642c55e6cc4a",
+      "zip_crc32": "cdbf7a00",
+      "source_url": "https://anonymous.4open.science/api/repo/skill_utility-D2C6/file/task/rq2_task_skills/top-5/offer-letter-generator/03-minimax-docx/references/scenario_b_edit_content.md"
+    },
+    {
+      "remote_path": "task/rq2_task_skills/top-5/offer-letter-generator/03-minimax-docx/references/scenario_c_apply_template.md",
+      "local_path": "skills/03-minimax-docx/references/scenario_c_apply_template.md",
+      "expected_bytes": 18408,
+      "actual_bytes": 18408,
+      "sha256": "3602c5cad48ef0f3e2ed08113be2a7ce36e9b8cadb5987bc9a5a9f06e2f6d335",
+      "zip_crc32": "1a3777eb",
+      "source_url": "https://anonymous.4open.science/api/repo/skill_utility-D2C6/file/task/rq2_task_skills/top-5/offer-letter-generator/03-minimax-docx/references/scenario_c_apply_template.md"
+    },
+    {
+      "remote_path": "task/rq2_task_skills/top-5/offer-letter-generator/03-minimax-docx/references/track_changes_guide.md",
+      "local_path": "skills/03-minimax-docx/references/track_changes_guide.md",
+      "expected_bytes": 5323,
+      "actual_bytes": 5323,
+      "sha256": "57fa023f4a6db8b9225d56a7d5e17f3eb9fa05ddaac6f891033253f84f94b82f",
+      "zip_crc32": "f8774b98",
+      "source_url": "https://anonymous.4open.science/api/repo/skill_utility-D2C6/file/task/rq2_task_skills/top-5/offer-letter-generator/03-minimax-docx/references/track_changes_guide.md"
+    },
+    {
+      "remote_path": "task/rq2_task_skills/top-5/offer-letter-generator/03-minimax-docx/references/troubleshooting.md",
+      "local_path": "skills/03-minimax-docx/references/troubleshooting.md",
+      "expected_bytes": 18963,
+      "actual_bytes": 18963,
+      "sha256": "70382108dcd419fd46b7c66cee4dfad7da82d378afe4f3bed74c60ffdb9d1caa",
+      "zip_crc32": "3d53b008",
+      "source_url": "https://anonymous.4open.science/api/repo/skill_utility-D2C6/file/task/rq2_task_skills/top-5/offer-letter-generator/03-minimax-docx/references/troubleshooting.md"
+    },
+    {
+      "remote_path": "task/rq2_task_skills/top-5/offer-letter-generator/03-minimax-docx/references/typography_guide.md",
+      "local_path": "skills/03-minimax-docx/references/typography_guide.md",
+      "expected_bytes": 10097,
+      "actual_bytes": 10097,
+      "sha256": "835f3549972f24b94b89eb08a86df932e5f957f322337fcd75e24cb3b06c0738",
+      "zip_crc32": "4a511df0",
+      "source_url": "https://anonymous.4open.science/api/repo/skill_utility-D2C6/file/task/rq2_task_skills/top-5/offer-letter-generator/03-minimax-docx/references/typography_guide.md"
+    },
+    {
+      "remote_path": "task/rq2_task_skills/top-5/offer-letter-generator/03-minimax-docx/references/xsd_validation_guide.md",
+      "local_path": "skills/03-minimax-docx/references/xsd_validation_guide.md",
+      "expected_bytes": 5068,
+      "actual_bytes": 5068,
+      "sha256": "de6c4285ffec5cbd5c80bbc1eff6afb9c7fc0757d957a1f069cd3eec277036be",
+      "zip_crc32": "b7c43f1e",
+      "source_url": "https://anonymous.4open.science/api/repo/skill_utility-D2C6/file/task/rq2_task_skills/top-5/offer-letter-generator/03-minimax-docx/references/xsd_validation_guide.md"
+    },
+    {
+      "remote_path": "task/rq2_task_skills/top-5/offer-letter-generator/03-minimax-docx/scripts/doc_to_docx.sh",
+      "local_path": "skills/03-minimax-docx/scripts/doc_to_docx.sh",
+      "expected_bytes": 872,
+      "actual_bytes": 872,
+      "sha256": "9966b21215c82094efdd07cbeb36975307ebc5e15170c4694e9fa2a0f3645e8f",
+      "zip_crc32": "35623b8b",
+      "source_url": "https://anonymous.4open.science/api/repo/skill_utility-D2C6/file/task/rq2_task_skills/top-5/offer-letter-generator/03-minimax-docx/scripts/doc_to_docx.sh"
+    },
+    {
+      "remote_path": "task/rq2_task_skills/top-5/offer-letter-generator/03-minimax-docx/scripts/docx_preview.sh",
+      "local_path": "skills/03-minimax-docx/scripts/docx_preview.sh",
+      "expected_bytes": 836,
+      "actual_bytes": 836,
+      "sha256": "3960b1a02b73aad32efaca316f98239079caf7993307540ed4cf4b8039e70ccd",
+      "zip_crc32": "2d64336d",
+      "source_url": "https://anonymous.4open.science/api/repo/skill_utility-D2C6/file/task/rq2_task_skills/top-5/offer-letter-generator/03-minimax-docx/scripts/docx_preview.sh"
+    },
+    {
+      "remote_path": "task/rq2_task_skills/top-5/offer-letter-generator/03-minimax-docx/scripts/dotnet/MiniMaxAIDocx.Cli/Program.cs",
+      "local_path": "skills/03-minimax-docx/scripts/dotnet/MiniMaxAIDocx.Cli/Program.cs",
+      "expected_bytes": 591,
+      "actual_bytes": 591,
+      "sha256": "daae3bc20cbdc9b77d91cab3a74efb40f5b9af661384a8c87eb726405d13bddc",
+      "zip_crc32": "78a5c037",
+      "source_url": "https://anonymous.4open.science/api/repo/skill_utility-D2C6/file/task/rq2_task_skills/top-5/offer-letter-generator/03-minimax-docx/scripts/dotnet/MiniMaxAIDocx.Cli/Program.cs"
+    },
+    {
+      "remote_path": "task/rq2_task_skills/top-5/offer-letter-generator/03-minimax-docx/scripts/dotnet/MiniMaxAIDocx.Core/Commands/AnalyzeCommand.cs",
+      "local_path": "skills/03-minimax-docx/scripts/dotnet/MiniMaxAIDocx.Core/Commands/AnalyzeCommand.cs",
+      "expected_bytes": 6171,
+      "actual_bytes": 6171,
+      "sha256": "b1d452ad764f4ea8ea106bb0e837adba53014e612c9166c71fb7aa9d72f0a019",
+      "zip_crc32": "0d472c93",
+      "source_url": "https://anonymous.4open.science/api/repo/skill_utility-D2C6/file/task/rq2_task_skills/top-5/offer-letter-generator/03-minimax-docx/scripts/dotnet/MiniMaxAIDocx.Core/Commands/AnalyzeCommand.cs"
+    },
+    {
+      "remote_path": "task/rq2_task_skills/top-5/offer-letter-generator/03-minimax-docx/scripts/dotnet/MiniMaxAIDocx.Core/Commands/ApplyTemplateCommand.cs",
+      "local_path": "skills/03-minimax-docx/scripts/dotnet/MiniMaxAIDocx.Core/Commands/ApplyTemplateCommand.cs",
+      "expected_bytes": 12991,
+      "actual_bytes": 12991,
+      "sha256": "934bc17f239a9bf478596312447c048b001b459ddd2db70010ca0314aed23675",
+      "zip_crc32": "1b9a8ad4",
+      "source_url": "https://anonymous.4open.science/api/repo/skill_utility-D2C6/file/task/rq2_task_skills/top-5/offer-letter-generator/03-minimax-docx/scripts/dotnet/MiniMaxAIDocx.Core/Commands/ApplyTemplateCommand.cs"
+    },
+    {
+      "remote_path": "task/rq2_task_skills/top-5/offer-letter-generator/03-minimax-docx/scripts/dotnet/MiniMaxAIDocx.Core/Commands/CreateCommand.cs",
+      "local_path": "skills/03-minimax-docx/scripts/dotnet/MiniMaxAIDocx.Core/Commands/CreateCommand.cs",
+      "expected_bytes": 14530,
+      "actual_bytes": 14530,
+      "sha256": "74382c607387fbf2036ee202696799f20b6bcf6a52a7670cc2fd0a01c4045449",
+      "zip_crc32": "6acf8c12",
+      "source_url": "https://anonymous.4open.science/api/repo/skill_utility-D2C6/file/task/rq2_task_skills/top-5/offer-letter-generator/03-minimax-docx/scripts/dotnet/MiniMaxAIDocx.Core/Commands/CreateCommand.cs"
+    },
+    {
+      "remote_path": "task/rq2_task_skills/top-5/offer-letter-generator/03-minimax-docx/scripts/dotnet/MiniMaxAIDocx.Core/Commands/DiffCommand.cs",
+      "local_path": "skills/03-minimax-docx/scripts/dotnet/MiniMaxAIDocx.Core/Commands/DiffCommand.cs",
+      "expected_bytes": 6097,
+      "actual_bytes": 6097,
+      "sha256": "218239b9325cde5b1955a6ce0237d1d6ac05ed6a006a340733767e59b575234f",
+      "zip_crc32": "65751a82",
+      "source_url": "https://anonymous.4open.science/api/repo/skill_utility-D2C6/file/task/rq2_task_skills/top-5/offer-letter-generator/03-minimax-docx/scripts/dotnet/MiniMaxAIDocx.Core/Commands/DiffCommand.cs"
+    },
+    {
+      "remote_path": "task/rq2_task_skills/top-5/offer-letter-generator/03-minimax-docx/scripts/dotnet/MiniMaxAIDocx.Core/Commands/EditContentCommand.cs",
+      "local_path": "skills/03-minimax-docx/scripts/dotnet/MiniMaxAIDocx.Core/Commands/EditContentCommand.cs",
+      "expected_bytes": 19780,
+      "actual_bytes": 19780,
+      "sha256": "cc779ef7ddc364310ab942e231eb8cfc8c761beae8ae4e57b6134b8ce1702624",
+      "zip_crc32": "de867978",
+      "source_url": "https://anonymous.4open.science/api/repo/skill_utility-D2C6/file/task/rq2_task_skills/top-5/offer-letter-generator/03-minimax-docx/scripts/dotnet/MiniMaxAIDocx.Core/Commands/EditContentCommand.cs"
+    },
+    {
+      "remote_path": "task/rq2_task_skills/top-5/offer-letter-generator/03-minimax-docx/scripts/dotnet/MiniMaxAIDocx.Core/Commands/FixOrderCommand.cs",
+      "local_path": "skills/03-minimax-docx/scripts/dotnet/MiniMaxAIDocx.Core/Commands/FixOrderCommand.cs",
+      "expected_bytes": 4495,
+      "actual_bytes": 4495,
+      "sha256": "0bdfd163069211eb17594504f4b61f26773a96c00182cb84a028df0a096b73f0",
+      "zip_crc32": "8941af02",
+      "source_url": "https://anonymous.4open.science/api/repo/skill_utility-D2C6/file/task/rq2_task_skills/top-5/offer-letter-generator/03-minimax-docx/scripts/dotnet/MiniMaxAIDocx.Core/Commands/FixOrderCommand.cs"
+    },
+    {
+      "remote_path": "task/rq2_task_skills/top-5/offer-letter-generator/03-minimax-docx/scripts/dotnet/MiniMaxAIDocx.Core/Commands/MergeRunsCommand.cs",
+      "local_path": "skills/03-minimax-docx/scripts/dotnet/MiniMaxAIDocx.Core/Commands/MergeRunsCommand.cs",
+      "expected_bytes": 4794,
+      "actual_bytes": 4794,
+      "sha256": "2dd5d519aa5e0cf9533448f63d89e6776b5b7019ffb34868a6c715741a389e66",
+      "zip_crc32": "3c01bd2b",
+      "source_url": "https://anonymous.4open.science/api/repo/skill_utility-D2C6/file/task/rq2_task_skills/top-5/offer-letter-generator/03-minimax-docx/scripts/dotnet/MiniMaxAIDocx.Core/Commands/MergeRunsCommand.cs"
+    },
+    {
+      "remote_path": "task/rq2_task_skills/top-5/offer-letter-generator/03-minimax-docx/scripts/dotnet/MiniMaxAIDocx.Core/Commands/ValidateCommand.cs",
+      "local_path": "skills/03-minimax-docx/scripts/dotnet/MiniMaxAIDocx.Core/Commands/ValidateCommand.cs",
+      "expected_bytes": 4214,
+      "actual_bytes": 4214,
+      "sha256": "856697852a5254b977d97f301a759e42a03b893f690fe88ede2c46a30f336480",
+      "zip_crc32": "ccdbe63f",
+      "source_url": "https://anonymous.4open.science/api/repo/skill_utility-D2C6/file/task/rq2_task_skills/top-5/offer-letter-generator/03-minimax-docx/scripts/dotnet/MiniMaxAIDocx.Core/Commands/ValidateCommand.cs"
+    },
+    {
+      "remote_path": "task/rq2_task_skills/top-5/offer-letter-generator/03-minimax-docx/scripts/dotnet/MiniMaxAIDocx.Core/OpenXml/CommentSynchronizer.cs",
+      "local_path": "skills/03-minimax-docx/scripts/dotnet/MiniMaxAIDocx.Core/OpenXml/CommentSynchronizer.cs",
+      "expected_bytes": 6476,
+      "actual_bytes": 6476,
+      "sha256": "a4454a6a493f011857a5d634a918e9e9a398556644d6706e57ac8eb4078de7f0",
+      "zip_crc32": "745abe28",
+      "source_url": "https://anonymous.4open.science/api/repo/skill_utility-D2C6/file/task/rq2_task_skills/top-5/offer-letter-generator/03-minimax-docx/scripts/dotnet/MiniMaxAIDocx.Core/OpenXml/CommentSynchronizer.cs"
+    },
+    {
+      "remote_path": "task/rq2_task_skills/top-5/offer-letter-generator/03-minimax-docx/scripts/dotnet/MiniMaxAIDocx.Core/OpenXml/ElementOrder.cs",
+      "local_path": "skills/03-minimax-docx/scripts/dotnet/MiniMaxAIDocx.Core/OpenXml/ElementOrder.cs",
+      "expected_bytes": 4155,
+      "actual_bytes": 4155,
+      "sha256": "01620be46ba0dc6a7ae113c800181367b1da02070f661252d80187b051273c11",
+      "zip_crc32": "95c3a83d",
+      "source_url": "https://anonymous.4open.science/api/repo/skill_utility-D2C6/file/task/rq2_task_skills/top-5/offer-letter-generator/03-minimax-docx/scripts/dotnet/MiniMaxAIDocx.Core/OpenXml/ElementOrder.cs"
+    },
+    {
+      "remote_path": "task/rq2_task_skills/top-5/offer-letter-generator/03-minimax-docx/scripts/dotnet/MiniMaxAIDocx.Core/OpenXml/NamespaceConstants.cs",
+      "local_path": "skills/03-minimax-docx/scripts/dotnet/MiniMaxAIDocx.Core/OpenXml/NamespaceConstants.cs",
+      "expected_bytes": 3584,
+      "actual_bytes": 3584,
+      "sha256": "8d8099f70cac3e8976b47ef34fec224b4bc92ee9ff8286483ef7315cfedeb467",
+      "zip_crc32": "a234c886",
+      "source_url": "https://anonymous.4open.science/api/repo/skill_utility-D2C6/file/task/rq2_task_skills/top-5/offer-letter-generator/03-minimax-docx/scripts/dotnet/MiniMaxAIDocx.Core/OpenXml/NamespaceConstants.cs"
+    },
+    {
+      "remote_path": "task/rq2_task_skills/top-5/offer-letter-generator/03-minimax-docx/scripts/dotnet/MiniMaxAIDocx.Core/OpenXml/RunMerger.cs",
+      "local_path": "skills/03-minimax-docx/scripts/dotnet/MiniMaxAIDocx.Core/OpenXml/RunMerger.cs",
+      "expected_bytes": 2630,
+      "actual_bytes": 2630,
+      "sha256": "6d90be5f4427c29eabd92a5709bbe7a0b0f6ab8177347575bc5e197a350e13c8",
+      "zip_crc32": "abe0d2f7",
+      "source_url": "https://anonymous.4open.science/api/repo/skill_utility-D2C6/file/task/rq2_task_skills/top-5/offer-letter-generator/03-minimax-docx/scripts/dotnet/MiniMaxAIDocx.Core/OpenXml/RunMerger.cs"
+    },
+    {
+      "remote_path": "task/rq2_task_skills/top-5/offer-letter-generator/03-minimax-docx/scripts/dotnet/MiniMaxAIDocx.Core/OpenXml/StyleAnalyzer.cs",
+      "local_path": "skills/03-minimax-docx/scripts/dotnet/MiniMaxAIDocx.Core/OpenXml/StyleAnalyzer.cs",
+      "expected_bytes": 2999,
+      "actual_bytes": 2999,
+      "sha256": "8d45627608eaef19b7844c1bd8e6d8c8796bc0cbf5f9c50a47d85b45b61f8985",
+      "zip_crc32": "ead5e646",
+      "source_url": "https://anonymous.4open.science/api/repo/skill_utility-D2C6/file/task/rq2_task_skills/top-5/offer-letter-generator/03-minimax-docx/scripts/dotnet/MiniMaxAIDocx.Core/OpenXml/StyleAnalyzer.cs"
+    },
+    {
+      "remote_path": "task/rq2_task_skills/top-5/offer-letter-generator/03-minimax-docx/scripts/dotnet/MiniMaxAIDocx.Core/OpenXml/TrackChangesHelper.cs",
+      "local_path": "skills/03-minimax-docx/scripts/dotnet/MiniMaxAIDocx.Core/OpenXml/TrackChangesHelper.cs",
+      "expected_bytes": 3032,
+      "actual_bytes": 3032,
+      "sha256": "a95da32c428f58d6fb76090de47679f0dc3ee0b9e9d1821cea7e778e0d3cccb3",
+      "zip_crc32": "05fedb79",
+      "source_url": "https://anonymous.4open.science/api/repo/skill_utility-D2C6/file/task/rq2_task_skills/top-5/offer-letter-generator/03-minimax-docx/scripts/dotnet/MiniMaxAIDocx.Core/OpenXml/TrackChangesHelper.cs"
+    },
+    {
+      "remote_path": "task/rq2_task_skills/top-5/offer-letter-generator/03-minimax-docx/scripts/dotnet/MiniMaxAIDocx.Core/OpenXml/UnitConverter.cs",
+      "local_path": "skills/03-minimax-docx/scripts/dotnet/MiniMaxAIDocx.Core/OpenXml/UnitConverter.cs",
+      "expected_bytes": 1057,
+      "actual_bytes": 1057,
+      "sha256": "045038a1865d21cb11e32c74b7dc5152e03905e969ca892743c256840f2a1ee7",
+      "zip_crc32": "5010c1b0",
+      "source_url": "https://anonymous.4open.science/api/repo/skill_utility-D2C6/file/task/rq2_task_skills/top-5/offer-letter-generator/03-minimax-docx/scripts/dotnet/MiniMaxAIDocx.Core/OpenXml/UnitConverter.cs"
+    },
+    {
+      "remote_path": "task/rq2_task_skills/top-5/offer-letter-generator/03-minimax-docx/scripts/dotnet/MiniMaxAIDocx.Core/Samples/AestheticRecipeSamples.cs",
+      "local_path": "skills/03-minimax-docx/scripts/dotnet/MiniMaxAIDocx.Core/Samples/AestheticRecipeSamples.cs",
+      "expected_bytes": 77371,
+      "actual_bytes": 77371,
+      "sha256": "12e6921d53b8e4b7f71f499c7d06a9c169e16a80b9666bd6a17e27503bc9c651",
+      "zip_crc32": "8215dbf7",
+      "source_url": "https://anonymous.4open.science/api/repo/skill_utility-D2C6/file/task/rq2_task_skills/top-5/offer-letter-generator/03-minimax-docx/scripts/dotnet/MiniMaxAIDocx.Core/Samples/AestheticRecipeSamples.cs"
+    },
+    {
+      "remote_path": "task/rq2_task_skills/top-5/offer-letter-generator/03-minimax-docx/scripts/dotnet/MiniMaxAIDocx.Core/Samples/AestheticRecipeSamples_Batch1.cs",
+      "local_path": "skills/03-minimax-docx/scripts/dotnet/MiniMaxAIDocx.Core/Samples/AestheticRecipeSamples_Batch1.cs",
+      "expected_bytes": 38797,
+      "actual_bytes": 38797,
+      "sha256": "e5b478f71abe1892064b5baec9c5d3d91b8e9e14e21a5ee98bdca7f543510cb6",
+      "zip_crc32": "7f0259ee",
+      "source_url": "https://anonymous.4open.science/api/repo/skill_utility-D2C6/file/task/rq2_task_skills/top-5/offer-letter-generator/03-minimax-docx/scripts/dotnet/MiniMaxAIDocx.Core/Samples/AestheticRecipeSamples_Batch1.cs"
+    },
+    {
+      "remote_path": "task/rq2_task_skills/top-5/offer-letter-generator/03-minimax-docx/scripts/dotnet/MiniMaxAIDocx.Core/Samples/AestheticRecipeSamples_Batch2.cs",
+      "local_path": "skills/03-minimax-docx/scripts/dotnet/MiniMaxAIDocx.Core/Samples/AestheticRecipeSamples_Batch2.cs",
+      "expected_bytes": 43403,
+      "actual_bytes": 43403,
+      "sha256": "f984ed0493762c12706e88295504fa2cced700d230a0de030d80e28cbc7e650f",
+      "zip_crc32": "dcc65457",
+      "source_url": "https://anonymous.4open.science/api/repo/skill_utility-D2C6/file/task/rq2_task_skills/top-5/offer-letter-generator/03-minimax-docx/scripts/dotnet/MiniMaxAIDocx.Core/Samples/AestheticRecipeSamples_Batch2.cs"
+    },
+    {
+      "remote_path": "task/rq2_task_skills/top-5/offer-letter-generator/03-minimax-docx/scripts/dotnet/MiniMaxAIDocx.Core/Samples/AestheticRecipeSamples_Batch3.cs",
+      "local_path": "skills/03-minimax-docx/scripts/dotnet/MiniMaxAIDocx.Core/Samples/AestheticRecipeSamples_Batch3.cs",
+      "expected_bytes": 45319,
+      "actual_bytes": 45319,
+      "sha256": "e2e4ff1ecefcd9e984af4ac2b82c6cfda2b01e842812eb420c377a4921fb6f92",
+      "zip_crc32": "b2d0ef8e",
+      "source_url": "https://anonymous.4open.science/api/repo/skill_utility-D2C6/file/task/rq2_task_skills/top-5/offer-letter-generator/03-minimax-docx/scripts/dotnet/MiniMaxAIDocx.Core/Samples/AestheticRecipeSamples_Batch3.cs"
+    },
+    {
+      "remote_path": "task/rq2_task_skills/top-5/offer-letter-generator/03-minimax-docx/scripts/dotnet/MiniMaxAIDocx.Core/Samples/AestheticRecipeSamples_Batch4.cs",
+      "local_path": "skills/03-minimax-docx/scripts/dotnet/MiniMaxAIDocx.Core/Samples/AestheticRecipeSamples_Batch4.cs",
+      "expected_bytes": 48195,
+      "actual_bytes": 48195,
+      "sha256": "6c0c370a2dc5b06e6ceb4f09333d15f043bb4314673740bd150d2d34fb13454f",
+      "zip_crc32": "7447f18e",
+      "source_url": "https://anonymous.4open.science/api/repo/skill_utility-D2C6/file/task/rq2_task_skills/top-5/offer-letter-generator/03-minimax-docx/scripts/dotnet/MiniMaxAIDocx.Core/Samples/AestheticRecipeSamples_Batch4.cs"
+    },
+    {
+      "remote_path": "task/rq2_task_skills/top-5/offer-letter-generator/03-minimax-docx/scripts/dotnet/MiniMaxAIDocx.Core/Samples/CharacterFormattingSamples.cs",
+      "local_path": "skills/03-minimax-docx/scripts/dotnet/MiniMaxAIDocx.Core/Samples/CharacterFormattingSamples.cs",
+      "expected_bytes": 47171,
+      "actual_bytes": 47171,
+      "sha256": "95458b9de60a381e14461a6224aa2d660266de4344800870bbc1530511818075",
+      "zip_crc32": "287663d0",
+      "source_url": "https://anonymous.4open.science/api/repo/skill_utility-D2C6/file/task/rq2_task_skills/top-5/offer-letter-generator/03-minimax-docx/scripts/dotnet/MiniMaxAIDocx.Core/Samples/CharacterFormattingSamples.cs"
+    },
+    {
+      "remote_path": "task/rq2_task_skills/top-5/offer-letter-generator/03-minimax-docx/scripts/dotnet/MiniMaxAIDocx.Core/Samples/DocumentCreationSamples.cs",
+      "local_path": "skills/03-minimax-docx/scripts/dotnet/MiniMaxAIDocx.Core/Samples/DocumentCreationSamples.cs",
+      "expected_bytes": 53357,
+      "actual_bytes": 53357,
+      "sha256": "f6d567f68f624c455549040629c3419fdc0591e5a45ba5b9abe79fb84c7ab425",
+      "zip_crc32": "bc955d1c",
+      "source_url": "https://anonymous.4open.science/api/repo/skill_utility-D2C6/file/task/rq2_task_skills/top-5/offer-letter-generator/03-minimax-docx/scripts/dotnet/MiniMaxAIDocx.Core/Samples/DocumentCreationSamples.cs"
+    },
+    {
+      "remote_path": "task/rq2_task_skills/top-5/offer-letter-generator/03-minimax-docx/scripts/dotnet/MiniMaxAIDocx.Core/Samples/FieldAndTocSamples.cs",
+      "local_path": "skills/03-minimax-docx/scripts/dotnet/MiniMaxAIDocx.Core/Samples/FieldAndTocSamples.cs",
+      "expected_bytes": 26933,
+      "actual_bytes": 26933,
+      "sha256": "138652396d18836cc2252a82fcd2528a949ea32db1c3d74c47d14c3440ccdf8d",
+      "zip_crc32": "f862b473",
+      "source_url": "https://anonymous.4open.science/api/repo/skill_utility-D2C6/file/task/rq2_task_skills/top-5/offer-letter-generator/03-minimax-docx/scripts/dotnet/MiniMaxAIDocx.Core/Samples/FieldAndTocSamples.cs"
+    },
+    {
+      "remote_path": "task/rq2_task_skills/top-5/offer-letter-generator/03-minimax-docx/scripts/dotnet/MiniMaxAIDocx.Core/Samples/FootnoteAndCommentSamples.cs",
+      "local_path": "skills/03-minimax-docx/scripts/dotnet/MiniMaxAIDocx.Core/Samples/FootnoteAndCommentSamples.cs",
+      "expected_bytes": 30838,
+      "actual_bytes": 30838,
+      "sha256": "aace21251fd6a4aa5aa7b754d3eab3d291419641c1dad2350278ae64dc5e842c",
+      "zip_crc32": "7cbd3f85",
+      "source_url": "https://anonymous.4open.science/api/repo/skill_utility-D2C6/file/task/rq2_task_skills/top-5/offer-letter-generator/03-minimax-docx/scripts/dotnet/MiniMaxAIDocx.Core/Samples/FootnoteAndCommentSamples.cs"
+    },
+    {
+      "remote_path": "task/rq2_task_skills/top-5/offer-letter-generator/03-minimax-docx/scripts/dotnet/MiniMaxAIDocx.Core/Samples/HeaderFooterSamples.cs",
+      "local_path": "skills/03-minimax-docx/scripts/dotnet/MiniMaxAIDocx.Core/Samples/HeaderFooterSamples.cs",
+      "expected_bytes": 36271,
+      "actual_bytes": 36271,
+      "sha256": "12f51f5a2befe41ff299c342eedfa5c0549cfe2fe53df69533009c2f7479cf92",
+      "zip_crc32": "9e7113aa",
+      "source_url": "https://anonymous.4open.science/api/repo/skill_utility-D2C6/file/task/rq2_task_skills/top-5/offer-letter-generator/03-minimax-docx/scripts/dotnet/MiniMaxAIDocx.Core/Samples/HeaderFooterSamples.cs"
+    },
+    {
+      "remote_path": "task/rq2_task_skills/top-5/offer-letter-generator/03-minimax-docx/scripts/dotnet/MiniMaxAIDocx.Core/Samples/ImageSamples.cs",
+      "local_path": "skills/03-minimax-docx/scripts/dotnet/MiniMaxAIDocx.Core/Samples/ImageSamples.cs",
+      "expected_bytes": 40191,
+      "actual_bytes": 40191,
+      "sha256": "0fe5bbb7c810b6c99313c11829f72d01cc896d9c6e01909edcd1431b8e7c690e",
+      "zip_crc32": "bec0eba1",
+      "source_url": "https://anonymous.4open.science/api/repo/skill_utility-D2C6/file/task/rq2_task_skills/top-5/offer-letter-generator/03-minimax-docx/scripts/dotnet/MiniMaxAIDocx.Core/Samples/ImageSamples.cs"
+    },
+    {
+      "remote_path": "task/rq2_task_skills/top-5/offer-letter-generator/03-minimax-docx/scripts/dotnet/MiniMaxAIDocx.Core/Samples/ListAndNumberingSamples.cs",
+      "local_path": "skills/03-minimax-docx/scripts/dotnet/MiniMaxAIDocx.Core/Samples/ListAndNumberingSamples.cs",
+      "expected_bytes": 35152,
+      "actual_bytes": 35152,
+      "sha256": "2e696c491f4d95cdb1bef4e65898202a87385a76ab4793cd9422ee0452b89287",
+      "zip_crc32": "588eb188",
+      "source_url": "https://anonymous.4open.science/api/repo/skill_utility-D2C6/file/task/rq2_task_skills/top-5/offer-letter-generator/03-minimax-docx/scripts/dotnet/MiniMaxAIDocx.Core/Samples/ListAndNumberingSamples.cs"
+    },
+    {
+      "remote_path": "task/rq2_task_skills/top-5/offer-letter-generator/03-minimax-docx/scripts/dotnet/MiniMaxAIDocx.Core/Samples/ParagraphFormattingSamples.cs",
+      "local_path": "skills/03-minimax-docx/scripts/dotnet/MiniMaxAIDocx.Core/Samples/ParagraphFormattingSamples.cs",
+      "expected_bytes": 56837,
+      "actual_bytes": 56837,
+      "sha256": "2fe44aa4461eafdb6d20f8e6f5480c217bf0bc54284ea025914f315f394c0258",
+      "zip_crc32": "cc8f1530",
+      "source_url": "https://anonymous.4open.science/api/repo/skill_utility-D2C6/file/task/rq2_task_skills/top-5/offer-letter-generator/03-minimax-docx/scripts/dotnet/MiniMaxAIDocx.Core/Samples/ParagraphFormattingSamples.cs"
+    },
+    {
+      "remote_path": "task/rq2_task_skills/top-5/offer-letter-generator/03-minimax-docx/scripts/dotnet/MiniMaxAIDocx.Core/Samples/StyleSystemSamples.cs",
+      "local_path": "skills/03-minimax-docx/scripts/dotnet/MiniMaxAIDocx.Core/Samples/StyleSystemSamples.cs",
+      "expected_bytes": 65581,
+      "actual_bytes": 65581,
+      "sha256": "b8b4cb6ed9a0c67797cf8b0aab00b482c650173ad41d7cdd5d78af3a50b4cbea",
+      "zip_crc32": "397a4157",
+      "source_url": "https://anonymous.4open.science/api/repo/skill_utility-D2C6/file/task/rq2_task_skills/top-5/offer-letter-generator/03-minimax-docx/scripts/dotnet/MiniMaxAIDocx.Core/Samples/StyleSystemSamples.cs"
+    },
+    {
+      "remote_path": "task/rq2_task_skills/top-5/offer-letter-generator/03-minimax-docx/scripts/dotnet/MiniMaxAIDocx.Core/Samples/TableSamples.cs",
+      "local_path": "skills/03-minimax-docx/scripts/dotnet/MiniMaxAIDocx.Core/Samples/TableSamples.cs",
+      "expected_bytes": 51771,
+      "actual_bytes": 51771,
+      "sha256": "9d8cb65afaef088d8c90ea438fd8155b91e1ca74c5b92a1049698565faa39052",
+      "zip_crc32": "ef9f82d7",
+      "source_url": "https://anonymous.4open.science/api/repo/skill_utility-D2C6/file/task/rq2_task_skills/top-5/offer-letter-generator/03-minimax-docx/scripts/dotnet/MiniMaxAIDocx.Core/Samples/TableSamples.cs"
+    },
+    {
+      "remote_path": "task/rq2_task_skills/top-5/offer-letter-generator/03-minimax-docx/scripts/dotnet/MiniMaxAIDocx.Core/Samples/TrackChangesSamples.cs",
+      "local_path": "skills/03-minimax-docx/scripts/dotnet/MiniMaxAIDocx.Core/Samples/TrackChangesSamples.cs",
+      "expected_bytes": 26780,
+      "actual_bytes": 26780,
+      "sha256": "067ecbc69bf70bece3f26553ddfb2452e166a570d73942dcc60c996b8fc52d6a",
+      "zip_crc32": "e159a2af",
+      "source_url": "https://anonymous.4open.science/api/repo/skill_utility-D2C6/file/task/rq2_task_skills/top-5/offer-letter-generator/03-minimax-docx/scripts/dotnet/MiniMaxAIDocx.Core/Samples/TrackChangesSamples.cs"
+    },
+    {
+      "remote_path": "task/rq2_task_skills/top-5/offer-letter-generator/03-minimax-docx/scripts/dotnet/MiniMaxAIDocx.Core/Typography/CjkHelper.cs",
+      "local_path": "skills/03-minimax-docx/scripts/dotnet/MiniMaxAIDocx.Core/Typography/CjkHelper.cs",
+      "expected_bytes": 1200,
+      "actual_bytes": 1200,
+      "sha256": "eacdceed0103749ef34de8a32bdc1cc4df8c23dad360dce33e24ba626d733ebc",
+      "zip_crc32": "bb81ad97",
+      "source_url": "https://anonymous.4open.science/api/repo/skill_utility-D2C6/file/task/rq2_task_skills/top-5/offer-letter-generator/03-minimax-docx/scripts/dotnet/MiniMaxAIDocx.Core/Typography/CjkHelper.cs"
+    },
+    {
+      "remote_path": "task/rq2_task_skills/top-5/offer-letter-generator/03-minimax-docx/scripts/dotnet/MiniMaxAIDocx.Core/Typography/FontDefaults.cs",
+      "local_path": "skills/03-minimax-docx/scripts/dotnet/MiniMaxAIDocx.Core/Typography/FontDefaults.cs",
+      "expected_bytes": 898,
+      "actual_bytes": 898,
+      "sha256": "91aa2368bad387763f60e4b2156012dc699ed78eaacccc3e1e32dca95e1fc0f4",
+      "zip_crc32": "05b3daba",
+      "source_url": "https://anonymous.4open.science/api/repo/skill_utility-D2C6/file/task/rq2_task_skills/top-5/offer-letter-generator/03-minimax-docx/scripts/dotnet/MiniMaxAIDocx.Core/Typography/FontDefaults.cs"
+    },
+    {
+      "remote_path": "task/rq2_task_skills/top-5/offer-letter-generator/03-minimax-docx/scripts/dotnet/MiniMaxAIDocx.Core/Typography/PageSizes.cs",
+      "local_path": "skills/03-minimax-docx/scripts/dotnet/MiniMaxAIDocx.Core/Typography/PageSizes.cs",
+      "expected_bytes": 979,
+      "actual_bytes": 979,
+      "sha256": "6e95bb3f99d0b35e93ea55233e58cb1d6b4d947c0ca769ab01d983c9b78aef66",
+      "zip_crc32": "0ca45983",
+      "source_url": "https://anonymous.4open.science/api/repo/skill_utility-D2C6/file/task/rq2_task_skills/top-5/offer-letter-generator/03-minimax-docx/scripts/dotnet/MiniMaxAIDocx.Core/Typography/PageSizes.cs"
+    },
+    {
+      "remote_path": "task/rq2_task_skills/top-5/offer-letter-generator/03-minimax-docx/scripts/dotnet/MiniMaxAIDocx.Core/Validation/BusinessRuleValidator.cs",
+      "local_path": "skills/03-minimax-docx/scripts/dotnet/MiniMaxAIDocx.Core/Validation/BusinessRuleValidator.cs",
+      "expected_bytes": 9229,
+      "actual_bytes": 9229,
+      "sha256": "173b07e0c24f4f5b64e145a90a2630a640e22b2afb6e092f75f3a5ec42197791",
+      "zip_crc32": "d67ea6e5",
+      "source_url": "https://anonymous.4open.science/api/repo/skill_utility-D2C6/file/task/rq2_task_skills/top-5/offer-letter-generator/03-minimax-docx/scripts/dotnet/MiniMaxAIDocx.Core/Validation/BusinessRuleValidator.cs"
+    },
+    {
+      "remote_path": "task/rq2_task_skills/top-5/offer-letter-generator/03-minimax-docx/scripts/dotnet/MiniMaxAIDocx.Core/Validation/GateCheckValidator.cs",
+      "local_path": "skills/03-minimax-docx/scripts/dotnet/MiniMaxAIDocx.Core/Validation/GateCheckValidator.cs",
+      "expected_bytes": 5952,
+      "actual_bytes": 5952,
+      "sha256": "6f07ee9a1631d868e119313131b8cfc75a605ac6ba4046ebbae17d164f94d9d7",
+      "zip_crc32": "eeb77195",
+      "source_url": "https://anonymous.4open.science/api/repo/skill_utility-D2C6/file/task/rq2_task_skills/top-5/offer-letter-generator/03-minimax-docx/scripts/dotnet/MiniMaxAIDocx.Core/Validation/GateCheckValidator.cs"
+    },
+    {
+      "remote_path": "task/rq2_task_skills/top-5/offer-letter-generator/03-minimax-docx/scripts/dotnet/MiniMaxAIDocx.Core/Validation/ValidationResult.cs",
+      "local_path": "skills/03-minimax-docx/scripts/dotnet/MiniMaxAIDocx.Core/Validation/ValidationResult.cs",
+      "expected_bytes": 651,
+      "actual_bytes": 651,
+      "sha256": "e992fec3bf1756869a523dfc22714f02f91639b5051f64567b76f89caa037d0f",
+      "zip_crc32": "c60106c8",
+      "source_url": "https://anonymous.4open.science/api/repo/skill_utility-D2C6/file/task/rq2_task_skills/top-5/offer-letter-generator/03-minimax-docx/scripts/dotnet/MiniMaxAIDocx.Core/Validation/ValidationResult.cs"
+    },
+    {
+      "remote_path": "task/rq2_task_skills/top-5/offer-letter-generator/03-minimax-docx/scripts/dotnet/MiniMaxAIDocx.Core/Validation/XsdValidator.cs",
+      "local_path": "skills/03-minimax-docx/scripts/dotnet/MiniMaxAIDocx.Core/Validation/XsdValidator.cs",
+      "expected_bytes": 2175,
+      "actual_bytes": 2175,
+      "sha256": "d6ca121941dcb906047f2c591eaf80f1e69bd8cd5c687a238c5b6f80f89f6a6d",
+      "zip_crc32": "e58db80f",
+      "source_url": "https://anonymous.4open.science/api/repo/skill_utility-D2C6/file/task/rq2_task_skills/top-5/offer-letter-generator/03-minimax-docx/scripts/dotnet/MiniMaxAIDocx.Core/Validation/XsdValidator.cs"
+    },
+    {
+      "remote_path": "task/rq2_task_skills/top-5/offer-letter-generator/03-minimax-docx/scripts/env_check.sh",
+      "local_path": "skills/03-minimax-docx/scripts/env_check.sh",
+      "expected_bytes": 7097,
+      "actual_bytes": 7097,
+      "sha256": "317dd5067710d32699f1bb7819c406ee57f33a496db31944570dd24110cc7342",
+      "zip_crc32": "f0c3a936",
+      "source_url": "https://anonymous.4open.science/api/repo/skill_utility-D2C6/file/task/rq2_task_skills/top-5/offer-letter-generator/03-minimax-docx/scripts/env_check.sh"
+    },
+    {
+      "remote_path": "task/rq2_task_skills/top-5/offer-letter-generator/03-minimax-docx/scripts/setup.sh",
+      "local_path": "skills/03-minimax-docx/scripts/setup.sh",
+      "expected_bytes": 16481,
+      "actual_bytes": 16481,
+      "sha256": "9b371d075d4ca29346cd4d2d6889e0200d35c8ea07ce2aa3edbe651749c6bc9b",
+      "zip_crc32": "b282eb62",
+      "source_url": "https://anonymous.4open.science/api/repo/skill_utility-D2C6/file/task/rq2_task_skills/top-5/offer-letter-generator/03-minimax-docx/scripts/setup.sh"
+    },
+    {
+      "remote_path": "task/rq2_task_skills/top-5/offer-letter-generator/03-minimax-docx/skill-card.md",
+      "local_path": "skills/03-minimax-docx/skill-card.md",
+      "expected_bytes": 3084,
+      "actual_bytes": 3084,
+      "sha256": "80d20e277bcdf390cbf7653507d9e95af549048c93131ba4abe366a06070cdc4",
+      "zip_crc32": "3f9fc0e5",
+      "source_url": "https://anonymous.4open.science/api/repo/skill_utility-D2C6/file/task/rq2_task_skills/top-5/offer-letter-generator/03-minimax-docx/skill-card.md"
+    },
+    {
+      "remote_path": "task/rq2_task_skills/top-5/offer-letter-generator/04-officecli-docx/SKILL.md",
+      "local_path": "skills/04-officecli-docx/SKILL.md",
+      "expected_bytes": 14965,
+      "actual_bytes": 14965,
+      "sha256": "b2ec19abd0161b69c87cf916e23d00857ce11096e079e572dd7fed0927efe1bf",
+      "zip_crc32": "e90cddc3",
+      "source_url": "https://anonymous.4open.science/api/repo/skill_utility-D2C6/file/task/rq2_task_skills/top-5/offer-letter-generator/04-officecli-docx/SKILL.md"
+    },
+    {
+      "remote_path": "task/rq2_task_skills/top-5/offer-letter-generator/05-docx/LICENSE.txt",
+      "local_path": "skills/05-docx/LICENSE.txt",
+      "expected_bytes": 1467,
+      "actual_bytes": 1467,
+      "sha256": "79f6d8f5b427252fa3b1c11ecdbdb6bf610b944f7530b4de78f770f38741cfaa",
+      "zip_crc32": "b73480c0",
+      "source_url": "https://anonymous.4open.science/api/repo/skill_utility-D2C6/file/task/rq2_task_skills/top-5/offer-letter-generator/05-docx/LICENSE.txt"
+    },
+    {
+      "remote_path": "task/rq2_task_skills/top-5/offer-letter-generator/05-docx/SKILL.md",
+      "local_path": "skills/05-docx/SKILL.md",
+      "expected_bytes": 22723,
+      "actual_bytes": 22723,
+      "sha256": "1c5f29aa3f580671f24f6d26589ba1776de8f86915f011ea05c992a544d3f579",
+      "zip_crc32": "af67f4ad",
+      "source_url": "https://anonymous.4open.science/api/repo/skill_utility-D2C6/file/task/rq2_task_skills/top-5/offer-letter-generator/05-docx/SKILL.md"
+    },
+    {
+      "remote_path": "task/rq2_task_skills/top-5/offer-letter-generator/05-docx/scripts/__init__.py",
+      "local_path": "skills/05-docx/scripts/__init__.py",
+      "expected_bytes": 1,
+      "actual_bytes": 1,
+      "sha256": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b",
+      "zip_crc32": "32d70693",
+      "source_url": "https://anonymous.4open.science/api/repo/skill_utility-D2C6/file/task/rq2_task_skills/top-5/offer-letter-generator/05-docx/scripts/__init__.py"
+    },
+    {
+      "remote_path": "task/rq2_task_skills/top-5/offer-letter-generator/05-docx/scripts/accept_changes.py",
+      "local_path": "skills/05-docx/scripts/accept_changes.py",
+      "expected_bytes": 4228,
+      "actual_bytes": 4228,
+      "sha256": "5b324fcb2d47c2d06e9939cecf4cb8dbf280f593bfd9b71176b30631e9d89e9a",
+      "zip_crc32": "ee8d35b0",
+      "source_url": "https://anonymous.4open.science/api/repo/skill_utility-D2C6/file/task/rq2_task_skills/top-5/offer-letter-generator/05-docx/scripts/accept_changes.py"
+    },
+    {
+      "remote_path": "task/rq2_task_skills/top-5/offer-letter-generator/05-docx/scripts/comment.py",
+      "local_path": "skills/05-docx/scripts/comment.py",
+      "expected_bytes": 10694,
+      "actual_bytes": 10694,
+      "sha256": "e86e4e17ec5805780325206d20d3ed5a8f7024f1e4641ac8f46ef5df0b564f63",
+      "zip_crc32": "94433b36",
+      "source_url": "https://anonymous.4open.science/api/repo/skill_utility-D2C6/file/task/rq2_task_skills/top-5/offer-letter-generator/05-docx/scripts/comment.py"
+    },
+    {
+      "remote_path": "task/rq2_task_skills/top-5/offer-letter-generator/05-docx/scripts/office/helpers/__init__.py",
+      "local_path": "skills/05-docx/scripts/office/helpers/__init__.py",
+      "expected_bytes": 0,
+      "actual_bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "zip_crc32": "00000000",
+      "source_url": "https://anonymous.4open.science/api/repo/skill_utility-D2C6/file/task/rq2_task_skills/top-5/offer-letter-generator/05-docx/scripts/office/helpers/__init__.py"
+    },
+    {
+      "remote_path": "task/rq2_task_skills/top-5/offer-letter-generator/05-docx/scripts/office/helpers/merge_runs.py",
+      "local_path": "skills/05-docx/scripts/office/helpers/merge_runs.py",
+      "expected_bytes": 5567,
+      "actual_bytes": 5567,
+      "sha256": "7c40ed838b88639c51f9ffdcfd564b568f26832b78fe44008c0e01b742669ca7",
+      "zip_crc32": "72e4c2fb",
+      "source_url": "https://anonymous.4open.science/api/repo/skill_utility-D2C6/file/task/rq2_task_skills/top-5/offer-letter-generator/05-docx/scripts/office/helpers/merge_runs.py"
+    },
+    {
+      "remote_path": "task/rq2_task_skills/top-5/offer-letter-generator/05-docx/scripts/office/helpers/simplify_redlines.py",
+      "local_path": "skills/05-docx/scripts/office/helpers/simplify_redlines.py",
+      "expected_bytes": 5754,
+      "actual_bytes": 5754,
+      "sha256": "560cb55978a834c505406eb18e2c61f62f998fc7a2d8e9721b9c563b42597896",
+      "zip_crc32": "a1bec78e",
+      "source_url": "https://anonymous.4open.science/api/repo/skill_utility-D2C6/file/task/rq2_task_skills/top-5/offer-letter-generator/05-docx/scripts/office/helpers/simplify_redlines.py"
+    },
+    {
+      "remote_path": "task/rq2_task_skills/top-5/offer-letter-generator/05-docx/scripts/office/pack.py",
+      "local_path": "skills/05-docx/scripts/office/pack.py",
+      "expected_bytes": 4991,
+      "actual_bytes": 4991,
+      "sha256": "b1800987e568261a31f462df8e1303d386e9e6ccc11a75ef46e60cc528c20683",
+      "zip_crc32": "887251fd",
+      "source_url": "https://anonymous.4open.science/api/repo/skill_utility-D2C6/file/task/rq2_task_skills/top-5/offer-letter-generator/05-docx/scripts/office/pack.py"
+    },
+    {
+      "remote_path": "task/rq2_task_skills/top-5/offer-letter-generator/05-docx/scripts/office/soffice.py",
+      "local_path": "skills/05-docx/scripts/office/soffice.py",
+      "expected_bytes": 6772,
+      "actual_bytes": 6772,
+      "sha256": "7960b52411ce94bfcf3e634dbb18c9fcded33e428c48604648350f2facf787ee",
+      "zip_crc32": "a6d27e0c",
+      "source_url": "https://anonymous.4open.science/api/repo/skill_utility-D2C6/file/task/rq2_task_skills/top-5/offer-letter-generator/05-docx/scripts/office/soffice.py"
+    },
+    {
+      "remote_path": "task/rq2_task_skills/top-5/offer-letter-generator/05-docx/scripts/office/unpack.py",
+      "local_path": "skills/05-docx/scripts/office/unpack.py",
+      "expected_bytes": 4052,
+      "actual_bytes": 4052,
+      "sha256": "83f69cecc87910183654c06345837244402e8a99edbf3bdddc1cf72f11304b62",
+      "zip_crc32": "55b7454e",
+      "source_url": "https://anonymous.4open.science/api/repo/skill_utility-D2C6/file/task/rq2_task_skills/top-5/offer-letter-generator/05-docx/scripts/office/unpack.py"
+    },
+    {
+      "remote_path": "task/rq2_task_skills/top-5/offer-letter-generator/05-docx/scripts/office/validate.py",
+      "local_path": "skills/05-docx/scripts/office/validate.py",
+      "expected_bytes": 3668,
+      "actual_bytes": 3668,
+      "sha256": "1aef24f8e316965a0584c30859776bd2c82a9fb69f72d79cfed041119cf95514",
+      "zip_crc32": "7a1cf3d3",
+      "source_url": "https://anonymous.4open.science/api/repo/skill_utility-D2C6/file/task/rq2_task_skills/top-5/offer-letter-generator/05-docx/scripts/office/validate.py"
+    },
+    {
+      "remote_path": "task/rq2_task_skills/top-5/offer-letter-generator/05-docx/scripts/office/validators/__init__.py",
+      "local_path": "skills/05-docx/scripts/office/validators/__init__.py",
+      "expected_bytes": 336,
+      "actual_bytes": 336,
+      "sha256": "83e0f035c5abea238d3f2c3968afbd511ed022b527b7c9cb60a9434cc34ff987",
+      "zip_crc32": "4147aa76",
+      "source_url": "https://anonymous.4open.science/api/repo/skill_utility-D2C6/file/task/rq2_task_skills/top-5/offer-letter-generator/05-docx/scripts/office/validators/__init__.py"
+    },
+    {
+      "remote_path": "task/rq2_task_skills/top-5/offer-letter-generator/05-docx/scripts/office/validators/base.py",
+      "local_path": "skills/05-docx/scripts/office/validators/base.py",
+      "expected_bytes": 32651,
+      "actual_bytes": 32651,
+      "sha256": "d6358b67252df4dbfe4fa6647423a765960c949346ef6a8c4eb8722bb1108d25",
+      "zip_crc32": "6201f5c3",
+      "source_url": "https://anonymous.4open.science/api/repo/skill_utility-D2C6/file/task/rq2_task_skills/top-5/offer-letter-generator/05-docx/scripts/office/validators/base.py"
+    },
+    {
+      "remote_path": "task/rq2_task_skills/top-5/offer-letter-generator/05-docx/scripts/office/validators/docx.py",
+      "local_path": "skills/05-docx/scripts/office/validators/docx.py",
+      "expected_bytes": 16401,
+      "actual_bytes": 16401,
+      "sha256": "1cdbb041e97be757bd974295da1734551b2cb70ea30b26287e18bd6312bcb0b9",
+      "zip_crc32": "a3d55e07",
+      "source_url": "https://anonymous.4open.science/api/repo/skill_utility-D2C6/file/task/rq2_task_skills/top-5/offer-letter-generator/05-docx/scripts/office/validators/docx.py"
+    },
+    {
+      "remote_path": "task/rq2_task_skills/top-5/offer-letter-generator/05-docx/scripts/office/validators/pptx.py",
+      "local_path": "skills/05-docx/scripts/office/validators/pptx.py",
+      "expected_bytes": 9824,
+      "actual_bytes": 9824,
+      "sha256": "f937961e62a5fa0d002b8dc51a4c4e2cd8fcd59fe65853fa54edaca3fe99eccc",
+      "zip_crc32": "7d708040",
+      "source_url": "https://anonymous.4open.science/api/repo/skill_utility-D2C6/file/task/rq2_task_skills/top-5/offer-letter-generator/05-docx/scripts/office/validators/pptx.py"
+    },
+    {
+      "remote_path": "task/rq2_task_skills/top-5/offer-letter-generator/05-docx/scripts/office/validators/redlining.py",
+      "local_path": "skills/05-docx/scripts/office/validators/redlining.py",
+      "expected_bytes": 8918,
+      "actual_bytes": 8918,
+      "sha256": "f4c33fdb9da0651d1d9aa76f0d5294cc9955869339ae131b2f75f3b2e366cb40",
+      "zip_crc32": "e45b8a01",
+      "source_url": "https://anonymous.4open.science/api/repo/skill_utility-D2C6/file/task/rq2_task_skills/top-5/offer-letter-generator/05-docx/scripts/office/validators/redlining.py"
+    },
+    {
+      "remote_path": "task/rq2_task_skills/top-5/offer-letter-generator/05-docx/scripts/templates/comments.xml",
+      "local_path": "skills/05-docx/scripts/templates/comments.xml",
+      "expected_bytes": 2603,
+      "actual_bytes": 2603,
+      "sha256": "a08ba83ee8790ac9e3dc61921f4988f19edd7e06ac09d6f1897a877c1581818d",
+      "zip_crc32": "d6030427",
+      "source_url": "https://anonymous.4open.science/api/repo/skill_utility-D2C6/file/task/rq2_task_skills/top-5/offer-letter-generator/05-docx/scripts/templates/comments.xml"
+    },
+    {
+      "remote_path": "task/rq2_task_skills/top-5/offer-letter-generator/05-docx/scripts/templates/commentsExtended.xml",
+      "local_path": "skills/05-docx/scripts/templates/commentsExtended.xml",
+      "expected_bytes": 2611,
+      "actual_bytes": 2611,
+      "sha256": "544eeecfeceed4b468fff163cd9c366d33641c8b8ab691ce002576197846afe8",
+      "zip_crc32": "51e0dca1",
+      "source_url": "https://anonymous.4open.science/api/repo/skill_utility-D2C6/file/task/rq2_task_skills/top-5/offer-letter-generator/05-docx/scripts/templates/commentsExtended.xml"
+    },
+    {
+      "remote_path": "task/rq2_task_skills/top-5/offer-letter-generator/05-docx/scripts/templates/commentsExtensible.xml",
+      "local_path": "skills/05-docx/scripts/templates/commentsExtensible.xml",
+      "expected_bytes": 2707,
+      "actual_bytes": 2707,
+      "sha256": "bad10b3283e6ad6e7ef6d1ca5169683721ed690ee331282c65df04017e080631",
+      "zip_crc32": "59905237",
+      "source_url": "https://anonymous.4open.science/api/repo/skill_utility-D2C6/file/task/rq2_task_skills/top-5/offer-letter-generator/05-docx/scripts/templates/commentsExtensible.xml"
+    },
+    {
+      "remote_path": "task/rq2_task_skills/top-5/offer-letter-generator/05-docx/scripts/templates/commentsIds.xml",
+      "local_path": "skills/05-docx/scripts/templates/commentsIds.xml",
+      "expected_bytes": 2619,
+      "actual_bytes": 2619,
+      "sha256": "db20f9616e004ec42ef736e80c2384e45db0f8d1194d31dc8b37c7d6ecdd6420",
+      "zip_crc32": "ce6e6649",
+      "source_url": "https://anonymous.4open.science/api/repo/skill_utility-D2C6/file/task/rq2_task_skills/top-5/offer-letter-generator/05-docx/scripts/templates/commentsIds.xml"
+    },
+    {
+      "remote_path": "task/rq2_task_skills/top-5/offer-letter-generator/05-docx/scripts/templates/people.xml",
+      "local_path": "skills/05-docx/scripts/templates/people.xml",
+      "expected_bytes": 115,
+      "actual_bytes": 115,
+      "sha256": "056f63aa1197fd8c9dda980c9f1b9ff016fd5fa4a462df8aec5f384f39d23e37",
+      "zip_crc32": "fb48eae3",
+      "source_url": "https://anonymous.4open.science/api/repo/skill_utility-D2C6/file/task/rq2_task_skills/top-5/offer-letter-generator/05-docx/scripts/templates/people.xml"
+    },
+    {
+      "remote_path": "task/rq2_task_skills/top-5/offer-letter-generator/05-docx/skill-card.md",
+      "local_path": "skills/05-docx/skill-card.md",
+      "expected_bytes": 2324,
+      "actual_bytes": 2324,
+      "sha256": "b381aa6cf3058b783cb7c488457cd384cc789031f1866a59e330782c5dcb1e06",
+      "zip_crc32": "7448dac7",
+      "source_url": "https://anonymous.4open.science/api/repo/skill_utility-D2C6/file/task/rq2_task_skills/top-5/offer-letter-generator/05-docx/skill-card.md"
+    },
+    {
+      "remote_path": "task/rq2_tasks/offer-letter-generator/task.md",
+      "local_path": "task.md",
+      "expected_bytes": 1284,
+      "actual_bytes": 1284,
+      "sha256": "ae84a359ca7f7159814eca43624772b758c98f086bf4785bac38ae924f4592e2",
+      "zip_crc32": "08aa7e59",
+      "source_url": "https://anonymous.4open.science/api/repo/skill_utility-D2C6/file/task/rq2_tasks/offer-letter-generator/task.md"
+    },
+    {
+      "remote_path": "task/rq2_tasks/offer-letter-generator/verifier/test.sh",
+      "local_path": "verifier/test.sh",
+      "expected_bytes": 722,
+      "actual_bytes": 722,
+      "sha256": "c164fceba05c59e298c27ef20d3c713eab4178ee27809ccf9cfe3bff832bc552",
+      "zip_crc32": "770383a7",
+      "source_url": "https://anonymous.4open.science/api/repo/skill_utility-D2C6/file/task/rq2_tasks/offer-letter-generator/verifier/test.sh"
+    },
+    {
+      "remote_path": "task/rq2_tasks/offer-letter-generator/verifier/test_outputs.py",
+      "local_path": "verifier/test_outputs.py",
+      "expected_bytes": 4397,
+      "actual_bytes": 4397,
+      "sha256": "913b9a3ebe579aed9c8f876dededea4d6a957eca9fbd0d9e8f043719cfb8cf05",
+      "zip_crc32": "e7098d85",
+      "source_url": "https://anonymous.4open.science/api/repo/skill_utility-D2C6/file/task/rq2_tasks/offer-letter-generator/verifier/test_outputs.py"
+    }
+  ],
+  "dockerfile_from": [
+    "FROM skillsbench-offer-letter-generator:latest"
+  ],
+  "execution_status": "not_built_not_executed"
+}

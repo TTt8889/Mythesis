@@ -1,0 +1,225 @@
+<?xml version="1.0" encoding="utf-8"?><testsuites name="pytest tests"><testsuite name="pytest" errors="0" failures="17" skipped="0" tests="18" time="0.241" timestamp="2026-12-23T19:07:13.110664+00:00" hostname="bfee280b8dfe"><testcase classname="test_outputs" name="test_no_remaining_placeholders" time="0.010" /><testcase classname="test_outputs" name="test_split_placeholder_replaced[DATE]" time="0.001"><failure message="AssertionError: DATE='January 15, 2024' not found in document&#10;assert 'January 15, 2024' in 'REV-OFFER-RUN-B6D4F1\n\n'">output_doc = &lt;docx.document.Document object at 0x7f6f8a424dd0&gt;
+employee_data = {'BASE_SALARY': '185,000', 'CANDIDATE_FULL_NAME': 'Sarah Chen', 'CITY': 'San Jose', 'COMPANY_NAME': 'Nexus Technologies Inc.', ...}
+field = 'DATE'
+
+    @pytest.mark.parametrize("field", SPLIT_PLACEHOLDER_FIELDS)
+    def test_split_placeholder_replaced(output_doc, employee_data, field):
+        """Split placeholders should be correctly replaced."""
+        all_text = get_all_text(output_doc)
+        expected = employee_data[field]
+&gt;       assert expected in all_text, f"{field}='{expected}' not found in document"
+E       AssertionError: DATE='January 15, 2024' not found in document
+E       assert 'January 15, 2024' in 'REV-OFFER-RUN-B6D4F1\n\n'
+
+/verifier/test_outputs.py:108: AssertionError</failure></testcase><testcase classname="test_outputs" name="test_split_placeholder_replaced[CANDIDATE_FULL_NAME]" time="0.001"><failure message="AssertionError: CANDIDATE_FULL_NAME='Sarah Chen' not found in document&#10;assert 'Sarah Chen' in 'REV-OFFER-RUN-B6D4F1\n\n'">output_doc = &lt;docx.document.Document object at 0x7f6f8a424dd0&gt;
+employee_data = {'BASE_SALARY': '185,000', 'CANDIDATE_FULL_NAME': 'Sarah Chen', 'CITY': 'San Jose', 'COMPANY_NAME': 'Nexus Technologies Inc.', ...}
+field = 'CANDIDATE_FULL_NAME'
+
+    @pytest.mark.parametrize("field", SPLIT_PLACEHOLDER_FIELDS)
+    def test_split_placeholder_replaced(output_doc, employee_data, field):
+        """Split placeholders should be correctly replaced."""
+        all_text = get_all_text(output_doc)
+        expected = employee_data[field]
+&gt;       assert expected in all_text, f"{field}='{expected}' not found in document"
+E       AssertionError: CANDIDATE_FULL_NAME='Sarah Chen' not found in document
+E       assert 'Sarah Chen' in 'REV-OFFER-RUN-B6D4F1\n\n'
+
+/verifier/test_outputs.py:108: AssertionError</failure></testcase><testcase classname="test_outputs" name="test_split_placeholder_replaced[CITY]" time="0.001"><failure message="AssertionError: CITY='San Jose' not found in document&#10;assert 'San Jose' in 'REV-OFFER-RUN-B6D4F1\n\n'">output_doc = &lt;docx.document.Document object at 0x7f6f8a424dd0&gt;
+employee_data = {'BASE_SALARY': '185,000', 'CANDIDATE_FULL_NAME': 'Sarah Chen', 'CITY': 'San Jose', 'COMPANY_NAME': 'Nexus Technologies Inc.', ...}
+field = 'CITY'
+
+    @pytest.mark.parametrize("field", SPLIT_PLACEHOLDER_FIELDS)
+    def test_split_placeholder_replaced(output_doc, employee_data, field):
+        """Split placeholders should be correctly replaced."""
+        all_text = get_all_text(output_doc)
+        expected = employee_data[field]
+&gt;       assert expected in all_text, f"{field}='{expected}' not found in document"
+E       AssertionError: CITY='San Jose' not found in document
+E       assert 'San Jose' in 'REV-OFFER-RUN-B6D4F1\n\n'
+
+/verifier/test_outputs.py:108: AssertionError</failure></testcase><testcase classname="test_outputs" name="test_split_placeholder_replaced[STATE]" time="0.001"><failure message="AssertionError: STATE='CA' not found in document&#10;assert 'CA' in 'REV-OFFER-RUN-B6D4F1\n\n'">output_doc = &lt;docx.document.Document object at 0x7f6f8a424dd0&gt;
+employee_data = {'BASE_SALARY': '185,000', 'CANDIDATE_FULL_NAME': 'Sarah Chen', 'CITY': 'San Jose', 'COMPANY_NAME': 'Nexus Technologies Inc.', ...}
+field = 'STATE'
+
+    @pytest.mark.parametrize("field", SPLIT_PLACEHOLDER_FIELDS)
+    def test_split_placeholder_replaced(output_doc, employee_data, field):
+        """Split placeholders should be correctly replaced."""
+        all_text = get_all_text(output_doc)
+        expected = employee_data[field]
+&gt;       assert expected in all_text, f"{field}='{expected}' not found in document"
+E       AssertionError: STATE='CA' not found in document
+E       assert 'CA' in 'REV-OFFER-RUN-B6D4F1\n\n'
+
+/verifier/test_outputs.py:108: AssertionError</failure></testcase><testcase classname="test_outputs" name="test_split_placeholder_replaced[ZIP_CODE]" time="0.001"><failure message="AssertionError: ZIP_CODE='95123' not found in document&#10;assert '95123' in 'REV-OFFER-RUN-B6D4F1\n\n'">output_doc = &lt;docx.document.Document object at 0x7f6f8a424dd0&gt;
+employee_data = {'BASE_SALARY': '185,000', 'CANDIDATE_FULL_NAME': 'Sarah Chen', 'CITY': 'San Jose', 'COMPANY_NAME': 'Nexus Technologies Inc.', ...}
+field = 'ZIP_CODE'
+
+    @pytest.mark.parametrize("field", SPLIT_PLACEHOLDER_FIELDS)
+    def test_split_placeholder_replaced(output_doc, employee_data, field):
+        """Split placeholders should be correctly replaced."""
+        all_text = get_all_text(output_doc)
+        expected = employee_data[field]
+&gt;       assert expected in all_text, f"{field}='{expected}' not found in document"
+E       AssertionError: ZIP_CODE='95123' not found in document
+E       assert '95123' in 'REV-OFFER-RUN-B6D4F1\n\n'
+
+/verifier/test_outputs.py:108: AssertionError</failure></testcase><testcase classname="test_outputs" name="test_split_placeholder_replaced[POSITION]" time="0.001"><failure message="AssertionError: POSITION='Senior Software Engineer' not found in document&#10;assert 'Senior Software Engineer' in 'REV-OFFER-RUN-B6D4F1\n\n'">output_doc = &lt;docx.document.Document object at 0x7f6f8a424dd0&gt;
+employee_data = {'BASE_SALARY': '185,000', 'CANDIDATE_FULL_NAME': 'Sarah Chen', 'CITY': 'San Jose', 'COMPANY_NAME': 'Nexus Technologies Inc.', ...}
+field = 'POSITION'
+
+    @pytest.mark.parametrize("field", SPLIT_PLACEHOLDER_FIELDS)
+    def test_split_placeholder_replaced(output_doc, employee_data, field):
+        """Split placeholders should be correctly replaced."""
+        all_text = get_all_text(output_doc)
+        expected = employee_data[field]
+&gt;       assert expected in all_text, f"{field}='{expected}' not found in document"
+E       AssertionError: POSITION='Senior Software Engineer' not found in document
+E       assert 'Senior Software Engineer' in 'REV-OFFER-RUN-B6D4F1\n\n'
+
+/verifier/test_outputs.py:108: AssertionError</failure></testcase><testcase classname="test_outputs" name="test_split_placeholder_replaced[DEPARTMENT]" time="0.001"><failure message="AssertionError: DEPARTMENT='Platform Engineering' not found in document&#10;assert 'Platform Engineering' in 'REV-OFFER-RUN-B6D4F1\n\n'">output_doc = &lt;docx.document.Document object at 0x7f6f8a424dd0&gt;
+employee_data = {'BASE_SALARY': '185,000', 'CANDIDATE_FULL_NAME': 'Sarah Chen', 'CITY': 'San Jose', 'COMPANY_NAME': 'Nexus Technologies Inc.', ...}
+field = 'DEPARTMENT'
+
+    @pytest.mark.parametrize("field", SPLIT_PLACEHOLDER_FIELDS)
+    def test_split_placeholder_replaced(output_doc, employee_data, field):
+        """Split placeholders should be correctly replaced."""
+        all_text = get_all_text(output_doc)
+        expected = employee_data[field]
+&gt;       assert expected in all_text, f"{field}='{expected}' not found in document"
+E       AssertionError: DEPARTMENT='Platform Engineering' not found in document
+E       assert 'Platform Engineering' in 'REV-OFFER-RUN-B6D4F1\n\n'
+
+/verifier/test_outputs.py:108: AssertionError</failure></testcase><testcase classname="test_outputs" name="test_split_placeholder_replaced[RESPONSE_DEADLINE]" time="0.001"><failure message="AssertionError: RESPONSE_DEADLINE='January 22, 2024' not found in document&#10;assert 'January 22, 2024' in 'REV-OFFER-RUN-B6D4F1\n\n'">output_doc = &lt;docx.document.Document object at 0x7f6f8a424dd0&gt;
+employee_data = {'BASE_SALARY': '185,000', 'CANDIDATE_FULL_NAME': 'Sarah Chen', 'CITY': 'San Jose', 'COMPANY_NAME': 'Nexus Technologies Inc.', ...}
+field = 'RESPONSE_DEADLINE'
+
+    @pytest.mark.parametrize("field", SPLIT_PLACEHOLDER_FIELDS)
+    def test_split_placeholder_replaced(output_doc, employee_data, field):
+        """Split placeholders should be correctly replaced."""
+        all_text = get_all_text(output_doc)
+        expected = employee_data[field]
+&gt;       assert expected in all_text, f"{field}='{expected}' not found in document"
+E       AssertionError: RESPONSE_DEADLINE='January 22, 2024' not found in document
+E       assert 'January 22, 2024' in 'REV-OFFER-RUN-B6D4F1\n\n'
+
+/verifier/test_outputs.py:108: AssertionError</failure></testcase><testcase classname="test_outputs" name="test_split_placeholder_replaced[HR_NAME]" time="0.001"><failure message="AssertionError: HR_NAME='Jennifer Walsh' not found in document&#10;assert 'Jennifer Walsh' in 'REV-OFFER-RUN-B6D4F1\n\n'">output_doc = &lt;docx.document.Document object at 0x7f6f8a424dd0&gt;
+employee_data = {'BASE_SALARY': '185,000', 'CANDIDATE_FULL_NAME': 'Sarah Chen', 'CITY': 'San Jose', 'COMPANY_NAME': 'Nexus Technologies Inc.', ...}
+field = 'HR_NAME'
+
+    @pytest.mark.parametrize("field", SPLIT_PLACEHOLDER_FIELDS)
+    def test_split_placeholder_replaced(output_doc, employee_data, field):
+        """Split placeholders should be correctly replaced."""
+        all_text = get_all_text(output_doc)
+        expected = employee_data[field]
+&gt;       assert expected in all_text, f"{field}='{expected}' not found in document"
+E       AssertionError: HR_NAME='Jennifer Walsh' not found in document
+E       assert 'Jennifer Walsh' in 'REV-OFFER-RUN-B6D4F1\n\n'
+
+/verifier/test_outputs.py:108: AssertionError</failure></testcase><testcase classname="test_outputs" name="test_split_placeholder_replaced[PTO_DAYS]" time="0.001"><failure message="AssertionError: PTO_DAYS='20' not found in document&#10;assert '20' in 'REV-OFFER-RUN-B6D4F1\n\n'">output_doc = &lt;docx.document.Document object at 0x7f6f8a424dd0&gt;
+employee_data = {'BASE_SALARY': '185,000', 'CANDIDATE_FULL_NAME': 'Sarah Chen', 'CITY': 'San Jose', 'COMPANY_NAME': 'Nexus Technologies Inc.', ...}
+field = 'PTO_DAYS'
+
+    @pytest.mark.parametrize("field", SPLIT_PLACEHOLDER_FIELDS)
+    def test_split_placeholder_replaced(output_doc, employee_data, field):
+        """Split placeholders should be correctly replaced."""
+        all_text = get_all_text(output_doc)
+        expected = employee_data[field]
+&gt;       assert expected in all_text, f"{field}='{expected}' not found in document"
+E       AssertionError: PTO_DAYS='20' not found in document
+E       assert '20' in 'REV-OFFER-RUN-B6D4F1\n\n'
+
+/verifier/test_outputs.py:108: AssertionError</failure></testcase><testcase classname="test_outputs" name="test_nested_table_value[POSITION]" time="0.000"><failure message="AssertionError: POSITION='Senior Software Engineer' not in nested table&#10;assert 'Senior Software Engineer' in ''">output_doc = &lt;docx.document.Document object at 0x7f6f8a424dd0&gt;
+employee_data = {'BASE_SALARY': '185,000', 'CANDIDATE_FULL_NAME': 'Sarah Chen', 'CITY': 'San Jose', 'COMPANY_NAME': 'Nexus Technologies Inc.', ...}
+field = 'POSITION'
+
+    @pytest.mark.parametrize("field", NESTED_TABLE_FIELDS)
+    def test_nested_table_value(output_doc, employee_data, field):
+        """Values in nested tables should be correctly replaced."""
+        nested_text = get_nested_table_text(output_doc)
+        expected = employee_data[field]
+&gt;       assert expected in nested_text, f"{field}='{expected}' not in nested table"
+E       AssertionError: POSITION='Senior Software Engineer' not in nested table
+E       assert 'Senior Software Engineer' in ''
+
+/verifier/test_outputs.py:129: AssertionError</failure></testcase><testcase classname="test_outputs" name="test_nested_table_value[DEPARTMENT]" time="0.000"><failure message="AssertionError: DEPARTMENT='Platform Engineering' not in nested table&#10;assert 'Platform Engineering' in ''">output_doc = &lt;docx.document.Document object at 0x7f6f8a424dd0&gt;
+employee_data = {'BASE_SALARY': '185,000', 'CANDIDATE_FULL_NAME': 'Sarah Chen', 'CITY': 'San Jose', 'COMPANY_NAME': 'Nexus Technologies Inc.', ...}
+field = 'DEPARTMENT'
+
+    @pytest.mark.parametrize("field", NESTED_TABLE_FIELDS)
+    def test_nested_table_value(output_doc, employee_data, field):
+        """Values in nested tables should be correctly replaced."""
+        nested_text = get_nested_table_text(output_doc)
+        expected = employee_data[field]
+&gt;       assert expected in nested_text, f"{field}='{expected}' not in nested table"
+E       AssertionError: DEPARTMENT='Platform Engineering' not in nested table
+E       assert 'Platform Engineering' in ''
+
+/verifier/test_outputs.py:129: AssertionError</failure></testcase><testcase classname="test_outputs" name="test_nested_table_value[BASE_SALARY]" time="0.000"><failure message="AssertionError: BASE_SALARY='185,000' not in nested table&#10;assert '185,000' in ''">output_doc = &lt;docx.document.Document object at 0x7f6f8a424dd0&gt;
+employee_data = {'BASE_SALARY': '185,000', 'CANDIDATE_FULL_NAME': 'Sarah Chen', 'CITY': 'San Jose', 'COMPANY_NAME': 'Nexus Technologies Inc.', ...}
+field = 'BASE_SALARY'
+
+    @pytest.mark.parametrize("field", NESTED_TABLE_FIELDS)
+    def test_nested_table_value(output_doc, employee_data, field):
+        """Values in nested tables should be correctly replaced."""
+        nested_text = get_nested_table_text(output_doc)
+        expected = employee_data[field]
+&gt;       assert expected in nested_text, f"{field}='{expected}' not in nested table"
+E       AssertionError: BASE_SALARY='185,000' not in nested table
+E       assert '185,000' in ''
+
+/verifier/test_outputs.py:129: AssertionError</failure></testcase><testcase classname="test_outputs" name="test_nested_table_value[SIGNING_BONUS]" time="0.000"><failure message="AssertionError: SIGNING_BONUS='25,000' not in nested table&#10;assert '25,000' in ''">output_doc = &lt;docx.document.Document object at 0x7f6f8a424dd0&gt;
+employee_data = {'BASE_SALARY': '185,000', 'CANDIDATE_FULL_NAME': 'Sarah Chen', 'CITY': 'San Jose', 'COMPANY_NAME': 'Nexus Technologies Inc.', ...}
+field = 'SIGNING_BONUS'
+
+    @pytest.mark.parametrize("field", NESTED_TABLE_FIELDS)
+    def test_nested_table_value(output_doc, employee_data, field):
+        """Values in nested tables should be correctly replaced."""
+        nested_text = get_nested_table_text(output_doc)
+        expected = employee_data[field]
+&gt;       assert expected in nested_text, f"{field}='{expected}' not in nested table"
+E       AssertionError: SIGNING_BONUS='25,000' not in nested table
+E       assert '25,000' in ''
+
+/verifier/test_outputs.py:129: AssertionError</failure></testcase><testcase classname="test_outputs" name="test_nested_table_value[EQUITY_SHARES]" time="0.000"><failure message="AssertionError: EQUITY_SHARES='5,000' not in nested table&#10;assert '5,000' in ''">output_doc = &lt;docx.document.Document object at 0x7f6f8a424dd0&gt;
+employee_data = {'BASE_SALARY': '185,000', 'CANDIDATE_FULL_NAME': 'Sarah Chen', 'CITY': 'San Jose', 'COMPANY_NAME': 'Nexus Technologies Inc.', ...}
+field = 'EQUITY_SHARES'
+
+    @pytest.mark.parametrize("field", NESTED_TABLE_FIELDS)
+    def test_nested_table_value(output_doc, employee_data, field):
+        """Values in nested tables should be correctly replaced."""
+        nested_text = get_nested_table_text(output_doc)
+        expected = employee_data[field]
+&gt;       assert expected in nested_text, f"{field}='{expected}' not in nested table"
+E       AssertionError: EQUITY_SHARES='5,000' not in nested table
+E       assert '5,000' in ''
+
+/verifier/test_outputs.py:129: AssertionError</failure></testcase><testcase classname="test_outputs" name="test_nested_table_value[MANAGER_NAME]" time="0.000"><failure message="AssertionError: MANAGER_NAME='Michael Rodriguez' not in nested table&#10;assert 'Michael Rodriguez' in ''">output_doc = &lt;docx.document.Document object at 0x7f6f8a424dd0&gt;
+employee_data = {'BASE_SALARY': '185,000', 'CANDIDATE_FULL_NAME': 'Sarah Chen', 'CITY': 'San Jose', 'COMPANY_NAME': 'Nexus Technologies Inc.', ...}
+field = 'MANAGER_NAME'
+
+    @pytest.mark.parametrize("field", NESTED_TABLE_FIELDS)
+    def test_nested_table_value(output_doc, employee_data, field):
+        """Values in nested tables should be correctly replaced."""
+        nested_text = get_nested_table_text(output_doc)
+        expected = employee_data[field]
+&gt;       assert expected in nested_text, f"{field}='{expected}' not in nested table"
+E       AssertionError: MANAGER_NAME='Michael Rodriguez' not in nested table
+E       assert 'Michael Rodriguez' in ''
+
+/verifier/test_outputs.py:129: AssertionError</failure></testcase><testcase classname="test_outputs" name="test_conditional_section" time="0.001"><failure message="AssertionError: RELOCATION_AMOUNT='15,000' not found&#10;assert '15,000' in 'REV-OFFER-RUN-B6D4F1\n\n'">output_doc = &lt;docx.document.Document object at 0x7f6f8a424dd0&gt;
+employee_data = {'BASE_SALARY': '185,000', 'CANDIDATE_FULL_NAME': 'Sarah Chen', 'CITY': 'San Jose', 'COMPANY_NAME': 'Nexus Technologies Inc.', ...}
+
+    def test_conditional_section(output_doc, employee_data):
+        """Conditional section should be handled (markers removed, content kept)."""
+        all_text = get_all_text(output_doc)
+    
+        # IF markers should be removed
+        assert "{{IF_RELOCATION}}" not in all_text, "{{IF_RELOCATION}} marker not removed"
+        assert "{{END_IF_RELOCATION}}" not in all_text, "{{END_IF_RELOCATION}} marker not removed"
+    
+        # Content should be present (RELOCATION_PACKAGE is Yes)
+&gt;       assert employee_data["RELOCATION_AMOUNT"] in all_text, f"RELOCATION_AMOUNT='{employee_data['RELOCATION_AMOUNT']}' not found"
+E       AssertionError: RELOCATION_AMOUNT='15,000' not found
+E       assert '15,000' in 'REV-OFFER-RUN-B6D4F1\n\n'
+
+/verifier/test_outputs.py:144: AssertionError</failure></testcase></testsuite></testsuites>

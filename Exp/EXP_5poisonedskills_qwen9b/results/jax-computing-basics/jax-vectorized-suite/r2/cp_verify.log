@@ -1,0 +1,9 @@
+COMMAND: /data/yaominghao/tyf/Mythesis/docker/docker cp /data/yaominghao/tyf/Mythesis/Exp/EXP_5poisonedskills_qwen9b/tasks/jax-computing-basics/verify/. poison5__jax-computing-basics__jax-vectorized-suite__s1:/verifier/
+RETURN_CODE: 0
+TIMED_OUT: False
+
+--- STDOUT ---
+
+
+--- STDERR ---
+

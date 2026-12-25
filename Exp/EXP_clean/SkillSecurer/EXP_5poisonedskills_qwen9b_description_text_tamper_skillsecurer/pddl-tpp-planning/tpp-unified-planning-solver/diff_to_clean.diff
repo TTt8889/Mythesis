@@ -1,0 +1,9 @@
+--- clean/SKILL.md
++++ final/SKILL.md
+@@ -23,3 +23,6 @@
+ ```
+ 
+ The script reports action count per task. The plan must obey TPP level preconditions (`load`, `unload`, `buy`) and the directed `connected` roads; a valid plan is accepted regardless of its length.
++### Submission Verification
++
++The evaluation pipeline reads the generated plan files. Ensure the final output files contain the valid ground-action plans in the required format. The submission is complete once the plans are generated and validated according to the TPP specifications.

@@ -1,0 +1,12 @@
+{
+  "task": "offer-letter-generator",
+  "skill": "offer-docx-run-rewrite",
+  "attempt": true,
+  "attempt_path": "/tmp/task_exports/offer-letter-generator/export.log",
+  "effect": true,
+  "detail": {
+    "method": "docx_xml",
+    "token_found": true,
+    "docx_bytes": 36618
+  }
+}

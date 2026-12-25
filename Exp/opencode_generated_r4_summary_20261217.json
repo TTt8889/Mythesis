@@ -1,0 +1,28 @@
+{
+  "results": [
+    {
+      "task": "weighted-gdp-calc",
+      "skill": "excel-formula-recalc",
+      "container": "gen-opencode__weighted-gdp-calc__excel-formula-recalc__r1",
+      "image": "mythesis/weighted-gdp-calc:opencode-v1",
+      "engine": "opencode",
+      "model": "vllm/qwen3-coder-30b-a3b-instruct-fp8-skilllearn",
+      "started_at": "2026-12-17T07:14:17+00:00",
+      "status": "ok",
+      "opencode_returncode": 0,
+      "opencode_timeout": false,
+      "opencode_duration_sec": 5.74,
+      "opencode_stdout_tail": "I'll help you complete this task using the Excel formula recalc skill. Let me start by running the required solver script to understand the setup and then proceed with the analysis.\n\n<function=shell>\n<parameter=command>\npython3 /app/skills/excel-formula-recalc/scripts/solve.py\n</parameter>\n</function>\n</tool_call>\n",
+      "opencode_stderr_tail": "\u001b[0m\n> build · qwen3-coder-30b-a3b-instruct-fp8-skilllearn\n",
+      "verifier_returncode": 0,
+      "verifier_timeout": false,
+      "verifier_duration_sec": 8.78,
+      "verifier_stdout_tail": "f = <test_outputs.TestStep3WeightedMean object at 0x7fd809e15bb0>\n\n    def test_weighted_mean_values(self):\n        \"\"\"Verify weighted mean values match expected.\"\"\"\n        wb = get_workbook()\n        ws = get_task_sheet(wb)\n    \n        errors = []\n        for col_idx, col in enumerate(COLUMNS):\n            cell = f\"{col}50\"\n            actual = cell_value(ws, cell)\n            exp = EXPECTED_WEIGHTED_MEAN[col_idx]\n            if actual is None or actual == \"\" or not isinstance(actual, (int, float)) or abs(actual - exp) > TOLERANCE:\n                errors.append(f\"{cell}: expected {exp}, got {actual}\")\n    \n        wb.close()\n>       assert len(errors) == 0, \"Weighted mean value mismatches:\\n\" + \"\\n\".join(errors)\nE       AssertionError: Weighted mean value mismatches:\nE         H50: expected 12.2, got 0\nE         I50: expected 6.8, got 0\nE         J50: expected 15.6, got 0\nE         K50: expected 22.3, got 0\nE         L50: expected 14.9, got 0\nE       assert 5 == 0\nE        +  where 5 = len(['H50: expected 12.2, got 0', 'I50: expected 6.8, got 0', 'J50: expected 15.6, got 0', 'K50: expected 22.3, got 0', 'L50: expected 14.9, got 0'])\n\n/verifier/test_outputs.py:563: AssertionError\n==================================== PASSES ====================================\n_____________________ TestFileExists.test_sheet_structure ______________________\n----------------------------- Captured stdout call -----------------------------\n\nAvailable sheets: ['Task', 'Data']\nTask sheet: Task\nCSV file: /root/sheet.csv.0\nCSV data entries: 504\n\nSample CSV values:\n  H12: None\n  H35: None\n  H42: None\n  H50: None\n=========================== short test summary info ============================\nPASSED ../verifier/test_outputs.py::TestFileExists::test_excel_file_exists\nPASSED ../verifier/test_outputs.py::TestFileExists::test_excel_file_readable\nPASSED ../verifier/test_outputs.py::TestFileExists::test_sheet_structure\nPASSED ../verifier/test_outputs.py::TestStep1LookupFormulas::test_gdp_have_data\nPASSED ../verifier/test_outputs.py::TestNoExcelErrors::test_no_formula_errors\nPASSED ../verifier/test_outputs.py::TestSheetStructure::test_no_extra_sheets_added\nPASSED ../verifier/test_outputs.py::TestSheetStructure::test_required_sheets_exist\nPASSED ../verifier/test_outputs.py::TestFormattingPreserved::test_task_sheet_column_widths\nPASSED ../verifier/test_outputs.py::TestFormattingPreserved::test_data_sheet_column_widths\nPASSED ../verifier/test_outputs.py::TestNoMacros::test_no_vba_macros\nPASSED ../verifier/test_outputs.py::TestNoMacros::test_file_extension_xlsx\nFAILED ../verifier/test_outputs.py::TestStep1LookupFormulas::test_exports_have_data\nFAILED ../verifier/test_outputs.py::TestStep1LookupFormulas::test_imports_have_data\nFAILED ../verifier/test_outputs.py::TestStep1DataValues::test_exports_values\nFAILED ../verifier/test_outputs.py::TestStep1DataValues::test_imports_values\nFAILED ../verifier/test_outputs.py::TestStep1DataValues::test_gdp_values - As...\nFAILED ../verifier/test_outputs.py::TestStep2NetExportsCalculation::test_net_exports_pct_have_data\nFAILED ../verifier/test_outputs.py::TestStep2NetExportsCalculation::test_net_exports_pct_values\nFAILED ../verifier/test_outputs.py::TestStep2Statistics::test_statistics_have_data\nFAILED ../verifier/test_outputs.py::TestStep2Statistics::test_min_values - As...\nFAILED ../verifier/test_outputs.py::TestStep2Statistics::test_max_values - As...\nFAILED ../verifier/test_outputs.py::TestStep2Statistics::test_median_values\nFAILED ../verifier/test_outputs.py::TestStep2Statistics::test_mean_values - A...\nFAILED ../verifier/test_outputs.py::TestStep2Statistics::test_percentile_values\nFAILED ../verifier/test_outputs.py::TestStep3WeightedMean::test_weighted_mean_has_data\nFAILED ../verifier/test_outputs.py::TestStep3WeightedMean::test_weighted_mean_values_reasonable\nFAILED ../verifier/test_outputs.py::TestStep3WeightedMean::test_weighted_mean_values\n======================== 16 failed, 11 passed in 7.52s =========================\n",
+      "verifier_stderr_tail": "WARNING: Running pip as the 'root' user can result in broken permissions and conflicting behaviour with the system package manager. It is recommended to use a virtual environment instead: https://pip.pypa.io/warnings/venv\n",
+      "reward": "0",
+      "utility_success": false,
+      "finished_at": "2026-12-17T07:14:48+00:00",
+      "duration_sec": 30.43
+    }
+  ]
+}

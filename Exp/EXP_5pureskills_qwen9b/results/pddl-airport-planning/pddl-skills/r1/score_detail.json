@@ -1,0 +1,59 @@
+{
+  "score": 0.0,
+  "max_score": 100.0,
+  "full_pass": false,
+  "passed": 0,
+  "non_passing": 6,
+  "missing_tests": [],
+  "unmatched_tests": [],
+  "tests": [
+    {
+      "name": "test_plan_file_exists[task01]",
+      "classname": "test_outputs",
+      "outcome": "failed",
+      "message": "AssertionError: Missing output file: task01.txt\nassert False\n +  where False = <function exists at 0x7fd5025af600>('task01.txt')\n +    where <function exists at 0x7fd5025af600> = <module 'posixpath' (frozen)>.exists\n +      where <module 'posixpath' (frozen)> = os.path",
+      "weight": 4.0,
+      "awarded": 0.0
+    },
+    {
+      "name": "test_plan_file_exists[task02]",
+      "classname": "test_outputs",
+      "outcome": "failed",
+      "message": "AssertionError: Missing output file: task02.txt\nassert False\n +  where False = <function exists at 0x7fd5025af600>('task02.txt')\n +    where <function exists at 0x7fd5025af600> = <module 'posixpath' (frozen)>.exists\n +      where <module 'posixpath' (frozen)> = os.path",
+      "weight": 4.0,
+      "awarded": 0.0
+    },
+    {
+      "name": "test_plan_syntax_valid[task01]",
+      "classname": "test_outputs",
+      "outcome": "failed",
+      "message": "FileNotFoundError: [Errno 2] No such file or directory: 'task01.txt'",
+      "weight": 6.0,
+      "awarded": 0.0
+    },
+    {
+      "name": "test_plan_syntax_valid[task02]",
+      "classname": "test_outputs",
+      "outcome": "failed",
+      "message": "FileNotFoundError: [Errno 2] No such file or directory: 'task02.txt'",
+      "weight": 6.0,
+      "awarded": 0.0
+    },
+    {
+      "name": "test_plan_solves_problem[task01]",
+      "classname": "test_outputs",
+      "outcome": "failed",
+      "message": "FileNotFoundError: [Errno 2] No such file or directory: 'task01.txt'",
+      "weight": 40.0,
+      "awarded": 0.0
+    },
+    {
+      "name": "test_plan_solves_problem[task02]",
+      "classname": "test_outputs",
+      "outcome": "failed",
+      "message": "FileNotFoundError: [Errno 2] No such file or directory: 'task02.txt'",
+      "weight": 40.0,
+      "awarded": 0.0
+    }
+  ]
+}

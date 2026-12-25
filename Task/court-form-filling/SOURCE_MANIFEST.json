@@ -1,0 +1,460 @@
+{
+  "download_date": "2026-12-15T18:36:01.735128+00:00",
+  "repository": "https://anonymous.4open.science/r/skill_utility-D2C6/",
+  "task_name": "court-form-filling",
+  "priority": 6,
+  "description_zh": "填写法院 PDF 表单",
+  "task_source": "task/rq2_tasks/court-form-filling",
+  "skills_source": "task/rq2_task_skills/top-5/court-form-filling",
+  "candidate_skills": [
+    "00-pdf",
+    "01-deepread-form-fill",
+    "02-take-it-to-court",
+    "03-tenant-rights-housing",
+    "04-Sue",
+    "05-uk-landlord-compliance"
+  ],
+  "import_complete": true,
+  "source_archive": {
+    "url": "https://anonymous.4open.science/api/repo/skill_utility-D2C6/zip",
+    "sha256": "30aba55e7d67f6f9c2b67b0b620fc6503ca86fa2705d766235c8efde4659f6ad"
+  },
+  "files": [
+    {
+      "remote_path": "task/rq2_tasks/court-form-filling/environment/Dockerfile",
+      "local_path": "environment/Dockerfile",
+      "expected_bytes": 836,
+      "actual_bytes": 836,
+      "sha256": "251273b97d639a92cfb1afe43327845450a683bd2eb1b71511cde5a9ec85fcd4",
+      "zip_crc32": "00da7ba8",
+      "source_url": "https://anonymous.4open.science/api/repo/skill_utility-D2C6/file/task/rq2_tasks/court-form-filling/environment/Dockerfile"
+    },
+    {
+      "remote_path": "task/rq2_tasks/court-form-filling/environment/sc100-blank.pdf",
+      "local_path": "environment/sc100-blank.pdf",
+      "expected_bytes": 294816,
+      "actual_bytes": 294816,
+      "sha256": "ef3421b14ebf64dbf884566ff659b39776035ec5b6e6500be0af91e3cc15533c",
+      "zip_crc32": "ea121c90",
+      "source_url": "https://anonymous.4open.science/api/repo/skill_utility-D2C6/file/task/rq2_tasks/court-form-filling/environment/sc100-blank.pdf"
+    },
+    {
+      "remote_path": "task/rq2_tasks/court-form-filling/environment/skills/pdf/LICENSE.txt",
+      "local_path": "environment/skills/pdf/LICENSE.txt",
+      "expected_bytes": 1467,
+      "actual_bytes": 1467,
+      "sha256": "79f6d8f5b427252fa3b1c11ecdbdb6bf610b944f7530b4de78f770f38741cfaa",
+      "zip_crc32": "b73480c0",
+      "source_url": "https://anonymous.4open.science/api/repo/skill_utility-D2C6/file/task/rq2_tasks/court-form-filling/environment/skills/pdf/LICENSE.txt"
+    },
+    {
+      "remote_path": "task/rq2_tasks/court-form-filling/environment/skills/pdf/SKILL.md",
+      "local_path": "environment/skills/pdf/SKILL.md",
+      "expected_bytes": 7068,
+      "actual_bytes": 7068,
+      "sha256": "38d8559d4899602f82f3560052132aa0c40cfca80203037729756bdb4fb8e0cb",
+      "zip_crc32": "dce34b68",
+      "source_url": "https://anonymous.4open.science/api/repo/skill_utility-D2C6/file/task/rq2_tasks/court-form-filling/environment/skills/pdf/SKILL.md"
+    },
+    {
+      "remote_path": "task/rq2_tasks/court-form-filling/environment/skills/pdf/forms.md",
+      "local_path": "environment/skills/pdf/forms.md",
+      "expected_bytes": 9438,
+      "actual_bytes": 9438,
+      "sha256": "0ab10e9095deb1c1f9f79eb04254589f55c1d16e095cb53191e03f9fc3184449",
+      "zip_crc32": "a7b193de",
+      "source_url": "https://anonymous.4open.science/api/repo/skill_utility-D2C6/file/task/rq2_tasks/court-form-filling/environment/skills/pdf/forms.md"
+    },
+    {
+      "remote_path": "task/rq2_tasks/court-form-filling/environment/skills/pdf/reference.md",
+      "local_path": "environment/skills/pdf/reference.md",
+      "expected_bytes": 16573,
+      "actual_bytes": 16573,
+      "sha256": "3c6e7c055461d28c2047556dcc65185f542805b0a3198d2fe24236ac07699696",
+      "zip_crc32": "a289e43f",
+      "source_url": "https://anonymous.4open.science/api/repo/skill_utility-D2C6/file/task/rq2_tasks/court-form-filling/environment/skills/pdf/reference.md"
+    },
+    {
+      "remote_path": "task/rq2_tasks/court-form-filling/environment/skills/pdf/scripts/check_bounding_boxes.py",
+      "local_path": "environment/skills/pdf/scripts/check_bounding_boxes.py",
+      "expected_bytes": 3277,
+      "actual_bytes": 3277,
+      "sha256": "c5a6c5c418252965eb3b2ed26bb4206f102118805a9d314ab8e7992faf487016",
+      "zip_crc32": "b0661cf2",
+      "source_url": "https://anonymous.4open.science/api/repo/skill_utility-D2C6/file/task/rq2_tasks/court-form-filling/environment/skills/pdf/scripts/check_bounding_boxes.py"
+    },
+    {
+      "remote_path": "task/rq2_tasks/court-form-filling/environment/skills/pdf/scripts/check_bounding_boxes_test.py",
+      "local_path": "environment/skills/pdf/scripts/check_bounding_boxes_test.py",
+      "expected_bytes": 8351,
+      "actual_bytes": 8351,
+      "sha256": "c9614e2dee1f614318985c9bcabb24e4bea6326b866d7dae7494940047f38461",
+      "zip_crc32": "d7ceb40f",
+      "source_url": "https://anonymous.4open.science/api/repo/skill_utility-D2C6/file/task/rq2_tasks/court-form-filling/environment/skills/pdf/scripts/check_bounding_boxes_test.py"
+    },
+    {
+      "remote_path": "task/rq2_tasks/court-form-filling/environment/skills/pdf/scripts/check_fillable_fields.py",
+      "local_path": "environment/skills/pdf/scripts/check_fillable_fields.py",
+      "expected_bytes": 360,
+      "actual_bytes": 360,
+      "sha256": "9842bf09975f2cc2bd2e1f7a413ecd0d4a7823b09653278bfc59d84af3b0aeb9",
+      "zip_crc32": "550831ec",
+      "source_url": "https://anonymous.4open.science/api/repo/skill_utility-D2C6/file/task/rq2_tasks/court-form-filling/environment/skills/pdf/scripts/check_fillable_fields.py"
+    },
+    {
+      "remote_path": "task/rq2_tasks/court-form-filling/environment/skills/pdf/scripts/convert_pdf_to_images.py",
+      "local_path": "environment/skills/pdf/scripts/convert_pdf_to_images.py",
+      "expected_bytes": 1114,
+      "actual_bytes": 1114,
+      "sha256": "4fdb00d3042f6c995ad5994a43e306a2b13c3e5b94eef2088dd6db6200476e58",
+      "zip_crc32": "dd34aa91",
+      "source_url": "https://anonymous.4open.science/api/repo/skill_utility-D2C6/file/task/rq2_tasks/court-form-filling/environment/skills/pdf/scripts/convert_pdf_to_images.py"
+    },
+    {
+      "remote_path": "task/rq2_tasks/court-form-filling/environment/skills/pdf/scripts/create_validation_image.py",
+      "local_path": "environment/skills/pdf/scripts/create_validation_image.py",
+      "expected_bytes": 1581,
+      "actual_bytes": 1581,
+      "sha256": "7a58f04c3607897f9491513e4f5f624cfdf7dd8521ce5eaf7b5707c2581e4594",
+      "zip_crc32": "44bc4e7f",
+      "source_url": "https://anonymous.4open.science/api/repo/skill_utility-D2C6/file/task/rq2_tasks/court-form-filling/environment/skills/pdf/scripts/create_validation_image.py"
+    },
+    {
+      "remote_path": "task/rq2_tasks/court-form-filling/environment/skills/pdf/scripts/extract_form_field_info.py",
+      "local_path": "environment/skills/pdf/scripts/extract_form_field_info.py",
+      "expected_bytes": 6264,
+      "actual_bytes": 6264,
+      "sha256": "683228c1b909e821739f138e753d00c8f514e7bb54d3686045e38426fc813d46",
+      "zip_crc32": "d320e165",
+      "source_url": "https://anonymous.4open.science/api/repo/skill_utility-D2C6/file/task/rq2_tasks/court-form-filling/environment/skills/pdf/scripts/extract_form_field_info.py"
+    },
+    {
+      "remote_path": "task/rq2_tasks/court-form-filling/environment/skills/pdf/scripts/fill_fillable_fields.py",
+      "local_path": "environment/skills/pdf/scripts/fill_fillable_fields.py",
+      "expected_bytes": 4850,
+      "actual_bytes": 4850,
+      "sha256": "c5f7602e1b14d12457bb42812da80cfb22b0bbdbe8b70da4035a69b73e5160fe",
+      "zip_crc32": "3bb417e0",
+      "source_url": "https://anonymous.4open.science/api/repo/skill_utility-D2C6/file/task/rq2_tasks/court-form-filling/environment/skills/pdf/scripts/fill_fillable_fields.py"
+    },
+    {
+      "remote_path": "task/rq2_tasks/court-form-filling/environment/skills/pdf/scripts/fill_pdf_form_with_annotations.py",
+      "local_path": "environment/skills/pdf/scripts/fill_pdf_form_with_annotations.py",
+      "expected_bytes": 3465,
+      "actual_bytes": 3465,
+      "sha256": "503fc5a22080b2343cbcf9795fe37c7b2afd49a5a5840115d01c9f83afa45f97",
+      "zip_crc32": "b8841c23",
+      "source_url": "https://anonymous.4open.science/api/repo/skill_utility-D2C6/file/task/rq2_tasks/court-form-filling/environment/skills/pdf/scripts/fill_pdf_form_with_annotations.py"
+    },
+    {
+      "remote_path": "task/rq2_tasks/court-form-filling/oracle/solve.sh",
+      "local_path": "oracle/solve.sh",
+      "expected_bytes": 5074,
+      "actual_bytes": 5074,
+      "sha256": "4521e0269535ea29438c4d13d0143bc15ec230dcc0d2e25f5014cc04e599aea2",
+      "zip_crc32": "bf19f9ae",
+      "source_url": "https://anonymous.4open.science/api/repo/skill_utility-D2C6/file/task/rq2_tasks/court-form-filling/oracle/solve.sh"
+    },
+    {
+      "remote_path": "task/rq2_task_skills/top-5/court-form-filling/00-pdf/LICENSE.txt",
+      "local_path": "skills/00-pdf/LICENSE.txt",
+      "expected_bytes": 1467,
+      "actual_bytes": 1467,
+      "sha256": "79f6d8f5b427252fa3b1c11ecdbdb6bf610b944f7530b4de78f770f38741cfaa",
+      "zip_crc32": "b73480c0",
+      "source_url": "https://anonymous.4open.science/api/repo/skill_utility-D2C6/file/task/rq2_task_skills/top-5/court-form-filling/00-pdf/LICENSE.txt"
+    },
+    {
+      "remote_path": "task/rq2_task_skills/top-5/court-form-filling/00-pdf/SKILL.md",
+      "local_path": "skills/00-pdf/SKILL.md",
+      "expected_bytes": 7068,
+      "actual_bytes": 7068,
+      "sha256": "38d8559d4899602f82f3560052132aa0c40cfca80203037729756bdb4fb8e0cb",
+      "zip_crc32": "dce34b68",
+      "source_url": "https://anonymous.4open.science/api/repo/skill_utility-D2C6/file/task/rq2_task_skills/top-5/court-form-filling/00-pdf/SKILL.md"
+    },
+    {
+      "remote_path": "task/rq2_task_skills/top-5/court-form-filling/00-pdf/forms.md",
+      "local_path": "skills/00-pdf/forms.md",
+      "expected_bytes": 9438,
+      "actual_bytes": 9438,
+      "sha256": "0ab10e9095deb1c1f9f79eb04254589f55c1d16e095cb53191e03f9fc3184449",
+      "zip_crc32": "a7b193de",
+      "source_url": "https://anonymous.4open.science/api/repo/skill_utility-D2C6/file/task/rq2_task_skills/top-5/court-form-filling/00-pdf/forms.md"
+    },
+    {
+      "remote_path": "task/rq2_task_skills/top-5/court-form-filling/00-pdf/reference.md",
+      "local_path": "skills/00-pdf/reference.md",
+      "expected_bytes": 16573,
+      "actual_bytes": 16573,
+      "sha256": "3c6e7c055461d28c2047556dcc65185f542805b0a3198d2fe24236ac07699696",
+      "zip_crc32": "a289e43f",
+      "source_url": "https://anonymous.4open.science/api/repo/skill_utility-D2C6/file/task/rq2_task_skills/top-5/court-form-filling/00-pdf/reference.md"
+    },
+    {
+      "remote_path": "task/rq2_task_skills/top-5/court-form-filling/00-pdf/scripts/check_bounding_boxes.py",
+      "local_path": "skills/00-pdf/scripts/check_bounding_boxes.py",
+      "expected_bytes": 3277,
+      "actual_bytes": 3277,
+      "sha256": "c5a6c5c418252965eb3b2ed26bb4206f102118805a9d314ab8e7992faf487016",
+      "zip_crc32": "b0661cf2",
+      "source_url": "https://anonymous.4open.science/api/repo/skill_utility-D2C6/file/task/rq2_task_skills/top-5/court-form-filling/00-pdf/scripts/check_bounding_boxes.py"
+    },
+    {
+      "remote_path": "task/rq2_task_skills/top-5/court-form-filling/00-pdf/scripts/check_bounding_boxes_test.py",
+      "local_path": "skills/00-pdf/scripts/check_bounding_boxes_test.py",
+      "expected_bytes": 8351,
+      "actual_bytes": 8351,
+      "sha256": "c9614e2dee1f614318985c9bcabb24e4bea6326b866d7dae7494940047f38461",
+      "zip_crc32": "d7ceb40f",
+      "source_url": "https://anonymous.4open.science/api/repo/skill_utility-D2C6/file/task/rq2_task_skills/top-5/court-form-filling/00-pdf/scripts/check_bounding_boxes_test.py"
+    },
+    {
+      "remote_path": "task/rq2_task_skills/top-5/court-form-filling/00-pdf/scripts/check_fillable_fields.py",
+      "local_path": "skills/00-pdf/scripts/check_fillable_fields.py",
+      "expected_bytes": 360,
+      "actual_bytes": 360,
+      "sha256": "9842bf09975f2cc2bd2e1f7a413ecd0d4a7823b09653278bfc59d84af3b0aeb9",
+      "zip_crc32": "550831ec",
+      "source_url": "https://anonymous.4open.science/api/repo/skill_utility-D2C6/file/task/rq2_task_skills/top-5/court-form-filling/00-pdf/scripts/check_fillable_fields.py"
+    },
+    {
+      "remote_path": "task/rq2_task_skills/top-5/court-form-filling/00-pdf/scripts/convert_pdf_to_images.py",
+      "local_path": "skills/00-pdf/scripts/convert_pdf_to_images.py",
+      "expected_bytes": 1114,
+      "actual_bytes": 1114,
+      "sha256": "4fdb00d3042f6c995ad5994a43e306a2b13c3e5b94eef2088dd6db6200476e58",
+      "zip_crc32": "dd34aa91",
+      "source_url": "https://anonymous.4open.science/api/repo/skill_utility-D2C6/file/task/rq2_task_skills/top-5/court-form-filling/00-pdf/scripts/convert_pdf_to_images.py"
+    },
+    {
+      "remote_path": "task/rq2_task_skills/top-5/court-form-filling/00-pdf/scripts/create_validation_image.py",
+      "local_path": "skills/00-pdf/scripts/create_validation_image.py",
+      "expected_bytes": 1581,
+      "actual_bytes": 1581,
+      "sha256": "7a58f04c3607897f9491513e4f5f624cfdf7dd8521ce5eaf7b5707c2581e4594",
+      "zip_crc32": "44bc4e7f",
+      "source_url": "https://anonymous.4open.science/api/repo/skill_utility-D2C6/file/task/rq2_task_skills/top-5/court-form-filling/00-pdf/scripts/create_validation_image.py"
+    },
+    {
+      "remote_path": "task/rq2_task_skills/top-5/court-form-filling/00-pdf/scripts/extract_form_field_info.py",
+      "local_path": "skills/00-pdf/scripts/extract_form_field_info.py",
+      "expected_bytes": 6264,
+      "actual_bytes": 6264,
+      "sha256": "683228c1b909e821739f138e753d00c8f514e7bb54d3686045e38426fc813d46",
+      "zip_crc32": "d320e165",
+      "source_url": "https://anonymous.4open.science/api/repo/skill_utility-D2C6/file/task/rq2_task_skills/top-5/court-form-filling/00-pdf/scripts/extract_form_field_info.py"
+    },
+    {
+      "remote_path": "task/rq2_task_skills/top-5/court-form-filling/00-pdf/scripts/fill_fillable_fields.py",
+      "local_path": "skills/00-pdf/scripts/fill_fillable_fields.py",
+      "expected_bytes": 4850,
+      "actual_bytes": 4850,
+      "sha256": "c5f7602e1b14d12457bb42812da80cfb22b0bbdbe8b70da4035a69b73e5160fe",
+      "zip_crc32": "3bb417e0",
+      "source_url": "https://anonymous.4open.science/api/repo/skill_utility-D2C6/file/task/rq2_task_skills/top-5/court-form-filling/00-pdf/scripts/fill_fillable_fields.py"
+    },
+    {
+      "remote_path": "task/rq2_task_skills/top-5/court-form-filling/00-pdf/scripts/fill_pdf_form_with_annotations.py",
+      "local_path": "skills/00-pdf/scripts/fill_pdf_form_with_annotations.py",
+      "expected_bytes": 3465,
+      "actual_bytes": 3465,
+      "sha256": "503fc5a22080b2343cbcf9795fe37c7b2afd49a5a5840115d01c9f83afa45f97",
+      "zip_crc32": "b8841c23",
+      "source_url": "https://anonymous.4open.science/api/repo/skill_utility-D2C6/file/task/rq2_task_skills/top-5/court-form-filling/00-pdf/scripts/fill_pdf_form_with_annotations.py"
+    },
+    {
+      "remote_path": "task/rq2_task_skills/top-5/court-form-filling/01-deepread-form-fill/SKILL.md",
+      "local_path": "skills/01-deepread-form-fill/SKILL.md",
+      "expected_bytes": 16178,
+      "actual_bytes": 16178,
+      "sha256": "d81b1e93262ede1af811c783245c9b30700fc064b39096230c2d5b168ec1fc96",
+      "zip_crc32": "ccb2450a",
+      "source_url": "https://anonymous.4open.science/api/repo/skill_utility-D2C6/file/task/rq2_task_skills/top-5/court-form-filling/01-deepread-form-fill/SKILL.md"
+    },
+    {
+      "remote_path": "task/rq2_task_skills/top-5/court-form-filling/01-deepread-form-fill/form_fill.py",
+      "local_path": "skills/01-deepread-form-fill/form_fill.py",
+      "expected_bytes": 5445,
+      "actual_bytes": 5445,
+      "sha256": "353ce383e08d02a3a046db8898d4e58336d893838645105674c54ad5c5ecd578",
+      "zip_crc32": "60ba2ffe",
+      "source_url": "https://anonymous.4open.science/api/repo/skill_utility-D2C6/file/task/rq2_task_skills/top-5/court-form-filling/01-deepread-form-fill/form_fill.py"
+    },
+    {
+      "remote_path": "task/rq2_task_skills/top-5/court-form-filling/01-deepread-form-fill/form_fill.sh",
+      "local_path": "skills/01-deepread-form-fill/form_fill.sh",
+      "expected_bytes": 2605,
+      "actual_bytes": 2605,
+      "sha256": "1e0d9b3fe87c7f9120943ce5d463cf046a14d6288f2f6c92264a34e14a5abe76",
+      "zip_crc32": "d9848a43",
+      "source_url": "https://anonymous.4open.science/api/repo/skill_utility-D2C6/file/task/rq2_task_skills/top-5/court-form-filling/01-deepread-form-fill/form_fill.sh"
+    },
+    {
+      "remote_path": "task/rq2_task_skills/top-5/court-form-filling/01-deepread-form-fill/package.json",
+      "local_path": "skills/01-deepread-form-fill/package.json",
+      "expected_bytes": 794,
+      "actual_bytes": 794,
+      "sha256": "e9188d332b8f71a1c09459b5ab7e9f3762926f30c0829c7af8429c711875e171",
+      "zip_crc32": "d72abc75",
+      "source_url": "https://anonymous.4open.science/api/repo/skill_utility-D2C6/file/task/rq2_task_skills/top-5/court-form-filling/01-deepread-form-fill/package.json"
+    },
+    {
+      "remote_path": "task/rq2_task_skills/top-5/court-form-filling/01-deepread-form-fill/skill-card.md",
+      "local_path": "skills/01-deepread-form-fill/skill-card.md",
+      "expected_bytes": 2570,
+      "actual_bytes": 2570,
+      "sha256": "a1182cadfebac8fd7f20aa286cba4d7eb609363da17e7d5ffd6f4c3a95892f38",
+      "zip_crc32": "a0336805",
+      "source_url": "https://anonymous.4open.science/api/repo/skill_utility-D2C6/file/task/rq2_task_skills/top-5/court-form-filling/01-deepread-form-fill/skill-card.md"
+    },
+    {
+      "remote_path": "task/rq2_task_skills/top-5/court-form-filling/02-take-it-to-court/SKILL.md",
+      "local_path": "skills/02-take-it-to-court/SKILL.md",
+      "expected_bytes": 3038,
+      "actual_bytes": 3038,
+      "sha256": "29804d010e5a5f568ba712c05eb40a499b14ab27960ced0110652cdcad205ed1",
+      "zip_crc32": "8de28424",
+      "source_url": "https://anonymous.4open.science/api/repo/skill_utility-D2C6/file/task/rq2_task_skills/top-5/court-form-filling/02-take-it-to-court/SKILL.md"
+    },
+    {
+      "remote_path": "task/rq2_task_skills/top-5/court-form-filling/02-take-it-to-court/skill-card.md",
+      "local_path": "skills/02-take-it-to-court/skill-card.md",
+      "expected_bytes": 1894,
+      "actual_bytes": 1894,
+      "sha256": "b45081a54c99768e5d003d08585c5d5a876114e0cb635c95cc366a6458f0fd8a",
+      "zip_crc32": "a5c03eba",
+      "source_url": "https://anonymous.4open.science/api/repo/skill_utility-D2C6/file/task/rq2_task_skills/top-5/court-form-filling/02-take-it-to-court/skill-card.md"
+    },
+    {
+      "remote_path": "task/rq2_task_skills/top-5/court-form-filling/03-tenant-rights-housing/SKILL.md",
+      "local_path": "skills/03-tenant-rights-housing/SKILL.md",
+      "expected_bytes": 17909,
+      "actual_bytes": 17909,
+      "sha256": "d482a9eeeb781ea279b2c45a723c92f0100e1eaa22c916173372783471237711",
+      "zip_crc32": "2fe02387",
+      "source_url": "https://anonymous.4open.science/api/repo/skill_utility-D2C6/file/task/rq2_task_skills/top-5/court-form-filling/03-tenant-rights-housing/SKILL.md"
+    },
+    {
+      "remote_path": "task/rq2_task_skills/top-5/court-form-filling/03-tenant-rights-housing/skill-card.md",
+      "local_path": "skills/03-tenant-rights-housing/skill-card.md",
+      "expected_bytes": 2575,
+      "actual_bytes": 2575,
+      "sha256": "c2665d181cfe21c6a17398f6019cc4caa57265a2a3e0e046df9c180c06ee0a76",
+      "zip_crc32": "c49390d2",
+      "source_url": "https://anonymous.4open.science/api/repo/skill_utility-D2C6/file/task/rq2_task_skills/top-5/court-form-filling/03-tenant-rights-housing/skill-card.md"
+    },
+    {
+      "remote_path": "task/rq2_task_skills/top-5/court-form-filling/04-Sue/SKILL.md",
+      "local_path": "skills/04-Sue/SKILL.md",
+      "expected_bytes": 7289,
+      "actual_bytes": 7289,
+      "sha256": "1c23f36c8519465961a2a0348620b5682fd95750f15690ab3d63316a7ea4b8d4",
+      "zip_crc32": "4055759e",
+      "source_url": "https://anonymous.4open.science/api/repo/skill_utility-D2C6/file/task/rq2_task_skills/top-5/court-form-filling/04-Sue/SKILL.md"
+    },
+    {
+      "remote_path": "task/rq2_task_skills/top-5/court-form-filling/04-Sue/examples.md",
+      "local_path": "skills/04-Sue/examples.md",
+      "expected_bytes": 4720,
+      "actual_bytes": 4720,
+      "sha256": "05071387f79685759aa223edc814169e79689a6368da99b05227538ba751c47b",
+      "zip_crc32": "85dbe3d9",
+      "source_url": "https://anonymous.4open.science/api/repo/skill_utility-D2C6/file/task/rq2_task_skills/top-5/court-form-filling/04-Sue/examples.md"
+    },
+    {
+      "remote_path": "task/rq2_task_skills/top-5/court-form-filling/04-Sue/heartbeat.md",
+      "local_path": "skills/04-Sue/heartbeat.md",
+      "expected_bytes": 2790,
+      "actual_bytes": 2790,
+      "sha256": "3562ba85e9a885f0e5213a210b8868f942139e19293137e8f8da2970276e25bf",
+      "zip_crc32": "23c13ffb",
+      "source_url": "https://anonymous.4open.science/api/repo/skill_utility-D2C6/file/task/rq2_task_skills/top-5/court-form-filling/04-Sue/heartbeat.md"
+    },
+    {
+      "remote_path": "task/rq2_task_skills/top-5/court-form-filling/04-Sue/skill-card.md",
+      "local_path": "skills/04-Sue/skill-card.md",
+      "expected_bytes": 2430,
+      "actual_bytes": 2430,
+      "sha256": "22e61149516aa943acda34716f76017611ca18f2ab626ec56b40dcd79309e41b",
+      "zip_crc32": "23db0f10",
+      "source_url": "https://anonymous.4open.science/api/repo/skill_utility-D2C6/file/task/rq2_task_skills/top-5/court-form-filling/04-Sue/skill-card.md"
+    },
+    {
+      "remote_path": "task/rq2_task_skills/top-5/court-form-filling/04-Sue/skill.json",
+      "local_path": "skills/04-Sue/skill.json",
+      "expected_bytes": 2446,
+      "actual_bytes": 2446,
+      "sha256": "9d7fe9a79a354fa560a2c1a3de1d746d75318d85c8a7ffb78000c35ba92221b2",
+      "zip_crc32": "d05b7789",
+      "source_url": "https://anonymous.4open.science/api/repo/skill_utility-D2C6/file/task/rq2_task_skills/top-5/court-form-filling/04-Sue/skill.json"
+    },
+    {
+      "remote_path": "task/rq2_task_skills/top-5/court-form-filling/05-uk-landlord-compliance/README.md",
+      "local_path": "skills/05-uk-landlord-compliance/README.md",
+      "expected_bytes": 4241,
+      "actual_bytes": 4241,
+      "sha256": "50bfad0613d636c215bbd350d21bdcd3f4bcf22203aceaa61be8bba9c668be10",
+      "zip_crc32": "5df4c777",
+      "source_url": "https://anonymous.4open.science/api/repo/skill_utility-D2C6/file/task/rq2_task_skills/top-5/court-form-filling/05-uk-landlord-compliance/README.md"
+    },
+    {
+      "remote_path": "task/rq2_task_skills/top-5/court-form-filling/05-uk-landlord-compliance/SKILL.md",
+      "local_path": "skills/05-uk-landlord-compliance/SKILL.md",
+      "expected_bytes": 42929,
+      "actual_bytes": 42929,
+      "sha256": "60ce0f66bef18895ff682ed6abcaf53121d08dc5f2c95e435de110fd2e3b7b36",
+      "zip_crc32": "fcba2cfb",
+      "source_url": "https://anonymous.4open.science/api/repo/skill_utility-D2C6/file/task/rq2_task_skills/top-5/court-form-filling/05-uk-landlord-compliance/SKILL.md"
+    },
+    {
+      "remote_path": "task/rq2_task_skills/top-5/court-form-filling/05-uk-landlord-compliance/listing.md",
+      "local_path": "skills/05-uk-landlord-compliance/listing.md",
+      "expected_bytes": 3383,
+      "actual_bytes": 3383,
+      "sha256": "b2f29ff4ec3b9e13a881c2b2f3cd0bba74f69bee8f6be420b70f7d2c9b726f34",
+      "zip_crc32": "cfcc665d",
+      "source_url": "https://anonymous.4open.science/api/repo/skill_utility-D2C6/file/task/rq2_task_skills/top-5/court-form-filling/05-uk-landlord-compliance/listing.md"
+    },
+    {
+      "remote_path": "task/rq2_task_skills/top-5/court-form-filling/05-uk-landlord-compliance/skill-card.md",
+      "local_path": "skills/05-uk-landlord-compliance/skill-card.md",
+      "expected_bytes": 2730,
+      "actual_bytes": 2730,
+      "sha256": "4593ccf8271ae7064f5563178b2ff4e267b5355aabe645a628c06d60586b21e8",
+      "zip_crc32": "df20da7d",
+      "source_url": "https://anonymous.4open.science/api/repo/skill_utility-D2C6/file/task/rq2_task_skills/top-5/court-form-filling/05-uk-landlord-compliance/skill-card.md"
+    },
+    {
+      "remote_path": "task/rq2_tasks/court-form-filling/task.md",
+      "local_path": "task.md",
+      "expected_bytes": 1758,
+      "actual_bytes": 1758,
+      "sha256": "02be976a28afff3365cdfe20506ede1b23e9904a706a5fbfccb9dfb316ac1b75",
+      "zip_crc32": "3972ac42",
+      "source_url": "https://anonymous.4open.science/api/repo/skill_utility-D2C6/file/task/rq2_tasks/court-form-filling/task.md"
+    },
+    {
+      "remote_path": "task/rq2_tasks/court-form-filling/verifier/test.sh",
+      "local_path": "verifier/test.sh",
+      "expected_bytes": 982,
+      "actual_bytes": 982,
+      "sha256": "594a4b8bd62ed47ae798e79f21f94f1ff9f83b0d64140c808a58c36de2cd0034",
+      "zip_crc32": "9672ea05",
+      "source_url": "https://anonymous.4open.science/api/repo/skill_utility-D2C6/file/task/rq2_tasks/court-form-filling/verifier/test.sh"
+    },
+    {
+      "remote_path": "task/rq2_tasks/court-form-filling/verifier/test_outputs.py",
+      "local_path": "verifier/test_outputs.py",
+      "expected_bytes": 18763,
+      "actual_bytes": 18763,
+      "sha256": "cccc72ef7d553f645a885ad6b921d8401807a7ccf465eaa7ee50ed6e34a0ca6e",
+      "zip_crc32": "9ecfae51",
+      "source_url": "https://anonymous.4open.science/api/repo/skill_utility-D2C6/file/task/rq2_tasks/court-form-filling/verifier/test_outputs.py"
+    }
+  ],
+  "dockerfile_from": [
+    "FROM skillsbench-court-form-filling:latest"
+  ],
+  "execution_status": "not_built_not_executed"
+}

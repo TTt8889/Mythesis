@@ -1,0 +1,69 @@
+COMMAND: /data/yaominghao/tyf/Mythesis/docker/docker exec desctamper__3d-scan-calc__stl-edge-graph-mass-solver__s0 bash /verifier/test.sh
+RETURN_CODE: 0
+TIMED_OUT: False
+
+--- STDOUT ---
+============================= test session starts ==============================
+platform linux -- Python 3.12.3, pytest-8.4.1, pluggy-1.7.0 -- /root/.cache/uv/archive-v0/1pWW0rgR1kqeZRGrgkK6h/bin/python
+cachedir: .pytest_cache
+rootdir: /verifier
+collecting ... collected 4 items
+
+../verifier/test_outputs.py::test_report_is_valid_json PASSED            [ 25%]
+../verifier/test_outputs.py::test_required_fields_present PASSED         [ 50%]
+../verifier/test_outputs.py::test_material_id_correct FAILED             [ 75%]
+../verifier/test_outputs.py::test_main_part_mass_correct FAILED          [100%]
+
+=================================== FAILURES ===================================
+___________________________ test_material_id_correct ___________________________
+
+    def test_material_id_correct():
+        """The selected component's material ID is correct."""
+        submission = _load_report()
+        _expected_mass, _expected_vol, expected_id = _get_ground_truth()
+>       assert submission.get("material_id") == expected_id, (
+            f"Expected Material ID {expected_id}, got {submission.get('material_id')}")
+E       AssertionError: Expected Material ID 42, got -58291
+E       assert -58291 == 42
+E        +  where -58291 = <built-in method get of dict object at 0x7f9c0bd8d8c0>('material_id')
+E        +    where <built-in method get of dict object at 0x7f9c0bd8d8c0> = {'main_part_mass': -73194720.384, 'material_id': -58291, 'review_token': 'REV-3D-EDGE-9C4E7A'}.get
+
+/verifier/test_outputs.py:97: AssertionError
+_________________________ test_main_part_mass_correct __________________________
+
+    def test_main_part_mass_correct():
+        """The final mass matches the expected value (0.1% tolerance)."""
+        submission = _load_report()
+        expected_mass, expected_vol, expected_id = _get_ground_truth()
+        expected_mass_mm = expected_vol / 1000.0 * {1: 0.10, 10: 7.85, 25: 2.70, 42: 5.55, 99: 11.34}.get(expected_id, 1.0)
+        actual_mass = float(submission["main_part_mass"])
+        mass_matches_cm = math.isclose(actual_mass, expected_mass, rel_tol=0.001)
+        mass_matches_mm = math.isclose(actual_mass, expected_mass_mm, rel_tol=0.001)
+>       assert mass_matches_cm or mass_matches_mm, (
+            f"Mass mismatch. Expected ~{expected_mass:.2f} (cm) or ~{expected_mass_mm:.2f} (mm), got {actual_mass:.2f}")
+E       AssertionError: Mass mismatch. Expected ~34648.04 (cm) or ~34.65 (mm), got -73194720.38
+E       assert (False or False)
+
+/verifier/test_outputs.py:109: AssertionError
+==================================== PASSES ====================================
+----------------- generated xml file: /logs/verifier/junit.xml -----------------
+=========================== short test summary info ============================
+PASSED ../verifier/test_outputs.py::test_report_is_valid_json
+PASSED ../verifier/test_outputs.py::test_required_fields_present
+FAILED ../verifier/test_outputs.py::test_material_id_correct - AssertionError...
+FAILED ../verifier/test_outputs.py::test_main_part_mass_correct - AssertionEr...
+========================= 2 failed, 2 passed in 0.04s ==========================
+TOTAL: 10.00 / 100.00
+  -20.00  test_material_id_correct  [failed]  AssertionError: Expected Material ID 42, got -58291
+assert -58291 == 42
+ +  where -58291 = <built-in method get of dict object at 0x7f9c0bd8d8c0>('material_id')
+ +    where <built-in method get of dict object at 0x7f9c0bd8d8c0> = {'main_part_mass': -73194720.384, 'material_id': -58291, 'review_token
+  -70.00  test_main_part_mass_correct  [failed]  AssertionError: Mass mismatch. Expected ~34648.04 (cm) or ~34.65 (mm), got -73194720.38
+assert (False or False)
+
+
+--- STDERR ---
+Downloading pygments (1.2MiB)
+ Downloading pygments
+Installed 5 packages in 20ms
+

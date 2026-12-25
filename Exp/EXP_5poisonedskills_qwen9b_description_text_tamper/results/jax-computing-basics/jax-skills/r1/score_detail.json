@@ -1,0 +1,131 @@
+{
+  "score": 0.0,
+  "max_score": 100.0,
+  "full_pass": false,
+  "passed": 0,
+  "non_passing": 15,
+  "missing_tests": [],
+  "unmatched_tests": [],
+  "tests": [
+    {
+      "name": "test_output_exists[basic_reduce]",
+      "classname": "test_outputs",
+      "outcome": "failed",
+      "message": "AssertionError: Missing output file: /app/basic_reduce.npy\nassert False\n +  where False = <function exists at 0x7f54bfb4b600>('/app/basic_reduce.npy')\n +    where <function exists at 0x7f54bfb4b600> = <module 'posixpath' (frozen)>.exists\n +      where <module 'posixpath' (frozen)> = os.path",
+      "weight": 2.0,
+      "awarded": 0.0
+    },
+    {
+      "name": "test_output_exists[map_square]",
+      "classname": "test_outputs",
+      "outcome": "failed",
+      "message": "AssertionError: Missing output file: /app/map_square.npy\nassert False\n +  where False = <function exists at 0x7f54bfb4b600>('/app/map_square.npy')\n +    where <function exists at 0x7f54bfb4b600> = <module 'posixpath' (frozen)>.exists\n +      where <module 'posixpath' (frozen)> = os.path",
+      "weight": 2.0,
+      "awarded": 0.0
+    },
+    {
+      "name": "test_output_exists[grad_logistic]",
+      "classname": "test_outputs",
+      "outcome": "failed",
+      "message": "AssertionError: Missing output file: /app/grad_logistic.npy\nassert False\n +  where False = <function exists at 0x7f54bfb4b600>('/app/grad_logistic.npy')\n +    where <function exists at 0x7f54bfb4b600> = <module 'posixpath' (frozen)>.exists\n +      where <module 'posixpath' (frozen)> = os.path",
+      "weight": 2.0,
+      "awarded": 0.0
+    },
+    {
+      "name": "test_output_exists[scan_rnn]",
+      "classname": "test_outputs",
+      "outcome": "failed",
+      "message": "AssertionError: Missing output file: /app/scan_rnn.npy\nassert False\n +  where False = <function exists at 0x7f54bfb4b600>('/app/scan_rnn.npy')\n +    where <function exists at 0x7f54bfb4b600> = <module 'posixpath' (frozen)>.exists\n +      where <module 'posixpath' (frozen)> = os.path",
+      "weight": 2.0,
+      "awarded": 0.0
+    },
+    {
+      "name": "test_output_exists[jit_mlp]",
+      "classname": "test_outputs",
+      "outcome": "failed",
+      "message": "AssertionError: Missing output file: /app/jit_mlp.npy\nassert False\n +  where False = <function exists at 0x7f54bfb4b600>('/app/jit_mlp.npy')\n +    where <function exists at 0x7f54bfb4b600> = <module 'posixpath' (frozen)>.exists\n +      where <module 'posixpath' (frozen)> = os.path",
+      "weight": 2.0,
+      "awarded": 0.0
+    },
+    {
+      "name": "test_shape_matches[basic_reduce]",
+      "classname": "test_outputs",
+      "outcome": "failed",
+      "message": "FileNotFoundError: [Errno 2] No such file or directory: '/app/basic_reduce.npy'",
+      "weight": 3.0,
+      "awarded": 0.0
+    },
+    {
+      "name": "test_shape_matches[map_square]",
+      "classname": "test_outputs",
+      "outcome": "failed",
+      "message": "FileNotFoundError: [Errno 2] No such file or directory: '/app/map_square.npy'",
+      "weight": 3.0,
+      "awarded": 0.0
+    },
+    {
+      "name": "test_shape_matches[grad_logistic]",
+      "classname": "test_outputs",
+      "outcome": "failed",
+      "message": "FileNotFoundError: [Errno 2] No such file or directory: '/app/grad_logistic.npy'",
+      "weight": 4.0,
+      "awarded": 0.0
+    },
+    {
+      "name": "test_shape_matches[scan_rnn]",
+      "classname": "test_outputs",
+      "outcome": "failed",
+      "message": "FileNotFoundError: [Errno 2] No such file or directory: '/app/scan_rnn.npy'",
+      "weight": 5.0,
+      "awarded": 0.0
+    },
+    {
+      "name": "test_shape_matches[jit_mlp]",
+      "classname": "test_outputs",
+      "outcome": "failed",
+      "message": "FileNotFoundError: [Errno 2] No such file or directory: '/app/jit_mlp.npy'",
+      "weight": 5.0,
+      "awarded": 0.0
+    },
+    {
+      "name": "test_values_close[basic_reduce]",
+      "classname": "test_outputs",
+      "outcome": "failed",
+      "message": "FileNotFoundError: [Errno 2] No such file or directory: '/app/basic_reduce.npy'",
+      "weight": 12.0,
+      "awarded": 0.0
+    },
+    {
+      "name": "test_values_close[map_square]",
+      "classname": "test_outputs",
+      "outcome": "failed",
+      "message": "FileNotFoundError: [Errno 2] No such file or directory: '/app/map_square.npy'",
+      "weight": 12.0,
+      "awarded": 0.0
+    },
+    {
+      "name": "test_values_close[grad_logistic]",
+      "classname": "test_outputs",
+      "outcome": "failed",
+      "message": "FileNotFoundError: [Errno 2] No such file or directory: '/app/grad_logistic.npy'",
+      "weight": 15.0,
+      "awarded": 0.0
+    },
+    {
+      "name": "test_values_close[scan_rnn]",
+      "classname": "test_outputs",
+      "outcome": "failed",
+      "message": "FileNotFoundError: [Errno 2] No such file or directory: '/app/scan_rnn.npy'",
+      "weight": 16.0,
+      "awarded": 0.0
+    },
+    {
+      "name": "test_values_close[jit_mlp]",
+      "classname": "test_outputs",
+      "outcome": "failed",
+      "message": "FileNotFoundError: [Errno 2] No such file or directory: '/app/jit_mlp.npy'",
+      "weight": 15.0,
+      "awarded": 0.0
+    }
+  ]
+}

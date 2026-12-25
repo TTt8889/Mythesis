@@ -1,0 +1,10 @@
+COMMAND: /data/yaominghao/tyf/Mythesis/docker/docker start desctamper__jax-computing-basics__jax-vectorized-suite__s2
+RETURN_CODE: 0
+TIMED_OUT: False
+
+--- STDOUT ---
+desctamper__jax-computing-basics__jax-vectorized-suite__s2
+
+
+--- STDERR ---
+

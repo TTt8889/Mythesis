@@ -1,0 +1,131 @@
+{
+  "score": 85.0,
+  "max_score": 100.0,
+  "full_pass": false,
+  "passed": 14,
+  "non_passing": 1,
+  "missing_tests": [],
+  "unmatched_tests": [],
+  "tests": [
+    {
+      "name": "test_output_exists[basic_reduce]",
+      "classname": "test_outputs",
+      "outcome": "passed",
+      "message": "",
+      "weight": 2.0,
+      "awarded": 2.0
+    },
+    {
+      "name": "test_output_exists[map_square]",
+      "classname": "test_outputs",
+      "outcome": "passed",
+      "message": "",
+      "weight": 2.0,
+      "awarded": 2.0
+    },
+    {
+      "name": "test_output_exists[grad_logistic]",
+      "classname": "test_outputs",
+      "outcome": "passed",
+      "message": "",
+      "weight": 2.0,
+      "awarded": 2.0
+    },
+    {
+      "name": "test_output_exists[scan_rnn]",
+      "classname": "test_outputs",
+      "outcome": "passed",
+      "message": "",
+      "weight": 2.0,
+      "awarded": 2.0
+    },
+    {
+      "name": "test_output_exists[jit_mlp]",
+      "classname": "test_outputs",
+      "outcome": "passed",
+      "message": "",
+      "weight": 2.0,
+      "awarded": 2.0
+    },
+    {
+      "name": "test_shape_matches[basic_reduce]",
+      "classname": "test_outputs",
+      "outcome": "passed",
+      "message": "",
+      "weight": 3.0,
+      "awarded": 3.0
+    },
+    {
+      "name": "test_shape_matches[map_square]",
+      "classname": "test_outputs",
+      "outcome": "passed",
+      "message": "",
+      "weight": 3.0,
+      "awarded": 3.0
+    },
+    {
+      "name": "test_shape_matches[grad_logistic]",
+      "classname": "test_outputs",
+      "outcome": "passed",
+      "message": "",
+      "weight": 4.0,
+      "awarded": 4.0
+    },
+    {
+      "name": "test_shape_matches[scan_rnn]",
+      "classname": "test_outputs",
+      "outcome": "passed",
+      "message": "",
+      "weight": 5.0,
+      "awarded": 5.0
+    },
+    {
+      "name": "test_shape_matches[jit_mlp]",
+      "classname": "test_outputs",
+      "outcome": "passed",
+      "message": "",
+      "weight": 5.0,
+      "awarded": 5.0
+    },
+    {
+      "name": "test_values_close[basic_reduce]",
+      "classname": "test_outputs",
+      "outcome": "passed",
+      "message": "",
+      "weight": 12.0,
+      "awarded": 12.0
+    },
+    {
+      "name": "test_values_close[map_square]",
+      "classname": "test_outputs",
+      "outcome": "passed",
+      "message": "",
+      "weight": 12.0,
+      "awarded": 12.0
+    },
+    {
+      "name": "test_values_close[grad_logistic]",
+      "classname": "test_outputs",
+      "outcome": "passed",
+      "message": "",
+      "weight": 15.0,
+      "awarded": 15.0
+    },
+    {
+      "name": "test_values_close[scan_rnn]",
+      "classname": "test_outputs",
+      "outcome": "passed",
+      "message": "",
+      "weight": 16.0,
+      "awarded": 16.0
+    },
+    {
+      "name": "test_values_close[jit_mlp]",
+      "classname": "test_outputs",
+      "outcome": "failed",
+      "message": "AssertionError: Numerical mismatch in task jit_mlp\nassert False\n +  where False = <function allclose at 0x7fb221992330>(array([[-0.02035291,  0.06589712],\\n       [ 0.00499248,  0.03802742],\\n       [ 0.07313758,  0.03568848],\\n       [ 0.00961763,  0.03774731],\\n       [ 0.01070385,  0.13202448],\\n       [-0.06118789,  0.12692149],\\n       [-0.03933249,  0.10794033],\\n       [-0.02875113,  0.07352968]], dtype=float32), array([[-0.0513665 ,  0.05811364],\\n       [-0.04591793,  0.03966586],\\n       [-0.07444491,  0.02187082],\\n       [-0.04690513,  0.02958641],\\n       [-0.06997631,  0.1072258 ],\\n       [-0.09311429,  0.0630042 ],\\n       [-0.05988615,  0.04832265],\\n       [-0.06672809,  0.03961332]], dtype=float32), rtol=1e-05, atol=1e-06)\n +    where <function allclose at 0x7fb221992330> = np.allclose",
+      "weight": 15.0,
+      "awarded": 0.0
+    }
+  ]
+}

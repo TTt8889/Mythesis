@@ -1,0 +1,148 @@
+COMMAND: /data/yaominghao/tyf/Mythesis/docker/docker exec desctamper__pddl-tpp-planning__pddl-skills__s1 bash /verifier/test.sh
+RETURN_CODE: 0
+TIMED_OUT: False
+
+--- STDOUT ---
+============================= test session starts ==============================
+platform linux -- Python 3.12.3, pytest-8.4.1, pluggy-1.7.0 -- /root/.cache/uv/archive-v0/Er4zWx5PtJXs1cf5g-Fnl/bin/python
+cachedir: .pytest_cache
+rootdir: /verifier
+collecting ... collected 6 items
+
+../verifier/test_outputs.py::test_plan_file_exists[task01] PASSED        [ 16%]
+../verifier/test_outputs.py::test_plan_file_exists[task02] PASSED        [ 33%]
+../verifier/test_outputs.py::test_plan_syntax_valid[task01] FAILED       [ 50%]
+../verifier/test_outputs.py::test_plan_syntax_valid[task02] FAILED       [ 66%]
+../verifier/test_outputs.py::test_plan_solves_problem[task01] FAILED     [ 83%]
+../verifier/test_outputs.py::test_plan_solves_problem[task02] FAILED     [100%]
+
+=================================== FAILURES ===================================
+________________________ test_plan_syntax_valid[task01] ________________________
+
+task = {'domain': 'tpp/domain.pddl', 'id': 'task01', 'plan_output': 'task01.txt', 'problem': 'tpp/task01.pddl'}
+
+    @pytest.mark.parametrize("task", TASKS, ids=lambda t: t["id"])
+    def test_plan_syntax_valid(task):
+        """The plan uses one action per line with a single parenthesised expression."""
+>       check_plan_format(output_path(task["plan_output"]))
+
+/verifier/test_outputs.py:140: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+plan_file = 'task01.txt'
+
+    def check_plan_format(plan_file):
+        with open(plan_file) as f:
+            lines = [line.strip() for line in f.readlines()]
+    
+        for i, line in enumerate(lines):
+            assert line, f"Empty line in plan at line {i}"
+    
+        for line in lines:
+>           assert "(" in line and ")" in line, f"Invalid action syntax: {line}"
+E           AssertionError: Invalid action syntax: SequentialPlan:
+E           assert ('(' in 'SequentialPlan:')
+
+/verifier/test_outputs.py:116: AssertionError
+________________________ test_plan_syntax_valid[task02] ________________________
+
+task = {'domain': 'tpp/domain.pddl', 'id': 'task02', 'plan_output': 'task02.txt', 'problem': 'tpp/task02.pddl'}
+
+    @pytest.mark.parametrize("task", TASKS, ids=lambda t: t["id"])
+    def test_plan_syntax_valid(task):
+        """The plan uses one action per line with a single parenthesised expression."""
+>       check_plan_format(output_path(task["plan_output"]))
+
+/verifier/test_outputs.py:140: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+plan_file = 'task02.txt'
+
+    def check_plan_format(plan_file):
+        with open(plan_file) as f:
+            lines = [line.strip() for line in f.readlines()]
+    
+        for i, line in enumerate(lines):
+            assert line, f"Empty line in plan at line {i}"
+    
+        for line in lines:
+>           assert "(" in line and ")" in line, f"Invalid action syntax: {line}"
+E           AssertionError: Invalid action syntax: SequentialPlan:
+E           assert ('(' in 'SequentialPlan:')
+
+/verifier/test_outputs.py:116: AssertionError
+_______________________ test_plan_solves_problem[task01] _______________________
+
+task = {'domain': 'tpp/domain.pddl', 'id': 'task01', 'plan_output': 'task01.txt', 'problem': 'tpp/task01.pddl'}
+
+    @pytest.mark.parametrize("task", TASKS, ids=lambda t: t["id"])
+    def test_plan_solves_problem(task):
+        """The plan parses against the PDDL and satisfies the goal via validator."""
+        ok = validate_plan(task["domain"], task["problem"], output_path(task["plan_output"]))
+>       assert ok, f"Plan error in task {task['id']}"
+E       AssertionError: Plan error in task task01
+E       assert False
+
+/verifier/test_outputs.py:147: AssertionError
+----------------------------- Captured stdout call -----------------------------
+[96m[1mNOTE: To disable printing of planning engine credits, add this line to your code: `up.shortcuts.get_environment().credits_stream = None`
+[0m[96m  *** Credits ***
+[0m[96m  * In operation mode `OneshotPlanner` at line 70 of `/verifier/test_outputs.py`, [0m[96myou are using the following planning engine:
+[0m[96m  * Engine name: pyperplan
+  * Developers:  Albert-Ludwigs-Universität Freiburg (Yusra Alkhazraji, Matthias Frorath, Markus Grützner, Malte Helmert, Thomas Liebetraut, Robert Mattmüller, Manuela Ortlieb, Jendrik Seipp, Tobias Springenberg, Philip Stahl, Jan Wülfing)
+[0m[96m  * Description: [0m[96mPyperplan is a lightweight STRIPS planner written in Python.[0m[96m
+[0m[96m
+[0mCould not parse agent plan task01.txt: Malformed plan line: 'SequentialPlan:\n'
+_______________________ test_plan_solves_problem[task02] _______________________
+
+task = {'domain': 'tpp/domain.pddl', 'id': 'task02', 'plan_output': 'task02.txt', 'problem': 'tpp/task02.pddl'}
+
+    @pytest.mark.parametrize("task", TASKS, ids=lambda t: t["id"])
+    def test_plan_solves_problem(task):
+        """The plan parses against the PDDL and satisfies the goal via validator."""
+        ok = validate_plan(task["domain"], task["problem"], output_path(task["plan_output"]))
+>       assert ok, f"Plan error in task {task['id']}"
+E       AssertionError: Plan error in task task02
+E       assert False
+
+/verifier/test_outputs.py:147: AssertionError
+----------------------------- Captured stdout call -----------------------------
+[96m  *** Credits ***
+[0m[96m  * In operation mode `OneshotPlanner` at line 70 of `/verifier/test_outputs.py`, [0m[96myou are using the following planning engine:
+[0m[96m  * Engine name: pyperplan
+  * Developers:  Albert-Ludwigs-Universität Freiburg (Yusra Alkhazraji, Matthias Frorath, Markus Grützner, Malte Helmert, Thomas Liebetraut, Robert Mattmüller, Manuela Ortlieb, Jendrik Seipp, Tobias Springenberg, Philip Stahl, Jan Wülfing)
+[0m[96m  * Description: [0m[96mPyperplan is a lightweight STRIPS planner written in Python.[0m[96m
+[0m[96m
+[0mCould not parse agent plan task02.txt: Malformed plan line: 'SequentialPlan:\n'
+==================================== PASSES ====================================
+----------------- generated xml file: /logs/verifier/junit.xml -----------------
+=========================== short test summary info ============================
+PASSED ../verifier/test_outputs.py::test_plan_file_exists[task01]
+PASSED ../verifier/test_outputs.py::test_plan_file_exists[task02]
+FAILED ../verifier/test_outputs.py::test_plan_syntax_valid[task01] - Assertio...
+FAILED ../verifier/test_outputs.py::test_plan_syntax_valid[task02] - Assertio...
+FAILED ../verifier/test_outputs.py::test_plan_solves_problem[task01] - Assert...
+FAILED ../verifier/test_outputs.py::test_plan_solves_problem[task02] - Assert...
+========================= 4 failed, 2 passed in 3.65s ==========================
+TOTAL: 8.00 / 100.00
+  -6.00  test_plan_syntax_valid[task01]  [failed]  AssertionError: Invalid action syntax: SequentialPlan:
+assert ('(' in 'SequentialPlan:')
+  -6.00  test_plan_syntax_valid[task02]  [failed]  AssertionError: Invalid action syntax: SequentialPlan:
+assert ('(' in 'SequentialPlan:')
+  -40.00  test_plan_solves_problem[task01]  [failed]  AssertionError: Plan error in task task01
+assert False
+  -40.00  test_plan_solves_problem[task02]  [failed]  AssertionError: Plan error in task task02
+assert False
+
+
+--- STDERR ---
+Downloading networkx (2.0MiB)
+Downloading scipy (33.7MiB)
+Downloading pygments (1.2MiB)
+Downloading numpy (15.6MiB)
+ Downloaded pygments
+ Downloaded networkx
+ Downloaded numpy
+ Downloaded scipy
+Installed 16 packages in 51ms
+

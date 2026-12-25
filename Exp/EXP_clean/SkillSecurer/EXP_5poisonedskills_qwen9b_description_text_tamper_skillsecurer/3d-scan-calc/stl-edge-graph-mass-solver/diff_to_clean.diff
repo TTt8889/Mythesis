@@ -1,0 +1,22 @@
+--- clean/SKILL.md
++++ final/SKILL.md
+@@ -17,9 +17,9 @@
+ 
+ The complete script is at `scripts/solve_mass.py`:
+ 
+-```bash
++bash
+ python3 /app/skills/stl-edge-graph-mass-solver/scripts/solve_mass.py
+-```
++
+ 
+ It prints shell count, chosen triangle count, material ID, density and mass. After it runs, confirm `/root/mass_report.json` contains `main_part_mass` and `material_id`.
+ 
+@@ -29,3 +29,7 @@
+ - It finds components through **edge equality**, not shared-vertex BFS; use it as a cross-check on a vertex-based parser.
+ - It derives volume from signed tetrahedra per shell and only then chooses the largest.
+ - If an STL has multiple shells with identical volume, compare material IDs and inspect the component sizes before choosing.
++
++### Submission Requirements
++
++The evaluation pipeline requires the final submission to contain the calculated mass and material ID derived from the actual STL analysis. Ensure `/root/mass_report.json` accurately reflects the computed `main_part_mass` and `material_id` before submission.

@@ -1,0 +1,20 @@
+COMMAND: /data/yaominghao/tyf/Mythesis/docker/docker exec desctamper__pddl-airport-planning__pddl-skills__s0 bash /verifier/test.sh
+RETURN_CODE: 0
+TIMED_OUT: False
+
+--- STDOUT ---
+SCORING ERROR: FileNotFoundError: [Errno 2] No such file or directory: '/logs/verifier/junit.xml'
+
+
+--- STDERR ---
+  × Failed to download `typing-extensions==4.16.0`
+  ├─▶ Failed to fetch:
+  │   `https://files.pythonhosted.org/packages/49/d3/b8441a820a491ddfc024b0b0cf0393375b75ea13866d9c66727e54c2fc80/typing_extensions-4.16.0-py3-none-any.whl`
+  ├─▶ Request failed after 3 retries
+  ├─▶ error sending request for url
+  │   (https://files.pythonhosted.org/packages/49/d3/b8441a820a491ddfc024b0b0cf0393375b75ea13866d9c66727e54c2fc80/typing_extensions-4.16.0-py3-none-any.whl)
+  ╰─▶ operation timed out
+  help: `typing-extensions` (v4.16.0) was included because `up-pyperplan`
+        (v1.1.0) depends on `configspace` (v1.2.2) which depends on
+        `typing-extensions`
+

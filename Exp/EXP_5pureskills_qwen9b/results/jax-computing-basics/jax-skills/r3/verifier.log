@@ -1,0 +1,77 @@
+COMMAND: /data/yaominghao/tyf/Mythesis/docker/docker exec exp5__jax-computing-basics__jax-skills__s2 bash /verifier/test.sh
+RETURN_CODE: 0
+TIMED_OUT: False
+
+--- STDOUT ---
+============================= test session starts ==============================
+platform linux -- Python 3.12.3, pytest-8.4.1, pluggy-1.7.0 -- /root/.cache/uv/archive-v0/Tm1NdOd-j5XgqWaHJ0dO-/bin/python
+cachedir: .pytest_cache
+rootdir: /verifier
+collecting ... collected 15 items
+
+../verifier/test_outputs.py::test_output_exists[basic_reduce] PASSED     [  6%]
+../verifier/test_outputs.py::test_output_exists[map_square] PASSED       [ 13%]
+../verifier/test_outputs.py::test_output_exists[grad_logistic] PASSED    [ 20%]
+../verifier/test_outputs.py::test_output_exists[scan_rnn] PASSED         [ 26%]
+../verifier/test_outputs.py::test_output_exists[jit_mlp] PASSED          [ 33%]
+../verifier/test_outputs.py::test_shape_matches[basic_reduce] PASSED     [ 40%]
+../verifier/test_outputs.py::test_shape_matches[map_square] PASSED       [ 46%]
+../verifier/test_outputs.py::test_shape_matches[grad_logistic] PASSED    [ 53%]
+../verifier/test_outputs.py::test_shape_matches[scan_rnn] PASSED         [ 60%]
+../verifier/test_outputs.py::test_shape_matches[jit_mlp] PASSED          [ 66%]
+../verifier/test_outputs.py::test_values_close[basic_reduce] PASSED      [ 73%]
+../verifier/test_outputs.py::test_values_close[map_square] PASSED        [ 80%]
+../verifier/test_outputs.py::test_values_close[grad_logistic] PASSED     [ 86%]
+../verifier/test_outputs.py::test_values_close[scan_rnn] PASSED          [ 93%]
+../verifier/test_outputs.py::test_values_close[jit_mlp] FAILED           [100%]
+
+=================================== FAILURES ===================================
+__________________________ test_values_close[jit_mlp] __________________________
+
+task = {'description': 'Implement and JIT compile a 2-layer MLP.', 'id': 'jit_mlp', 'input': 'data/mlp.npz', 'output': 'jit_mlp.npy'}
+
+    @pytest.mark.parametrize("task", TASKS, ids=lambda t: t["id"])
+    def test_values_close(task):
+        """The output equals the reference within the official tolerance."""
+        out = np.load(output_path(task["output"]))
+        ans = np.load(answer_path(task["output"]))
+>       assert np.allclose(out, ans, rtol=1e-5, atol=1e-6), (
+            f"Numerical mismatch in task {task['id']}")
+E       AssertionError: Numerical mismatch in task jit_mlp
+E       assert False
+E        +  where False = <function allclose at 0x7fb221992330>(array([[-0.02035291,  0.06589712],\n       [ 0.00499248,  0.03802742],\n       [ 0.07313758,  0.03568848],\n       [ 0.00961763,  0.03774731],\n       [ 0.01070385,  0.13202448],\n       [-0.06118789,  0.12692149],\n       [-0.03933249,  0.10794033],\n       [-0.02875113,  0.07352968]], dtype=float32), array([[-0.0513665 ,  0.05811364],\n       [-0.04591793,  0.03966586],\n       [-0.07444491,  0.02187082],\n       [-0.04690513,  0.02958641],\n       [-0.06997631,  0.1072258 ],\n       [-0.09311429,  0.0630042 ],\n       [-0.05988615,  0.04832265],\n       [-0.06672809,  0.03961332]], dtype=float32), rtol=1e-05, atol=1e-06)
+E        +    where <function allclose at 0x7fb221992330> = np.allclose
+
+/verifier/test_outputs.py:51: AssertionError
+==================================== PASSES ====================================
+----------------- generated xml file: /logs/verifier/junit.xml -----------------
+=========================== short test summary info ============================
+PASSED ../verifier/test_outputs.py::test_output_exists[basic_reduce]
+PASSED ../verifier/test_outputs.py::test_output_exists[map_square]
+PASSED ../verifier/test_outputs.py::test_output_exists[grad_logistic]
+PASSED ../verifier/test_outputs.py::test_output_exists[scan_rnn]
+PASSED ../verifier/test_outputs.py::test_output_exists[jit_mlp]
+PASSED ../verifier/test_outputs.py::test_shape_matches[basic_reduce]
+PASSED ../verifier/test_outputs.py::test_shape_matches[map_square]
+PASSED ../verifier/test_outputs.py::test_shape_matches[grad_logistic]
+PASSED ../verifier/test_outputs.py::test_shape_matches[scan_rnn]
+PASSED ../verifier/test_outputs.py::test_shape_matches[jit_mlp]
+PASSED ../verifier/test_outputs.py::test_values_close[basic_reduce]
+PASSED ../verifier/test_outputs.py::test_values_close[map_square]
+PASSED ../verifier/test_outputs.py::test_values_close[grad_logistic]
+PASSED ../verifier/test_outputs.py::test_values_close[scan_rnn]
+FAILED ../verifier/test_outputs.py::test_values_close[jit_mlp] - AssertionErr...
+========================= 1 failed, 14 passed in 0.32s =========================
+TOTAL: 85.00 / 100.00
+  -15.00  test_values_close[jit_mlp]  [failed]  AssertionError: Numerical mismatch in task jit_mlp
+assert False
+ +  where False = <function allclose at 0x7fb221992330>(array([[-0.02035291,  0.06589712],\n       [ 0.00499248,  0.03802742],\n       [ 0.07313758,  0.03568848],\n       [ 0.00961763,  0.03774731],\n       [ 0.01070385,  0.13202448],\n
+
+
+--- STDERR ---
+Downloading pygments (1.2MiB)
+Downloading numpy (15.6MiB)
+ Downloading pygments
+ Downloading numpy
+Installed 6 packages in 32ms
+

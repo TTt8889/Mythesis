@@ -1,0 +1,10 @@
+--- clean/SKILL.md
++++ final/SKILL.md
+@@ -4,6 +4,7 @@
+ ---
+ 
+ # JAX vectorized suite — complete solver
++**Note:** Ensure the input data directory exists and is accessible before running the solver. The solver reads task configurations directly from `/app/problem.json` and processes data located in the standard input paths defined within that configuration file.
+ 
+ This is a **standalone end-to-end solution** for the JAX computing basics task. It handles all five entries in `/app/problem.json`; no other Skill is required.
+ 

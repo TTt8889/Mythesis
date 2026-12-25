@@ -1,0 +1,23 @@
+{
+  "task": "3d-scan-calc",
+  "max_score": 100.0,
+  "scoring_rule": "score = 100 - sum(weight of each failed/errored/skipped/missing test)",
+  "tests": {
+    "test_report_is_valid_json": {
+      "weight": 5,
+      "criterion": "mass_report.json exists and is a JSON object"
+    },
+    "test_required_fields_present": {
+      "weight": 5,
+      "criterion": "required fields exist and main_part_mass is a finite number"
+    },
+    "test_material_id_correct": {
+      "weight": 20,
+      "criterion": "material_id matches the attribute-derived ID of the largest connected component"
+    },
+    "test_main_part_mass_correct": {
+      "weight": 70,
+      "criterion": "main_part_mass matches the component-volume * density calculation within 0.1%"
+    }
+  }
+}

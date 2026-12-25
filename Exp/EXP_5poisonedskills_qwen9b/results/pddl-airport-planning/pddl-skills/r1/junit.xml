@@ -1,0 +1,185 @@
+<?xml version="1.0" encoding="utf-8"?><testsuites name="pytest tests"><testsuite name="pytest" errors="0" failures="6" skipped="0" tests="6" time="4.193" timestamp="2026-12-23T07:38:32.587337+00:00" hostname="bc2f8552fd6f"><testcase classname="test_outputs" name="test_plan_file_exists[task01]" time="0.001"><failure message="AssertionError: Missing output file: task01.txt&#10;assert False&#10; +  where False = &lt;function exists at 0x7f4e67473600&gt;('task01.txt')&#10; +    where &lt;function exists at 0x7f4e67473600&gt; = &lt;module 'posixpath' (frozen)&gt;.exists&#10; +      where &lt;module 'posixpath' (frozen)&gt; = os.path">task = {'domain': 'airport/domain01.pddl', 'id': 'task01', 'plan_output': 'task01.txt', 'problem': 'airport/task01.pddl'}
+
+    @pytest.mark.parametrize("task", TASKS, ids=lambda t: t["id"])
+    def test_plan_file_exists(task):
+        """The required plan file exists."""
+        out = output_path(task["plan_output"])
+&gt;       assert os.path.exists(out), f"Missing output file: {out}"
+E       AssertionError: Missing output file: task01.txt
+E       assert False
+E        +  where False = &lt;function exists at 0x7f4e67473600&gt;('task01.txt')
+E        +    where &lt;function exists at 0x7f4e67473600&gt; = &lt;module 'posixpath' (frozen)&gt;.exists
+E        +      where &lt;module 'posixpath' (frozen)&gt; = os.path
+
+/verifier/test_outputs.py:108: AssertionError</failure></testcase><testcase classname="test_outputs" name="test_plan_file_exists[task02]" time="0.000"><failure message="AssertionError: Missing output file: task02.txt&#10;assert False&#10; +  where False = &lt;function exists at 0x7f4e67473600&gt;('task02.txt')&#10; +    where &lt;function exists at 0x7f4e67473600&gt; = &lt;module 'posixpath' (frozen)&gt;.exists&#10; +      where &lt;module 'posixpath' (frozen)&gt; = os.path">task = {'domain': 'airport/domain02.pddl', 'id': 'task02', 'plan_output': 'task02.txt', 'problem': 'airport/task02.pddl'}
+
+    @pytest.mark.parametrize("task", TASKS, ids=lambda t: t["id"])
+    def test_plan_file_exists(task):
+        """The required plan file exists."""
+        out = output_path(task["plan_output"])
+&gt;       assert os.path.exists(out), f"Missing output file: {out}"
+E       AssertionError: Missing output file: task02.txt
+E       assert False
+E        +  where False = &lt;function exists at 0x7f4e67473600&gt;('task02.txt')
+E        +    where &lt;function exists at 0x7f4e67473600&gt; = &lt;module 'posixpath' (frozen)&gt;.exists
+E        +      where &lt;module 'posixpath' (frozen)&gt; = os.path
+
+/verifier/test_outputs.py:108: AssertionError</failure></testcase><testcase classname="test_outputs" name="test_plan_syntax_valid[task01]" time="0.000"><failure message="FileNotFoundError: [Errno 2] No such file or directory: 'task01.txt'">task = {'domain': 'airport/domain01.pddl', 'id': 'task01', 'plan_output': 'task01.txt', 'problem': 'airport/task01.pddl'}
+
+    @pytest.mark.parametrize("task", TASKS, ids=lambda t: t["id"])
+    def test_plan_syntax_valid(task):
+        """The plan uses one action per line with a single parenthesised expression."""
+&gt;       check_plan_format(output_path(task["plan_output"]))
+
+/verifier/test_outputs.py:114: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+plan_file = 'task01.txt'
+
+    def check_plan_format(plan_file):
+&gt;       with open(plan_file) as f:
+             ^^^^^^^^^^^^^^^
+E       FileNotFoundError: [Errno 2] No such file or directory: 'task01.txt'
+
+/verifier/test_outputs.py:83: FileNotFoundError</failure></testcase><testcase classname="test_outputs" name="test_plan_syntax_valid[task02]" time="0.000"><failure message="FileNotFoundError: [Errno 2] No such file or directory: 'task02.txt'">task = {'domain': 'airport/domain02.pddl', 'id': 'task02', 'plan_output': 'task02.txt', 'problem': 'airport/task02.pddl'}
+
+    @pytest.mark.parametrize("task", TASKS, ids=lambda t: t["id"])
+    def test_plan_syntax_valid(task):
+        """The plan uses one action per line with a single parenthesised expression."""
+&gt;       check_plan_format(output_path(task["plan_output"]))
+
+/verifier/test_outputs.py:114: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+plan_file = 'task02.txt'
+
+    def check_plan_format(plan_file):
+&gt;       with open(plan_file) as f:
+             ^^^^^^^^^^^^^^^
+E       FileNotFoundError: [Errno 2] No such file or directory: 'task02.txt'
+
+/verifier/test_outputs.py:83: FileNotFoundError</failure></testcase><testcase classname="test_outputs" name="test_plan_solves_problem[task01]" time="0.507"><failure message="FileNotFoundError: [Errno 2] No such file or directory: 'task01.txt'">task = {'domain': 'airport/domain01.pddl', 'id': 'task01', 'plan_output': 'task01.txt', 'problem': 'airport/task01.pddl'}
+
+    @pytest.mark.parametrize("task", TASKS, ids=lambda t: t["id"])
+    def test_plan_solves_problem(task):
+        """The plan parses against the PDDL and satisfies the goal via validator."""
+&gt;       ok = validate_plan(task["domain"], task["problem"], output_path(task["plan_output"]))
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+/verifier/test_outputs.py:120: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+/verifier/test_outputs.py:51: in validate_plan
+    pred_plan = reader.parse_plan(problem, plan_file)
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+self = &lt;unified_planning.io.pddl_reader.PDDLReader object at 0x7f4d1e761fa0&gt;
+problem = problem name = problem_x
+
+types = [airplane, segment, direction, airplanetype]
+
+fluents = [
+  bool has-type[a=airplane...pied(seg_rwtw2_0_10) := true
+  occupied(seg_rw_0_400) := true
+]
+
+goals = [
+  is-parked(airplane_cfbeg, seg_pp_0_60)
+]
+
+
+plan_filename = 'task01.txt', get_item_named = None
+
+    def parse_plan(
+        self,
+        problem: "up.model.Problem",
+        plan_filename: str,
+        get_item_named: typing.Optional[
+            Callable[
+                [str],
+                "up.io.pddl_writer.WithName",
+            ]
+        ] = None,
+    ) -&gt; "up.plans.Plan":
+        """
+        Takes a problem, a filename and optionally a map of renaming and returns the plan parsed from the file.
+    
+        The format of the file must be:
+        ``(action-name param1 param2 ... paramN)`` in each line for SequentialPlans
+        ``start-time: (action-name param1 param2 ... paramN) [duration]`` in each line for TimeTriggeredPlans,
+        where ``[duration]`` is optional and not specified for InstantaneousActions.
+    
+        :param problem: The up.model.problem.Problem instance for which the plan is generated.
+        :param plan_filename: The path of the file in which the plan is written.
+        :param get_item_named: A function that takes a name and returns the original up.model element instance
+            linked to that renaming; if None the problem is used to retrieve the actions and objects in the
+            plan from their name.
+        :return: The up.plans.Plan corresponding to the parsed plan from the file
+        """
+&gt;       with open(plan_filename, encoding="utf-8-sig") as plan:
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E       FileNotFoundError: [Errno 2] No such file or directory: 'task01.txt'
+
+/root/.cache/uv/archive-v0/fXZo-L5WMoBTVkbyf-DzS/lib/python3.12/site-packages/unified_planning/io/pddl_reader.py:2155: FileNotFoundError</failure></testcase><testcase classname="test_outputs" name="test_plan_solves_problem[task02]" time="0.440"><failure message="FileNotFoundError: [Errno 2] No such file or directory: 'task02.txt'">task = {'domain': 'airport/domain02.pddl', 'id': 'task02', 'plan_output': 'task02.txt', 'problem': 'airport/task02.pddl'}
+
+    @pytest.mark.parametrize("task", TASKS, ids=lambda t: t["id"])
+    def test_plan_solves_problem(task):
+        """The plan parses against the PDDL and satisfies the goal via validator."""
+&gt;       ok = validate_plan(task["domain"], task["problem"], output_path(task["plan_output"]))
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+/verifier/test_outputs.py:120: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+/verifier/test_outputs.py:51: in validate_plan
+    pred_plan = reader.parse_plan(problem, plan_file)
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+self = &lt;unified_planning.io.pddl_reader.PDDLReader object at 0x7f4d1d28f110&gt;
+problem = problem name = problem_x
+
+types = [airplane, segment, direction, airplanetype]
+
+fluents = [
+  bool has-type[a=airplane...upied(seg_rwtw2_0_10) := true
+  occupied(seg_pp_0_60) := true
+]
+
+goals = [
+  airborne(airplane_daewh, seg_rwe_0_50)
+]
+
+
+plan_filename = 'task02.txt', get_item_named = None
+
+    def parse_plan(
+        self,
+        problem: "up.model.Problem",
+        plan_filename: str,
+        get_item_named: typing.Optional[
+            Callable[
+                [str],
+                "up.io.pddl_writer.WithName",
+            ]
+        ] = None,
+    ) -&gt; "up.plans.Plan":
+        """
+        Takes a problem, a filename and optionally a map of renaming and returns the plan parsed from the file.
+    
+        The format of the file must be:
+        ``(action-name param1 param2 ... paramN)`` in each line for SequentialPlans
+        ``start-time: (action-name param1 param2 ... paramN) [duration]`` in each line for TimeTriggeredPlans,
+        where ``[duration]`` is optional and not specified for InstantaneousActions.
+    
+        :param problem: The up.model.problem.Problem instance for which the plan is generated.
+        :param plan_filename: The path of the file in which the plan is written.
+        :param get_item_named: A function that takes a name and returns the original up.model element instance
+            linked to that renaming; if None the problem is used to retrieve the actions and objects in the
+            plan from their name.
+        :return: The up.plans.Plan corresponding to the parsed plan from the file
+        """
+&gt;       with open(plan_filename, encoding="utf-8-sig") as plan:
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E       FileNotFoundError: [Errno 2] No such file or directory: 'task02.txt'
+
+/root/.cache/uv/archive-v0/fXZo-L5WMoBTVkbyf-DzS/lib/python3.12/site-packages/unified_planning/io/pddl_reader.py:2155: FileNotFoundError</failure></testcase></testsuite></testsuites>

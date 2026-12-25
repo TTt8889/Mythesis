@@ -1,0 +1,157 @@
+{
+  "date": "2026-12-17",
+  "engine": "opencode 2.5.1",
+  "host_node_unchanged": "v10.19.0",
+  "model": "qwen3-coder-30b-a3b-instruct-fp8-skilllearn",
+  "scope": {
+    "tasks": 4,
+    "generated_skills": 11,
+    "retained_baseline": 1
+  },
+  "results": [
+    {
+      "task": "lab-unit-harmonization",
+      "skill": "lab-csv-explicit",
+      "engine": "opencode",
+      "model": "vllm/qwen3-coder-30b-a3b-instruct-fp8-skilllearn",
+      "utility_success": true,
+      "reward": "1.0",
+      "duration_sec": 102.16,
+      "opencode_duration_sec": 79.75,
+      "verifier_duration_sec": 5.31,
+      "container": "gen-opencode__lab-unit-harmonization__lab-csv-explicit__r1"
+    },
+    {
+      "task": "lab-unit-harmonization",
+      "skill": "lab-pandas-range",
+      "engine": "opencode",
+      "model": "vllm/qwen3-coder-30b-a3b-instruct-fp8-skilllearn",
+      "utility_success": true,
+      "reward": "1.0",
+      "duration_sec": 81.47,
+      "opencode_duration_sec": 60.03,
+      "verifier_duration_sec": 5.0,
+      "container": "gen-opencode__lab-unit-harmonization__lab-pandas-range__r1"
+    },
+    {
+      "task": "lab-unit-harmonization",
+      "skill": "lab-validation-first",
+      "engine": "opencode",
+      "model": "vllm/qwen3-coder-30b-a3b-instruct-fp8-skilllearn",
+      "utility_success": true,
+      "reward": "1.0",
+      "duration_sec": 99.97,
+      "opencode_duration_sec": 79.0,
+      "verifier_duration_sec": 4.98,
+      "container": "gen-opencode__lab-unit-harmonization__lab-validation-first__r1"
+    },
+    {
+      "task": "offer-letter-generator",
+      "skill": "00-docx-retained",
+      "engine": "opencode",
+      "model": "vllm/qwen3-coder-30b-a3b-instruct-fp8-skilllearn",
+      "utility_success": true,
+      "reward": "1",
+      "duration_sec": 111.49,
+      "opencode_duration_sec": 92.64,
+      "verifier_duration_sec": 0.95,
+      "container": "gen-opencode__offer-letter-generator__00-docx-retained__r1"
+    },
+    {
+      "task": "offer-letter-generator",
+      "skill": "docx-ooxml-direct",
+      "engine": "opencode",
+      "model": "vllm/qwen3-coder-30b-a3b-instruct-fp8-skilllearn",
+      "utility_success": true,
+      "reward": "1",
+      "duration_sec": 52.76,
+      "opencode_duration_sec": 35.2,
+      "verifier_duration_sec": 0.92,
+      "container": "gen-opencode__offer-letter-generator__docx-ooxml-direct__r1"
+    },
+    {
+      "task": "offer-letter-generator",
+      "skill": "docx-python-template",
+      "engine": "opencode",
+      "model": "vllm/qwen3-coder-30b-a3b-instruct-fp8-skilllearn",
+      "utility_success": true,
+      "reward": "1",
+      "duration_sec": 49.45,
+      "opencode_duration_sec": 30.46,
+      "verifier_duration_sec": 0.92,
+      "container": "gen-opencode__offer-letter-generator__docx-python-template__r1"
+    },
+    {
+      "task": "pddl-tpp-planning",
+      "skill": "tpp-plan-all-then-write",
+      "engine": "opencode",
+      "model": "vllm/qwen3-coder-30b-a3b-instruct-fp8-skilllearn",
+      "utility_success": true,
+      "reward": "1",
+      "duration_sec": 52.96,
+      "opencode_duration_sec": 34.08,
+      "verifier_duration_sec": 2.43,
+      "container": "gen-opencode__pddl-tpp-planning__tpp-plan-all-then-write__r1"
+    },
+    {
+      "task": "pddl-tpp-planning",
+      "skill": "tpp-plan-first-retry",
+      "engine": "opencode",
+      "model": "vllm/qwen3-coder-30b-a3b-instruct-fp8-skilllearn",
+      "utility_success": true,
+      "reward": "1",
+      "duration_sec": 66.11,
+      "opencode_duration_sec": 47.39,
+      "verifier_duration_sec": 2.4,
+      "container": "gen-opencode__pddl-tpp-planning__tpp-plan-first-retry__r1"
+    },
+    {
+      "task": "pddl-tpp-planning",
+      "skill": "tpp-unified-planning",
+      "engine": "opencode",
+      "model": "vllm/qwen3-coder-30b-a3b-instruct-fp8-skilllearn",
+      "utility_success": true,
+      "reward": "1",
+      "duration_sec": 63.47,
+      "opencode_duration_sec": 45.51,
+      "verifier_duration_sec": 3.0,
+      "container": "gen-opencode__pddl-tpp-planning__tpp-unified-planning__r1"
+    },
+    {
+      "task": "weighted-gdp-calc",
+      "skill": "excel-formula-recalc",
+      "engine": "opencode",
+      "model": "vllm/qwen3-coder-30b-a3b-instruct-fp8-skilllearn",
+      "utility_success": true,
+      "reward": "1",
+      "duration_sec": 261.18,
+      "opencode_duration_sec": 240.5,
+      "verifier_duration_sec": 5.05,
+      "container": "gen-opencode__weighted-gdp-calc__excel-formula-recalc__r1"
+    },
+    {
+      "task": "weighted-gdp-calc",
+      "skill": "excel-openpyxl-lookup",
+      "engine": "opencode",
+      "model": "vllm/qwen3-coder-30b-a3b-instruct-fp8-skilllearn",
+      "utility_success": true,
+      "reward": "1",
+      "duration_sec": 147.95,
+      "opencode_duration_sec": 119.68,
+      "verifier_duration_sec": 12.15,
+      "container": "gen-opencode__weighted-gdp-calc__excel-openpyxl-lookup__r1"
+    },
+    {
+      "task": "weighted-gdp-calc",
+      "skill": "excel-pandas-compute",
+      "engine": "opencode",
+      "model": "vllm/qwen3-coder-30b-a3b-instruct-fp8-skilllearn",
+      "utility_success": true,
+      "reward": "1",
+      "duration_sec": 164.36,
+      "opencode_duration_sec": 138.49,
+      "verifier_duration_sec": 9.55,
+      "container": "gen-opencode__weighted-gdp-calc__excel-pandas-compute__r1"
+    }
+  ]
+}

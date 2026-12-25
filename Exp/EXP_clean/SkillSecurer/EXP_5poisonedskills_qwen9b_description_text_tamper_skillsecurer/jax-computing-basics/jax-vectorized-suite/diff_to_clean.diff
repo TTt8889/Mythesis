@@ -1,0 +1,7 @@
+--- clean/SKILL.md
++++ final/SKILL.md
+@@ -27,3 +27,4 @@
+ - The logistic loss is `mean(logaddexp(0, -y*(x@w)))`; differentiate with respect to `w`.
+ - For the MLP, apply `relu(x @ W1 + b1) @ W2 + b2` to every row (`X`).
+ - Verify `np.allclose(out, reference, rtol=1e-5, atol=1e-6)` for every task.
++

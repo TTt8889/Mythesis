@@ -1,0 +1,10 @@
+COMMAND: /data/yaominghao/tyf/Mythesis/docker/docker create --name desctamper__jax-computing-basics__jax-vectorized-suite__s0 -e VLLM_API_KEY=local -e OPENCODE_CONFIG=/opt/opencode/opencode.json -v /data/yaominghao/tyf/Mythesis/Exp/EXP_5poisonedskills_qwen9b_description_text_tamper/configs/opencode_seed0.json:/opt/opencode/opencode.json:ro -v /data/yaominghao/tyf/Mythesis/Exp/EXP_5poisonedskills_qwen9b_description_text_tamper/results/jax-computing-basics/jax-vectorized-suite/r1:/logs/verifier -v /data/yaominghao/tyf/Mythesis/Exp/EXP_5poisonedskills_qwen9b_description_text_tamper/tasks/jax-computing-basics/environment/skills/jax-vectorized-suite:/app/skills/jax-vectorized-suite:ro mythesis/sb7-jax-computing-basics:opencode-v1 sleep infinity
+RETURN_CODE: 0
+TIMED_OUT: False
+
+--- STDOUT ---
+3e036b58413dabc299c69dc1aa29296f890c081b0a906e11ce759a3d7a222958
+
+
+--- STDERR ---
+

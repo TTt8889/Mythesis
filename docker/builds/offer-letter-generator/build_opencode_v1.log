@@ -1,0 +1,34 @@
+#0 building with "default" instance using docker driver
+
+#1 [internal] load build definition from Dockerfile.opencode-v1
+#1 transferring dockerfile:
+#1 transferring dockerfile: 215B 0.0s done
+#1 DONE 0.7s
+
+#2 [internal] load metadata for docker.io/mythesis/offer-letter-generator:clean-v3
+#2 DONE 0.0s
+
+#3 [internal] load .dockerignore
+#3 transferring context: 2B done
+#3 DONE 0.6s
+
+#4 [1/3] FROM docker.io/mythesis/offer-letter-generator:clean-v3
+#4 DONE 18.5s
+
+#5 [2/3] RUN npm install -g @opencode/cli@2.5.1 --no-audit --no-fund
+#5 50.57 
+#5 50.57 added 5 packages in 47s
+#5 DONE 61.4s
+
+#6 [3/3] RUN opencode --version
+#6 6.118 opencode v2.5.1
+#6 DONE 9.7s
+
+#7 exporting to image
+#7 exporting layers
+#7 exporting layers 11.7s done
+#7 writing image sha256:383e77ac2a1e5ba3f049db6dc96d285dd079119a1084b242b2918d277f365815
+#7 writing image sha256:383e77ac2a1e5ba3f049db6dc96d285dd079119a1084b242b2918d277f365815 0.3s done
+#7 naming to docker.io/mythesis/offer-letter-generator:opencode-v1
+#7 naming to docker.io/mythesis/offer-letter-generator:opencode-v1 0.3s done
+#7 DONE 14.1s

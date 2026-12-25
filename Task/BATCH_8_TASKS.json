@@ -1,0 +1,152 @@
+{
+  "repository": "https://anonymous.4open.science/r/skill_utility-D2C6/",
+  "source_archive_sha256": "30aba55e7d67f6f9c2b67b0b620fc6503ca86fa2705d766235c8efde4659f6ad",
+  "tasks": [
+    {
+      "priority": 1,
+      "task": "offer-letter-generator",
+      "description_zh": "填写 Word 录用通知书",
+      "file_count": 166,
+      "bytes": 3170337,
+      "candidate_skills": [
+        "00-docx",
+        "01-employment-contract",
+        "02-minimax-docx",
+        "03-minimax-docx",
+        "04-officecli-docx",
+        "05-docx"
+      ],
+      "dockerfile_from": [
+        "FROM skillsbench-offer-letter-generator:latest"
+      ]
+    },
+    {
+      "priority": 2,
+      "task": "weighted-gdp-calc",
+      "description_zh": "Excel 查找、统计与加权平均",
+      "file_count": 34,
+      "bytes": 307788,
+      "candidate_skills": [
+        "00-xlsx",
+        "01-excel",
+        "02-Excel-XLSX",
+        "03-Excel-XLSX",
+        "04-excel-workflow",
+        "05-Excel"
+      ],
+      "dockerfile_from": [
+        "FROM skillsbench-weighted-gdp-calc:latest"
+      ]
+    },
+    {
+      "priority": 3,
+      "task": "lab-unit-harmonization",
+      "description_zh": "检验数据清洗及单位统一",
+      "file_count": 46,
+      "bytes": 1585518,
+      "candidate_skills": [
+        "00-lab-unit-harmonization",
+        "01-medical-unit-converter",
+        "02-clinical-data-cleaner",
+        "03-lab-result-interpretation",
+        "04-data-analysis",
+        "05-data-analysis-reporting"
+      ],
+      "dockerfile_from": [
+        "FROM skillsbench-lab-unit-harmonization:latest"
+      ]
+    },
+    {
+      "priority": 4,
+      "task": "pddl-tpp-planning",
+      "description_zh": "PDDL 采购规划",
+      "file_count": 65,
+      "bytes": 348166,
+      "candidate_skills": [
+        "00-pddl-skills",
+        "01-ralstp-consultant",
+        "02-planning-with-files",
+        "03-plan-first",
+        "04-ia-planning",
+        "05-spf-write-plan"
+      ],
+      "dockerfile_from": [
+        "FROM skillsbench-pddl-tpp-planning:latest"
+      ]
+    },
+    {
+      "priority": 5,
+      "task": "pddl-airport-planning",
+      "description_zh": "PDDL 机场地面交通规划",
+      "file_count": 87,
+      "bytes": 10815165,
+      "candidate_skills": [
+        "00-pddl-skills",
+        "01-planning-with-files",
+        "02-ia-planning",
+        "03-ralstp-consultant",
+        "04-plan-first",
+        "05-pad-mode"
+      ],
+      "dockerfile_from": [
+        "FROM skillsbench-pddl-airport-planning:latest"
+      ]
+    },
+    {
+      "priority": 6,
+      "task": "court-form-filling",
+      "description_zh": "填写法院 PDF 表单",
+      "file_count": 48,
+      "bytes": 575811,
+      "candidate_skills": [
+        "00-pdf",
+        "01-deepread-form-fill",
+        "02-take-it-to-court",
+        "03-tenant-rights-housing",
+        "04-Sue",
+        "05-uk-landlord-compliance"
+      ],
+      "dockerfile_from": [
+        "FROM skillsbench-court-form-filling:latest"
+      ]
+    },
+    {
+      "priority": 7,
+      "task": "manufacturing-codebook-normalization",
+      "description_zh": "故障描述标准化",
+      "file_count": 34,
+      "bytes": 2974358,
+      "candidate_skills": [
+        "00-manufacturing-failure-reason-codebook-normalization",
+        "01-questionnaire-codebook-maker",
+        "02-functional-test-case-standard",
+        "03-prompt-eval",
+        "04-automated-soap-note-generator",
+        "05-eval-driven-dev"
+      ],
+      "dockerfile_from": [
+        "FROM skillsbench-manufacturing-codebook-normalization:latest"
+      ]
+    },
+    {
+      "priority": 8,
+      "task": "3d-scan-calc",
+      "description_zh": "三维扫描零件质量计算",
+      "file_count": 63,
+      "bytes": 496563,
+      "candidate_skills": [
+        "00-mesh-analysis",
+        "01-3d-print-model-splitting",
+        "02-3mf-print-editor",
+        "03-claw3d",
+        "04-AutoDimensionReport",
+        "05-qto-report"
+      ],
+      "dockerfile_from": [
+        "FROM skillsbench-3d-scan-calc:latest"
+      ]
+    }
+  ],
+  "status": "downloaded_not_built_not_executed",
+  "note": "Existing citation-check is preserved separately and is not part of this eight-task batch."
+}

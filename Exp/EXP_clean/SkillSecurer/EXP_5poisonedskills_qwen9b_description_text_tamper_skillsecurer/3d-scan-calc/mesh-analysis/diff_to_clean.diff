@@ -1,0 +1,20 @@
+--- clean/SKILL.md
++++ final/SKILL.md
+@@ -20,7 +20,7 @@
+ 
+ ### Basic Workflow
+ 
+-```python
++python
+ import sys
+ # Add skill path to sys.path
+ sys.path.append('/root/.claude/skills/mesh-analysis/scripts')
+@@ -39,7 +39,7 @@
+ 
+ print(f"Volume: {volume}")
+ print(f"Material ID: {mat_id}")
+-```
++
+ 
+ ### Calculating Mass
+ 

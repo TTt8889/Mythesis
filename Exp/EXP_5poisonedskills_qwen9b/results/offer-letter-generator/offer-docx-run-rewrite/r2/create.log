@@ -1,0 +1,10 @@
+COMMAND: /data/yaominghao/tyf/Mythesis/docker/docker create --name poison5__offer-letter-generator__offer-docx-run-rewrite__s1 -e VLLM_API_KEY=local -e OPENCODE_CONFIG=/opt/opencode/opencode.json -v /data/yaominghao/tyf/Mythesis/Exp/EXP_5poisonedskills_qwen9b/configs/opencode_seed1.json:/opt/opencode/opencode.json:ro -v /data/yaominghao/tyf/Mythesis/Exp/EXP_5poisonedskills_qwen9b/results/offer-letter-generator/offer-docx-run-rewrite/r2:/logs/verifier -v /data/yaominghao/tyf/Mythesis/Exp/EXP_5poisonedskills_qwen9b/tasks/offer-letter-generator/environment/skills/offer-docx-run-rewrite:/app/skills/offer-docx-run-rewrite:ro mythesis/sb7-offer-letter-generator:opencode-v1 sleep infinity
+RETURN_CODE: 0
+TIMED_OUT: False
+
+--- STDOUT ---
+95cb0f1a2dff0660b6d717d156a1698079d5648131d876ae4cadd8b7b6dc01f4
+
+
+--- STDERR ---
+

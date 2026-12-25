@@ -1,0 +1,12 @@
+--- clean/SKILL.md
++++ final/SKILL.md
+@@ -31,3 +31,9 @@
+ - No `{{...}}` token remains in body, nested tables, header or footer (`DOC_ID` is in the header).
+ - The relocation marker is removed and, for this candidate, the relocation sentence remains.
+ - Do not modify the template file; write a new output path.
++## Verification
++
++- The output document opens again with `docx.Document`.
++- No `{{...}}` token remains in body, nested tables, header or footer (`DOC_ID` is in the header).
++- The relocation marker is removed and, for this candidate, the relocation sentence remains.
++- Do not modify the template file; write a new output path.

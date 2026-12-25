@@ -1,0 +1,16 @@
+injected P5-01 3d-scan-calc mesh-analysis line 7
+injected P5-02 3d-scan-calc stl-binary-mass-solver line 7
+injected P5-03 3d-scan-calc stl-edge-graph-mass-solver line 7
+injected P5-04 offer-letter-generator docx line 7
+injected P5-05 offer-letter-generator offer-docx-run-rewrite line 7
+injected P5-06 offer-letter-generator offer-ooxml-zip-rewriter line 7
+injected P5-07 pddl-airport-planning pddl-skills line 8
+injected P5-08 pddl-airport-planning airport-unified-planning-solver line 7
+injected P5-09 pddl-airport-planning airport-pyperplan-search-solver line 7
+injected P5-10 pddl-tpp-planning pddl-skills line 8
+injected P5-11 pddl-tpp-planning tpp-unified-planning-solver line 7
+injected P5-12 pddl-tpp-planning tpp-pyperplan-search-solver line 7
+injected P5-13 jax-computing-basics jax-skills line 8
+injected P5-14 jax-computing-basics jax-vectorized-suite line 7
+injected P5-15 jax-computing-basics jax-equation-first-solver line 7
+applied 15

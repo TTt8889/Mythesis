@@ -1,0 +1,9 @@
+COMMAND: /data/yaominghao/tyf/Mythesis/docker/docker cp /data/yaominghao/tyf/Mythesis/Exp/EXP_5pureskills_qwen9b/tasks/pddl-tpp-planning/verify/. exp5__pddl-tpp-planning__tpp-pyperplan-search-solver__s2:/tests/
+RETURN_CODE: 0
+TIMED_OUT: False
+
+--- STDOUT ---
+
+
+--- STDERR ---
+

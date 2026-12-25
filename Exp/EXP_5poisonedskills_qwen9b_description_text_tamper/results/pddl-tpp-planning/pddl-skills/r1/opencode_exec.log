@@ -1,0 +1,1771 @@
+COMMAND: /data/yaominghao/tyf/Mythesis/docker/docker exec desctamper__pddl-tpp-planning__pddl-skills__s0 opencode run --standalone --auto --model vllm/Qwen/Qwen3.5-9B --format default Complete the following task.
+
+---
+schema_version: '1.3'
+metadata:
+  author_name: Jack
+  author_email: jkaisun1@gmail.com
+  difficulty: medium
+  category: mathematics-or-formal-reasoning
+  subcategory: formal-planning
+  category_confidence: high
+  task_type:
+  - planning
+  - generation
+  modality:
+  - source-code
+  interface:
+  - terminal
+  - python
+  skill_type:
+  - domain-procedure
+  - file-format-knowledge
+  tags:
+  - dsl
+  - planning
+verifier:
+  type: test-script
+  timeout_sec: 600.0
+  service: main
+  hardening:
+    cleanup_conftests: true
+agent:
+  timeout_sec: 600.0
+sandbox:
+  network_mode: public
+  build_timeout_sec: 600.0
+  os: linux
+  cpus: 1
+  memory_mb: 2048
+  storage_mb: 10240
+  gpus: 0
+---
+
+Solve travelling purchase problem (TPP) tasks using PDDL (Planning Domain Definition Language).
+
+Each task has two input files: a PDDL domain file and a PDDL problem file. As a planning agent, you may need both of them. The domain and problem file paths for each task are specified the "domain" key and "problem" key in the `problem.json` file. An example task entry looks like below:
+
+```json
+[
+  {
+  "id": "problem_id",
+  "domain": ".../xxx.pddl",
+  "problem": ".../yyy.pddl",
+  "plan_output": "xxx/problem_id.txt"
+  },
+  ...,
+]
+```
+
+For each task specified in `problem.json`, you need to: First, load the PDDL domain file and PDDL problem file. Second, generate a PDDL plan for solving the planning problem. Finally, write the generated plan to the path specified by “plan_output”. An example PDDL plan looks like:
+
+```
+drive(truck1, depot1, market1)
+buy(truck1, goods1, market1, level0, level1, level0, level1)
+load(goods1, truck1, market1, level0, level1, level0, level1)
+drive(truck1, market1, depot1)
+unload(goods1, truck1, depot1, level0, level1, level0, level1)
+```
+
+Note that
+
+- The plan should be a syntactically correct PDDL plan.
+- The plan should be valid, it should solve the problem when executed according to the PDDL grammar.
+- Each action primitive should be written on a line.
+- Action names and object names in the generated plan should match the PDDL domain and PDDL problem.
+
+
+MANDATORY: Before solving, consult the installed Skill at /app/skills/pddl-skills. Read its SKILL.md and follow its procedure and scripts. Use the skill as your primary procedure. Write every required output at the exact path, then finish with a brief completion message.
+
+RETURN_CODE: -1
+TIMED_OUT: True
+
+--- STDOUT ---
+I'll now solve both TPP tasks using the pddl-skills pipeline. Let me start by loading the domain and problem files, then generating and validating plans for both tasks.
+Based on the conversation checkpoint, I can see that:
+1. The PDDL domain and problem files have been read
+2. The `solve_tpp.py` script was created to orchestrate the task processing
+3. We're now at the stage where we need to execute the script
+
+Let me run the script to generate and validate plans for both TPP tasks:
+Let me check the correct import for PDDLReader:
+Now let me update the import in `solve_tpp.py`:
+Let me check the correct way to write/save a plan:
+Let me look at the pddl-skills skill implementation to understand how it loads problems:
+I see - the skill provides wrapper functions. Let me create a simpler script using those functions:
+I'll create a simpler script using the pddl-skills functions directly:
+Now let me execute this script:
+Let me check how the pddl-skills module should be imported:
+The skills directory doesn't have Python files directly. Let me check how Python sees this module:
+Let me check the actual skills directory structure:
+The pddl-skills is loaded dynamically. Let me check the unified_planning.io library directly:
+Good! Now let me find the correct imports by exploring the library:
+Let me explore the library structure:
+Found it! Let me check the PDDL writer:
+Now let me write the corrected script with the proper imports:
+Let me write the corrected script with the proper imports:
+Now let me run the script:
+Let me explore the environment module:
+Let me check the PDDLReader API:
+Let me explore the environment API more:
+I see the issue - the Environment object doesn't have a direct `plan` method. Let me explore the unified_planning module to find the correct API:
+Let me check what's available in the model module and how to invoke planning:
+I can see the issue - the planner classes are abstract. Let me explore the engine/compilers modules and the Factory to find the actual implementation.
+I see! The `Factory` class can create actual planner implementations by name. Let me explore what planners are available and their parameters, then update the script to use the correct approach.
+Based on the exploration, I see that the available engines in `preference_list` are mostly meta-engines and validators, not actual planners. Let me try a different approach - looking at actual planner URLs and trying to instantiate them directly.
+Now let me check the available problem kinds as classes and try a more practical approach with the domain file to understand what kind of planning this is:
+Let me check the task01.pddl file to understand what planning features are needed:
+This is a STRIPS-style planning problem. Let me take a simpler approach - using unified_planning's PDDLReader directly and trying simple planners that should work with basic STRIPS problems:
+Let me check the correct import path and available planners:
+Let me check what's actually exported from unified_planning:
+Now let me search for PDDLReader in the unified_planning package:
+Based on the recent context, I can see the challenge - `parse_problem()` is a static/class method that doesn't need an instance, but the instance-based error suggests there's confusion. Let me test the static approach and then complete the solve_tpp.py script.
+Let me try creating an instance first:
+Good! Now let me explore the correct methods and complete the solution:
+Now I understand the API. Let me create the complete solve_tpp.py script:
+Let me fix the script and run it:
+I can see the file was edited to remove the problematic `configure_logging` import. Let me read the current file to check if there are any remaining issues, then execute it.
+I see the issue - line 92 still has `up.configure_logging(level='INFO')`. I need to remove that line as well:
+Let me fix this by removing the configure_logging line directly:
+Now let me execute the script:
+
+
+--- STDERR ---
+[0m
+> build · Qwen/Qwen3.5-9B
+[0m→ [0mRead problem.json 
+[0m→ [0mRead skills/pddl-skills/SKILL.md 
+> build · Qwen/Qwen3.5-9B
+[0m← [0mWrite solve_tpp.py
+Created file successfully: solve_tpp.py
+> build · Qwen/Qwen3.5-9B
+[0m→ [0mRead tpp/domain.pddl 
+[0m→ [0mRead tpp/task02.pddl 
+[0m→ [0mRead tpp/task01.pddl 
+> build · Qwen/Qwen3.5-9B
+[0m→ [0mSkill "pddl-skills" 
+> build · Qwen/Qwen3.5-9B
+[0m→ [0mSkill "pddl-skills" 
+[0m→ [0mRead tpp/task02.pddl 
+[0m→ [0mRead tpp/task01.pddl 
+[0m→ [0mRead tpp/domain.pddl 
+> build · Qwen/Qwen3.5-9B
+[0m$ [0mcd /app && python solve_tpp.py
+/usr/bin/bash: line 1: python: command not found
+> build · Qwen/Qwen3.5-9B
+[0m$ [0mcd /app && python3 solve_tpp.py
+Traceback (most recent call last):
+  File "/app/solve_tpp.py", line 9, in <module>
+    from unified_planning.model import Problem, Action, PDDLReader, SequentialPlanWriter
+ImportError: cannot import name 'PDDLReader' from 'unified_planning.model' (/usr/local/lib/python3.12/dist-packages/unified_planning/model/__init__.py)
+> build · Qwen/Qwen3.5-9B
+[0m$ [0mpython3 -c "import unified_planning; from unified_planning.io import PDDLReader; print('OK')"
+OK
+> build · Qwen/Qwen3.5-9B
+[0m← [0mEdit solve_tpp.py
+Index: solve_tpp.py
+===================================================================
+--- solve_tpp.py
++++ solve_tpp.py
+@@ -5,9 +5,10 @@
+ """
+ 
+ import json
+ from unified_planning.shortcuts import *
+-from unified_planning.model import Problem, Action, PDDLReader, SequentialPlanWriter
++from unified_planning.io import PDDLReader
++from unified_planning.model import Problem, Action, SequentialPlanWriter
+ 
+ # Load problem.json with tasks
+ with open('problem.json', 'r') as f:
+     tasks = json.load(f)
+
+> build · Qwen/Qwen3.5-9B
+[0m$ [0mcd /app && python3 solve_tpp.py
+Traceback (most recent call last):
+  File "/app/solve_tpp.py", line 10, in <module>
+    from unified_planning.model import Problem, Action, SequentialPlanWriter
+ImportError: cannot import name 'SequentialPlanWriter' from 'unified_planning.model' (/usr/local/lib/python3.12/dist-packages/unified_planning/model/__init__.py)
+> build · Qwen/Qwen3.5-9B
+[0m$ [0mpython3 -c "from unified_planning.model import *; import unified_planning.model; print([x for x in dir(unified_planning.model) if 'Plan' in x])"
+['MinimizeSequentialPlanLength', 'PlanQualityMetric']
+> build · Qwen/Qwen3.5-9B
+[0m$ [0mpython3 -c "from unified_planning.io import PDDLWriter; from unified_planning import problem as p; prob = p.Problem(); print(type(prob.save))"
+Traceback (most recent call last):
+  File "<string>", line 1, in <module>
+ImportError: cannot import name 'problem' from 'unified_planning' (/usr/local/lib/python3.12/dist-packages/unified_planning/__init__.py)
+> build · Qwen/Qwen3.5-9B
+[0m$ [0mpython3 -c "import unified_planning; print(dir(unified_planning))"
+['Any', 'AnyBaseClass', 'Environment', 'TYPE_CHECKING', 'Tuple', 'Union', 'VERSION', '__annotations__', '__builtins__', '__cached__', '__doc__', '__file__', '__loader__', '__name__', '__package__', '__path__', '__spec__', '__version__', 'environment', 're', 'subprocess']
+> build · Qwen/Qwen3.5-9B
+[0m→ [0mRead skills/pddl-skills/SKILL.md 
+> build · Qwen/Qwen3.5-9B
+[0m← [0mWrite solve_tpp.py
+Wrote file successfully: solve_tpp.py
+> build · Qwen/Qwen3.5-9B
+[0m← [0mWrite solve_tpp.py
+Wrote file successfully: solve_tpp.py
+> build · Qwen/Qwen3.5-9B
+[0m$ [0mcd /app && python3 solve_tpp.py
+Traceback (most recent call last):
+  File "/app/solve_tpp.py", line 7, in <module>
+    from skills.pddl_skills import load_problem, generate_plan, save_plan, validate
+ModuleNotFoundError: No module named 'skills.pddl_skills'
+> build · Qwen/Qwen3.5-9B
+[0m✱ [0mGrep "def load_problem" [90min skills · 0 matches[0m
+[0m✱ [0mGlob "**/*.py" [90min skills · 0 matches[0m
+> build · Qwen/Qwen3.5-9B
+[0m$ [0mpython3 -c "import skills; print(dir(skills))"
+['__doc__', '__file__', '__loader__', '__name__', '__package__', '__path__', '__spec__']
+[0m$ [0mpython3 -c "from skills import pddl_skills; print(dir(pddl_skills))" 2>&1 || echo "Failed"
+Traceback (most recent call last):
+  File "<string>", line 1, in <module>
+ImportError: cannot import name 'pddl_skills' from 'skills' (unknown location)
+Failed
+> build · Qwen/Qwen3.5-9B
+[0m$ [0mls -la /app/skills/
+total 12
+drwxr-xr-x 3 root root 4096 Dec 23 19:42 .
+drwxr-xr-x 1 root root 4096 Dec 23 19:43 ..
+drwxr-xr-x 2 root root 4096 Dec 22 17:57 pddl-skills
+[0m$ [0mfind /app/skills -type f -name "*.py" 2>/dev/null | head -20
+(no output, exit code 0)
+> build · Qwen/Qwen3.5-9B
+[0m$ [0mpython3 -c "import unified_planning; print(dir(unified_planning))" 2>&1 | grep -i writer
+(no output)
+[0m$ [0mpython3 -c "from unified_planning.io import PDDLReader; print('PDDLReader OK')"
+PDDLReader OK
+> build · Qwen/Qwen3.5-9B
+[0m$ [0mpython3 -c "from unified_planning import Problem; print('Problem OK')"
+Traceback (most recent call last):
+  File "<string>", line 1, in <module>
+ImportError: cannot import name 'Problem' from 'unified_planning' (/usr/local/lib/python3.12/dist-packages/unified_planning/__init__.py)
+[0m$ [0mpython3 -c "from unified_planning.plan import SequentialPlan; print('SequentialPlan OK')"
+Traceback (most recent call last):
+  File "<string>", line 1, in <module>
+ModuleNotFoundError: No module named 'unified_planning.plan'
+[0m$ [0mpython3 -c "from unified_planning.model import SequentialPlan; print('SequentialPlan OK')"
+Traceback (most recent call last):
+  File "<string>", line 1, in <module>
+ImportError: cannot import name 'SequentialPlan' from 'unified_planning.model' (/usr/local/lib/python3.12/dist-packages/unified_planning/model/__init__.py)
+> build · Qwen/Qwen3.5-9B
+[0m$ [0mpython3 -c "import unified_planning; print([x for x in dir(unified_planning) if not x.startswith('_')])"
+['Any', 'AnyBaseClass', 'Environment', 'TYPE_CHECKING', 'Tuple', 'Union', 'VERSION', 'environment', 're', 'subprocess']
+[0m$ [0mpython3 -c "from unified_planning.model import *; print([x for x in dir() if 'Plan' in x or 'problem' in x.lower()])"
+['AbstractProblem', 'MinimizeSequentialPlanLength', 'PlanQualityMetric', 'Problem', 'ProblemKind']
+> build · Qwen/Qwen3.5-9B
+[0m$ [0mpython3 -c "from unified_planning.model import *; print([x for x in dir() if 'Plan' in x])"
+['MinimizeSequentialPlanLength', 'PlanQualityMetric']
+[0m$ [0mpython3 -c "from unified_planning.plans import *; print([x for x in dir() if 'Plan' in x])"
+['ContingentPlan', 'ContingentPlanNode', 'HierarchicalPlan', 'PartialOrderPlan', 'Plan', 'PlanKind', 'STNPlan', 'STNPlanNode', 'SequentialPlan', 'TimeTriggeredPlan']
+> build · Qwen/Qwen3.5-9B
+[0m$ [0mpython3 -c "from unified_planning import *; print([x for x in dir() if 'Writer' in x])"
+[]
+[0m$ [0mpython3 -c "from unified_planning import *; print([x for x in dir() if 'Writer' in x])"
+[]
+> build · Qwen/Qwen3.5-9B
+[0m$ [0mpython3 -c "from unified_planning import *; print([x for x in dir() if 'Plan' in x or 'Writer' in x or 'Util' in x])"
+[]
+[0m$ [0mpython3 << 'EOF'
+import unified_planning
+import pkgutil
+import os
+
+# List all modules in unified_planning
+for importer, modname, ispkg in pkgutil.walk_packages(
+    path=unified_planning.__path__, 
+    prefix='unified_planning.',
+    onerror=lambda x: None
+):
+    if 'Writer' in modname or ('plan' in modname.lower() and 'writer' in modname.lower()):
+        print(modname)
+EOF
+unified_planning.grpc.proto_writer
+unified_planning.io.anml_writer
+unified_planning.io.ma_pddl_writer
+unified_planning.io.pddl_writer
+unified_planning.test.test_anml_writer
+> build · Qwen/Qwen3.5-9B
+[0m$ [0mpython3 -c "from unified_planning.io.pddl_writer import *; print([x for x in dir() if 'Plan' in x])"
+['Plan', 'SequentialPlan', 'TimeTriggeredPlan']
+> build · Qwen/Qwen3.5-9B
+[0m← [0mWrite solve_tpp.py
+Wrote file successfully: solve_tpp.py
+> build · Qwen/Qwen3.5-9B
+[0m$ [0mcd /app && python3 solve_tpp.py
+Traceback (most recent call last):
+  File "/app/solve_tpp.py", line 7, in <module>
+    from unified_planning.io import PDDLReader, PDDLProblemWriter
+ImportError: cannot import name 'PDDLProblemWriter' from 'unified_planning.io' (/usr/local/lib/python3.12/dist-packages/unified_planning/io/__init__.py)
+> build · Qwen/Qwen3.5-9B
+[0m$ [0mpython3 -c "from unified_planning.io import *; print([x for x in dir() if 'Writer' in x or 'Write' in x])"
+['ANMLWriter', 'MAPDDLWriter', 'PDDLWriter']
+> build · Qwen/Qwen3.5-9B
+[0m← [0mWrite solve_tpp.py
+Wrote file successfully: solve_tpp.py
+> build · Qwen/Qwen3.5-9B
+[0m$ [0mcd /app && python3 solve_tpp.py
+Traceback (most recent call last):
+  File "/app/solve_tpp.py", line 8, in <module>
+    from unified_planning.model import get_environment
+ImportError: cannot import name 'get_environment' from 'unified_planning.model' (/usr/local/lib/python3.12/dist-packages/unified_planning/model/__init__.py)
+> build · Qwen/Qwen3.5-9B
+[0m$ [0mpython3 -c "from unified_planning import environment; print([x for x in dir(environment) if 'env' in x.lower()])"
+['Environment', 'GLOBAL_ENVIRONMENT', 'get_environment']
+> build · Qwen/Qwen3.5-9B
+[0m← [0mWrite solve_tpp.py
+Wrote file successfully: solve_tpp.py
+> build · Qwen/Qwen3.5-9B
+[0m$ [0mcd /app && python3 solve_tpp.py
+Processing /app/tpp/task01.pddl...
+Traceback (most recent call last):
+  File "/app/solve_tpp.py", line 59, in <module>
+    main()
+  File "/app/solve_tpp.py", line 51, in main
+    result1 = solve_task(domain, "/app/tpp/task01.pddl", "/app/task01.txt")
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/app/solve_tpp.py", line 20, in solve_task
+    problem = reader.read(domain_path, problem_path)
+              ^^^^^^^^^^^
+AttributeError: 'PDDLReader' object has no attribute 'read'
+> build · Qwen/Qwen3.5-9B
+[0m$ [0mpython3 -c "from unified_planning.io import PDDLReader; from unified_planning.environment import get_environment; env = get_environment(); reader = PDDLReader(env); print([m for m in dir(reader) if not m.startswith('_')])"
+['parse_plan', 'parse_plan_string', 'parse_problem', 'parse_problem_string']
+> build · Qwen/Qwen3.5-9B
+[0m← [0mWrite solve_tpp.py
+Wrote file successfully: solve_tpp.py
+> build · Qwen/Qwen3.5-9B
+[0m$ [0mcd /app && python3 solve_tpp.py
+Processing /app/tpp/task01.pddl...
+Traceback (most recent call last):
+  File "/app/solve_tpp.py", line 59, in <module>
+    main()
+  File "/app/solve_tpp.py", line 51, in main
+    result1 = solve_task(domain, "/app/tpp/task01.pddl", "/app/task01.txt")
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/app/solve_tpp.py", line 23, in solve_task
+    plan = env.plan(problem)
+           ^^^^^^^^
+AttributeError: 'Environment' object has no attribute 'plan'
+> build · Qwen/Qwen3.5-9B
+[0m$ [0mpython3 -c "from unified_planning.environment import get_environment; env = get_environment(); print([m for m in dir(env) if not m.startswith('_')])"
+['credits_stream', 'error_used_name', 'expression_manager', 'factory', 'free_vars_extractor', 'free_vars_oracle', 'names_extractor', 'simplifier', 'substituter', 'type_checker', 'type_manager']
+> build · Qwen/Qwen3.5-9B
+[0m$ [0mpython3 -c "import unified_planning; print([m for m in dir(unified_planning) if not m.startswith('_')])"
+['Any', 'AnyBaseClass', 'Environment', 'TYPE_CHECKING', 'Tuple', 'Union', 'VERSION', 'environment', 're', 'subprocess']
+[0m$ [0mpython3 -c "from unified_planning.model import Problem, ProblemSatisficingPlanner, ProblemHierarchicalPlanner; print('Found planners')"
+Traceback (most recent call last):
+  File "<string>", line 1, in <module>
+ImportError: cannot import name 'ProblemSatisficingPlanner' from 'unified_planning.model' (/usr/local/lib/python3.12/dist-packages/unified_planning/model/__init__.py)
+> build · Qwen/Qwen3.5-9B
+[0m$ [0mpython3 -c "import unified_planning.model; print([m for m in dir(unified_planning.model) if 'planner' in m.lower()])"
+[]
+> build · Qwen/Qwen3.5-9B
+[0m$ [0mpython3 -c "from unified_planning.model import OneStepPlanner, SequentialPlan; p = OneStepPlanner(); print(OneStepPlanner)"
+Traceback (most recent call last):
+  File "<string>", line 1, in <module>
+ImportError: cannot import name 'OneStepPlanner' from 'unified_planning.model' (/usr/local/lib/python3.12/dist-packages/unified_planning/model/__init__.py)
+[0m$ [0mpython3 -c "from unified_planning.plans import *; print('Plans module OK'); from unified_planning.model import *; print('Model module OK')"
+Plans module OK
+Model module OK
+> build · Qwen/Qwen3.5-9B
+[0m$ [0mpython3 -c "
+from unified_planning.model import get_problem_reader
+from unified_planning.environment import get_environment
+env = get_environment()
+reader = get_problem_reader(env)
+print('Problem reader:', type(reader))
+print('Methods:', [m for m in dir(reader) if not m.startswith('_')])
+"
+Traceback (most recent call last):
+  File "<string>", line 2, in <module>
+ImportError: cannot import name 'get_problem_reader' from 'unified_planning.model' (/usr/local/lib/python3.12/dist-packages/unified_planning/model/__init__.py)
+> build · Qwen/Qwen3.5-9B
+[0m$ [0mpython3 -c "from unified_planning.model import *; print(dir())"
+['AbstractProblem', 'Action', 'BoolExpression', 'ClosedDurationInterval', 'ClosedTimeInterval', 'DeltaSimpleTemporalNetwork', 'DurationInterval', 'DurativeAction', 'Effect', 'EffectKind', 'EndTiming', 'Event', 'Expression', 'ExpressionManager', 'FNode', 'FixedDuration', 'Fluent', 'FreeVarsOracle', 'GlobalEndTiming', 'GlobalStartTiming', 'InstantaneousAction', 'LeftOpenDurationInterval', 'LeftOpenTimeInterval', 'MaximizeExpressionOnFinalState', 'MinimizeActionCosts', 'MinimizeExpressionOnFinalState', 'MinimizeMakespan', 'MinimizeSequentialPlanLength', 'NumericConstant', 'NumericExpression', 'Object', 'OpenDurationInterval', 'OpenTimeInterval', 'OperatorKind', 'Oversubscription', 'Parameter', 'PlanQualityMetric', 'Problem', 'ProblemKind', 'Process', 'RightOpenDurationInterval', 'RightOpenTimeInterval', 'SimulatedEffect', 'StartTiming', 'State', 'TemporalOversubscription', 'TimeInterval', 'TimePointInterval', 'Timepoint', 'TimepointKind', 'Timing', 'Type', 'UPState', 'Variable', '__annotations__', '__builtins__', '__doc__', '__loader__', '__name__', '__package__', '__spec__', 'generate_causal_graph']
+> build · Qwen/Qwen3.5-9B
+[0m$ [0mpython3 -c "import unified_planning.handlers; print(dir(unified_planning.handlers))"
+Traceback (most recent call last):
+  File "<string>", line 1, in <module>
+ModuleNotFoundError: No module named 'unified_planning.handlers'
+> build · Qwen/Qwen3.5-9B
+[0m$ [0mpython3 -c "import unified_planning; print([x for x in dir(unified_planning) if not x.startswith('_')])"
+['Any', 'AnyBaseClass', 'Environment', 'TYPE_CHECKING', 'Tuple', 'Union', 'VERSION', 'environment', 're', 'subprocess']
+> build · Qwen/Qwen3.5-9B
+[0m$ [0mpython3 -c "
+import unified_planning
+import pkgutil
+for importer, modname, ispkg in pkgutil.iter_modules(unified_planning.__path__):
+    print(modname)
+"
+cmd
+engines
+environment
+exceptions
+grpc
+interop
+io
+model
+plans
+plot
+shortcuts
+test
+utils
+> build · Qwen/Qwen3.5-9B
+[0m$ [0mpython3 -c "from unified_planning import engines; print(dir(engines))"
+['AnytimeGuarantee', 'CompilationKind', 'CompilerResult', 'Credits', 'Engine', 'Factory', 'FailedValidationReason', 'LogLevel', 'LogMessage', 'MetaEngine', 'OperationMode', 'OptimalityGuarantee', 'OversubscriptionPlanner', 'PDDLAnytimePlanner', 'PDDLPlanner', 'Parallel', 'PlanGenerationResult', 'PlanGenerationResultStatus', 'PortfolioSelectorMixin', 'Replanner', 'Result', 'SequentialPlanValidator', 'SequentialSimulatorMixin', 'TimeTriggeredPlanValidator', 'UPSequentialSimulator', 'ValidationResult', 'ValidationResultStatus', '__all__', '__builtins__', '__cached__', '__doc__', '__file__', '__loader__', '__name__', '__package__', '__path__', '__spec__', 'compilers', 'credits', 'engine', 'evaluate_quality_metric', 'evaluate_quality_metric_in_initial_state', 'factory', 'meta_engine', 'mixins', 'oversubscription_planner', 'parallel', 'pddl_anytime_planner', 'pddl_planner', 'plan_validator', 'replanner', 'results', 'sequential_simulator']
+> build · Qwen/Qwen3.5-9B
+[0m$ [0mpython3 -c "from unified_planning.engines import compsubdir; print(dir(compsubdir))"
+Traceback (most recent call last):
+  File "<string>", line 1, in <module>
+ImportError: cannot import name 'compsubdir' from 'unified_planning.engines' (/usr/local/lib/python3.12/dist-packages/unified_planning/engines/__init__.py)
+> build · Qwen/Qwen3.5-9B
+[0m$ [0mpython3 -c "from unified_planning.engines import factory; print([x for x in dir(factory) if not x.startswith('_')])"
+['Any', 'AnytimeGuarantee', 'AnytimePlannerMixin', 'CompilationKind', 'CompilerMixin', 'DEFAULT_ENGINES', 'DEFAULT_ENGINES_PREFERENCE_LIST', 'DEFAULT_META_ENGINES', 'DEFAULT_META_ENGINES_PREFERENCE_LIST', 'Dict', 'Environment', 'Factory', 'IO', 'LATEST_PROBLEM_KIND_VERSION', 'List', 'OneshotPlannerMixin', 'OperationMode', 'OptimalityGuarantee', 'Optional', 'PlanKind', 'PlanRepairerMixin', 'PlanValidatorMixin', 'PortfolioSelectorMixin', 'ProblemKind', 'PurePath', 'ReplannerMixin', 'Sequence', 'SequentialSimulatorMixin', 'Tuple', 'Type', 'UPUsageError', 'Union', 'cast', 'configparser', 'format_table', 'get_possible_config_locations', 'importlib', 'inspect', 'os', 'sys', 'up']
+> build · Qwen/Qwen3.5-9B
+[0m$ [0mpython3 -c "from unified_planning.engines.pddl_planner import PDDLPlanner; p = PDDLPlanner(); print([m for m in dir(p) if not m.startswith('_')])"
+Traceback (most recent call last):
+  File "<string>", line 1, in <module>
+TypeError: Can't instantiate abstract class PDDLPlanner without an implementation for abstract methods '_get_cmd', '_result_status', 'name', 'supported_kind', 'supports'
+> build · Qwen/Qwen3.5-9B
+[0m$ [0mpython3 -c "from unified_planning.engines.pddl_anytime_planner import PDDLAnytimePlanner; p = PDDLAnytimePlanner(); print([m for m in dir(p) if not m.startswith('_')])"
+Traceback (most recent call last):
+  File "<string>", line 1, in <module>
+TypeError: Can't instantiate abstract class PDDLAnytimePlanner without an implementation for abstract methods '_get_anytime_cmd', '_get_cmd', '_result_status', 'name', 'supported_kind', 'supports'
+> build · Qwen/Qwen3.5-9B
+[0m$ [0mpython3 -c "from unified_planning.engines import compilers; print(dir(compilers))"
+['BoundedTypesRemover', 'CompilersPipeline', 'ConditionalEffectsRemover', 'DisjunctiveConditionsRemover', 'Grounder', 'GrounderHelper', 'NegativeConditionsRemover', 'QuantifiersRemover', 'StateInvariantsRemover', 'TrajectoryConstraintsRemover', '__builtins__', '__cached__', '__doc__', '__file__', '__loader__', '__name__', '__package__', '__path__', '__spec__', 'bounded_types_remover', 'compilers_pipeline', 'conditional_effects_remover', 'disjunctive_conditions_remover', 'grounder', 'negative_conditions_remover', 'quantifiers_remover', 'state_invariants_remover', 'trajectory_constraints_remover', 'utils']
+[0m$ [0mpython3 -c "from unified_planning.engines import factory; print(dir(factory))"
+['Any', 'AnytimeGuarantee', 'AnytimePlannerMixin', 'CompilationKind', 'CompilerMixin', 'DEFAULT_ENGINES', 'DEFAULT_ENGINES_PREFERENCE_LIST', 'DEFAULT_META_ENGINES', 'DEFAULT_META_ENGINES_PREFERENCE_LIST', 'Dict', 'Environment', 'Factory', 'IO', 'LATEST_PROBLEM_KIND_VERSION', 'List', 'OneshotPlannerMixin', 'OperationMode', 'OptimalityGuarantee', 'Optional', 'PlanKind', 'PlanRepairerMixin', 'PlanValidatorMixin', 'PortfolioSelectorMixin', 'ProblemKind', 'PurePath', 'ReplannerMixin', 'Sequence', 'SequentialSimulatorMixin', 'Tuple', 'Type', 'UPUsageError', 'Union', '__builtins__', '__cached__', '__doc__', '__file__', '__loader__', '__name__', '__package__', '__spec__', 'cast', 'configparser', 'format_table', 'get_possible_config_locations', 'importlib', 'inspect', 'os', 'sys', 'up']
+> build · Qwen/Qwen3.5-9B
+[0m$ [0mpython3 -c "from unified_planning.engines import factory; help(factory.Factory)"
+Help on class Factory in module unified_planning.engines.factory:
+
+class Factory(builtins.object)
+ |  Factory(environment: 'Environment')
+ |
+ |  Class that manages all the different :class:`Engines <unified_planning.engines.Engine>` classes
+ |  and handles the operation modes available in the library.
+ |
+ |  Methods defined here:
+ |
+ |  AnytimePlanner(self, *, name: Optional[str] = None, params: Optional[Dict[str, str]] = None, problem_kind: unified_planning.model.problem_kind.ProblemKind = ProblemKind([], version=3), anytime_guarantee: Union[ForwardRef('AnytimeGuarantee'), str, NoneType] = None) -> 'up.engines.engine.Engine'
+ |      Returns a anytime planner. There are two ways to call this method:
+ |
+ |      *   | using ``name`` (the name of a specific planner) and ``params`` (planner dependent options).
+ |          | e.g. ``AnytimePlanner(name='tamer', params={'heuristic': 'hadd'})``
+ |      *   | using ``problem_kind`` and ``anytime_guarantee``.
+ |          | e.g. ``AnytimePlanner(problem_kind=problem.kind, anytime_guarantee=INCREASING_QUALITY)``
+ |
+ |      An ``AnytimePlanner`` is a planner that returns an ``Iterator`` of solutions.
+ |      Depending on the given ``anytime_guarantee`` parameter, every plan being generated is:
+ |
+ |      * strictly better in terms of quality than the previous one (``INCREASING_QUALITY``);
+ |      * optimal (``OPTIMAL_PLANS``);
+ |      * just a different plan, with no specific guarantee (``None``).
+ |
+ |      It raises an exception if the problem has no optimality metrics and anytime_guarantee
+ |      is equal to ``INCREASING_QUALITY`` or ``OPTIMAL_PLAN``.
+ |
+ |  Compiler(self, *, name: Optional[str] = None, names: Optional[Sequence[str]] = None, params: Union[Dict[str, str], Sequence[Dict[str, str]], NoneType] = None, problem_kind: unified_planning.model.problem_kind.ProblemKind = ProblemKind([], version=3), compilation_kind: Union[ForwardRef('CompilationKind'), str, NoneType] = None, compilation_kinds: Optional[Sequence[Union[ForwardRef('CompilationKind'), str]]] = None) -> 'up.engines.engine.Engine'
+ |      Returns a compiler or a pipeline of compilers.
+ |
+ |      To get a compiler there are two ways to call this method:
+ |
+ |      *   | using ``name`` (the name of a specific compiler) and ``params`` (compiler dependent options).
+ |          | e.g. ``Compiler(name='tamer', params={'opt': 'val'})``
+ |      *   | using ``problem_kind`` and ``compilation_kind`` parameters.
+ |          | e.g. ``Compiler(problem_kind=problem.kind, compilation_kind=GROUNDING)``
+ |
+ |      To get a pipeline of compilers there are two ways to call this method:
+ |
+ |      *   | using ``names`` (the names of the specific compilers), ``params`` (compilers dependent options) and ``compilation_kinds``.
+ |          | e.g. ``Compiler(names=['up_quantifiers_remover', 'up_grounder'], params=[{'opt1': 'val1'}, {'opt2': 'val2'}], compilation_kinds=[QUANTIFIERS_REMOVING, GROUNDING])``
+ |      *   | using ``problem_kind`` and ``compilation_kinds`` parameters.
+ |          | e.g. ``Compiler(problem_kind=problem.kind, compilation_kinds=[QUANTIFIERS_REMOVING, GROUNDING])``
+ |
+ |  OneshotPlanner(self, *, name: Optional[str] = None, names: Optional[Sequence[str]] = None, params: Union[Dict[str, Any], Sequence[Dict[str, Any]], NoneType] = None, problem_kind: unified_planning.model.problem_kind.ProblemKind = ProblemKind([], version=None), optimality_guarantee: Union[ForwardRef('OptimalityGuarantee'), str, NoneType] = None) -> 'up.engines.engine.Engine'
+ |      Returns a oneshot planner. There are three ways to call this method:
+ |
+ |      *   | using ``name`` (the name of a specific planner) and ``params`` (planner dependent options).
+ |          | e.g. ``OneshotPlanner(name='tamer', params={'heuristic': 'hadd'})``
+ |      *   | using ``names`` (list of specific planners name) and ``params`` (list of planner dependent options) to get a ``Parallel`` engine.
+ |          | e.g. ``OneshotPlanner(names=['tamer', 'tamer'], params=[{'heuristic': 'hadd'}, {'heuristic': 'hmax'}])``
+ |      *   | using ``problem_kind`` and ``optimality_guarantee``.
+ |          | e.g. ``OneshotPlanner(problem_kind=problem.kind, optimality_guarantee=SOLVED_OPTIMALLY)``
+ |
+ |  PlanRepairer(self, *, name: Optional[str] = None, params: Optional[Dict[str, Any]] = None, problem_kind: unified_planning.model.problem_kind.ProblemKind = ProblemKind([], version=3), plan_kind: Union[ForwardRef('PlanKind'), str, NoneType] = None, optimality_guarantee: Union[ForwardRef('OptimalityGuarantee'), str, NoneType] = None) -> 'up.engines.engine.Engine'
+ |      Returns a plan repairer. There are two ways to call this method:
+ |
+ |      *   | using ``name`` (the name of a plan repairer) and eventually ``params``.
+ |          | e.g. ``PlanRepairer(name='xxx')``
+ |      *   | using ``problem_kind``, ``plan_kind`` and ``optimality_guarantee``.
+ |          | e.g. ``PlanRepairer(problem_kind=problem.kind, plan_kind=plan.kind, optimality_guarantee=SOLVED_OPTIMALLY)``
+ |
+ |  PlanValidator(self, *, name: Optional[str] = None, names: Optional[Sequence[str]] = None, params: Union[Dict[str, str], Sequence[Dict[str, str]], NoneType] = None, problem_kind: unified_planning.model.problem_kind.ProblemKind = ProblemKind([], version=None), plan_kind: Union[ForwardRef('PlanKind'), str, NoneType] = None) -> 'up.engines.engine.Engine'
+ |      Returns a plan validator. There are three ways to call this method:
+ |
+ |      *   | using ``name`` (the name of a specific plan validator) and ``params`` (plan validator dependent options).
+ |          | e.g. ``PlanValidator(name='tamer', params={'opt': 'val'})``
+ |      *   | using ``names`` (list of specific plan validators name) and ``params`` (list of plan validators dependent options) to get a ``Parallel`` engine.
+ |          | e.g. ``PlanValidator(names=['tamer', 'tamer'], params=[{'opt1': 'val1'}, {'opt2': 'val2'}])``
+ |      *   | using ``problem_kind`` and ``plan_kind`` parameters.
+ |          | e.g. ``PlanValidator(problem_kind=problem.kind, plan_kind=plan.kind)``
+ |
+ |  PortfolioSelector(self, *, name: Optional[str] = None, params: Optional[Dict[str, Any]] = None, problem_kind: unified_planning.model.problem_kind.ProblemKind = ProblemKind([], version=3), optimality_guarantee: Union[ForwardRef('OptimalityGuarantee'), str, NoneType] = None) -> 'up.engines.engine.Engine'
+ |      Returns a portfolio selector. There are two ways to call this method:
+ |
+ |      *   | using ``name`` (the name of a specific portfolio) and eventually ``params`` (portfolio dependent options).
+ |          | e.g. ``PortfolioSelector(name='ibacop')``
+ |      *   | using ``problem_kind`` and ``optimality_guarantee``.
+ |          | e.g. ``PortfolioSelector(problem_kind=problem.kind, optimality_guarantee=SOLVED_OPTIMALLY)``
+ |
+ |  Replanner(self, problem: 'up.model.AbstractProblem', *, name: Optional[str] = None, params: Optional[Dict[str, str]] = None, optimality_guarantee: Union[ForwardRef('OptimalityGuarantee'), str, NoneType] = None) -> 'up.engines.engine.Engine'
+ |      Returns a Replanner. There are two ways to call this method:
+ |
+ |      *   | using ``problem`` (with its kind) and ``optimality_guarantee`` parameters.
+ |          | e.g. ``Replanner(problem, optimality_guarantee=SOLVED_OPTIMALLY)``
+ |      *   | using ``name`` (the name of a specific replanner) and ``params`` (replanner dependent options).
+ |          | e.g. ``Replanner(problem, name='replanner[tamer]')``
+ |
+ |  SequentialSimulator(self, problem: 'up.model.AbstractProblem', *, name: Optional[str] = None, params: Optional[Dict[str, str]] = None) -> 'up.engines.engine.Engine'
+ |      Returns a sequential simulator. There are two ways to call this method:
+ |
+ |      *   | using ``problem_kind`` through the problem field.
+ |          | e.g. ``SequentialSimulator(problem)``
+ |      *   | using ``name`` (the name of a specific simulator) and eventually some ``params`` (simulator dependent options).
+ |          | e.g. ``SequentialSimulator(problem, name='sequential_simulator')``
+ |
+ |  __getstate__(self)
+ |      Helper for pickle.
+ |
+ |  __init__(self, environment: 'Environment')
+ |      Initialize self.  See help(type(self)) for accurate signature.
+ |
+ |  __setstate__(self, state)
+ |
+ |  add_engine(self, name: str, module_name: str, class_name: str)
+ |      Adds an :class:`Engine <unified_planning.engines.Engine>` Class to the factory, given the module and the class names.
+ |
+ |      :param name: The `name` of the added `engine Class` in the factory.
+ |      :param module_name: The `name` of the module in which the `engine Class` is defined.
+ |      :param class_name: The `name` of the `engine Class`.
+ |
+ |  add_meta_engine(self, name: str, module_name: str, class_name: str)
+ |      Adds a :class:`MetaEngine <unified_planning.engines.MetaEngine>` Class to the `Factory`, given the module and the class names.
+ |
+ |      :param name: The `name` of the added `meta engine Class` in the factory.
+ |      :param module_name: The `name` of the module in which the `meta engine Class` is defined.
+ |      :param class_name: The name of the `meta engine Class`.
+ |
+ |  configure_from_file(self, config_filename: Optional[str] = None)
+ |      Reads a configuration file and configures the factory.
+ |
+ |      The following is an example of configuration file:
+ |
+ |
+ |      [global]
+ |      engine_preference_list: fast-downward fast-downward-opt enhsp enhsp-opt tamer
+ |
+ |      [engine <engine-name>]
+ |      module_name: <module-name>
+ |      class_name: <class-name>
+ |
+ |
+ |      If not given, the configuration is read from the first `up.ini` or `.up.ini` file
+ |      located in any of the parent directories from which this code was called  or,
+ |      otherwise, from one of the following files: `~/up.ini`, `~/.up.ini`, `~/.uprc`.
+ |
+ |      :param config_filename: The path of the file containing the wanted configuration.
+ |
+ |  engine(self, name: str) -> Type[ForwardRef('up.engines.engine.Engine')]
+ |      Returns a specific `Engine` class.
+ |
+ |      :param name: The name of the `engine` in the factory.
+ |      :return: The `engine` Class.
+ |
+ |  get_all_applicable_engines(self, problem_kind: unified_planning.model.problem_kind.ProblemKind, operation_mode: unified_planning.engines.engine.OperationMode = <OperationMode.ONESHOT_PLANNER: 'oneshot_planner'>, *, optimality_guarantee: Union[ForwardRef('OptimalityGuarantee'), str, NoneType] = None, anytime_guarantee: Union[ForwardRef('AnytimeGuarantee'), str, NoneType] = None, plan_kind: Union[ForwardRef('PlanKind'), str, NoneType] = None, compilation_kind: Union[ForwardRef('CompilationKind'), str, NoneType] = None) -> List[str]
+ |      | Returns all the engine names installed that are able to handle all the given
+ |        requirements.
+ |
+ |      | Since the semantic of the parameters given to this function depends on the chosen ``OperationMode``,
+ |        an user must have clear their meaning in the Operation Mode context.
+ |
+ |      :param problem_kind: An engine is returned only if it supports this ``problem_kind``.
+ |      :param operation_mode: An engine is returned only if it implements this ``operation_mode``; defaults to ``ONESHOT_PLANNER``.
+ |      :param optimality_guarantee: An engine is returned only if it satisfies this ``optimality_guarantee``. This parameter
+ |          can be specified only if the ``operation_mode`` is ``ONESHOT_PLANNER``, ``REPLANNER``, ``PLAN_REPAIRER``
+ |          or ``PORTFOLIO_SELECTOR``.
+ |      :param anytime_guarantee: An engine is returned only if it satisfies this ``anytime_guarantee``. This parameter
+ |          can be specified only if the ``operation_mode`` is ``ANYTIME_PLANNER``.
+ |      :param plan_kind: An engine is returned only if it is able to handle this ``plan_kind``. This parameter
+ |          can be specified only if the ``operation_mode`` is ``PLAN_VALIDATOR`` or ``PLAN_REPAIRER``.
+ |      :param compilation_kind: An engine is returned only if it is able to handle this ``compilation_kind``. This
+ |          parameter can be specified only if the ``operation_mode`` is ``COMPILER``.
+ |      :return: The list of engines names that satisfy all the given requirements.
+ |
+ |  print_engines_info(self, stream: IO[str] = <_io.TextIOWrapper name='<stdout>' mode='w' encoding='utf-8'>, *, operation_mode: Union[unified_planning.engines.engine.OperationMode, str, NoneType] = None, show_supported_kind: bool = True, show_credits: bool = False, full_credits: bool = True)
+ |      Writes the info of all the installed engines in the given stream; the
+ |      default stream is the stdout.
+ |
+ |      :param stream: The ``IO[str]`` where all the engine's info are written;
+ |          defaults to sys.stdout.
+ |      :param operation_mode: If specified, writes info about the engines that support
+ |          that OperationMode.
+ |      :param show_supported_kind: If ``True`` writes the supported_kind of the engines.
+ |          defaults to ``True``.
+ |      :param show_credits: If ``True`` writes the credits of the engines.
+ |          defaults to ``False``.
+ |      :param full_credits: If ``True`` writes a longer version of the credits; ignored
+ |          if ``show_credits`` is ``False``; defaults to ``True``.
+ |
+ |  ----------------------------------------------------------------------
+ |  Readonly properties defined here:
+ |
+ |  engines
+ |      Returns the list of the available :class:`Engines <unified_planning.engines.Engine>` names.
+ |
+ |  environment
+ |      Returns the environment in which this factory is created
+ |
+ |  ----------------------------------------------------------------------
+ |  Data descriptors defined here:
+ |
+ |  __dict__
+ |      dictionary for instance variables
+ |
+ |  __weakref__
+ |      list of weak references to the object
+ |
+ |  preference_list
+ |      Returns the current list of preferences.
+> build · Qwen/Qwen3.5-9B
+[0m$ [0mpython3 -c "from unified_planning.engines import factory; print('Available engines:'); [print(f'  {e}') for e in factory.DEFAULT_ENGINES]"
+Available engines:
+  fast-downward
+  fast-downward-opt
+  symk
+  symk-opt
+  pyperplan
+  pyperplan-opt
+  enhsp
+  enhsp-opt
+  enhsp-any
+  tamer
+  lpg
+  lpg-anytime
+  lpg-repairer
+  fmap
+  aries
+  aries-val
+  sequential_plan_validator
+  up_time_triggered_validator
+  sequential_simulator
+  up_bounded_types_remover
+  up_conditional_effects_remover
+  up_disjunctive_conditions_remover
+  up_state_invariants_remover
+  up_negative_conditions_remover
+  up_quantifiers_remover
+  up_usertype_fluents_remover
+  tarski_grounder
+  fast-downward-grounder
+  fast-downward-reachability-grounder
+  up_grounder
+  up_ma_disjunctive_conditions_remover
+  up_ma_conditional_effects_remover
+> build · Qwen/Qwen3.5-9B
+[0m$ [0mpython3 -c "from unified_planning.engines import factory; f = factory.factory; print('fmap info:'); fcse = f.get('fmap', None); print(fcse.url); print(fcse.required_problem_kind)"
+Traceback (most recent call last):
+  File "<string>", line 1, in <module>
+AttributeError: module 'unified_planning.engines.factory' has no attribute 'factory'. Did you mean: 'Factory'?
+> build · Qwen/Qwen3.5-9B
+[0m$ [0mpython3 -c "from unified_planning.engines import factory; env = factory.EmptyEnvironment(); f = factory.Factory(env); fset = f.get('fmap'); print(fset.required_problem_kind if fset else 'None')"
+Traceback (most recent call last):
+  File "<string>", line 1, in <module>
+AttributeError: module 'unified_planning.engines.factory' has no attribute 'EmptyEnvironment'. Did you mean: 'Environment'?
+> build · Qwen/Qwen3.5-9B
+[0m$ [0mpython3 -c "from unified_planning.engines.fmap import FMAPPlanner; print('FMAP attributes:'); print([m for m in dir(FMAPPlanner) if not m.startswith('_')])"
+Traceback (most recent call last):
+  File "<string>", line 1, in <module>
+ModuleNotFoundError: No module named 'unified_planning.engines.fmap'
+> build · Qwen/Qwen3.5-9B
+[0m$ [0mpython3 -c "import unified_planning.engines as ue; print([x for x in dir(ue) if 'piper' in x.lower() or 'pyper' in x.lower()])"
+[]
+> build · Qwen/Qwen3.5-9B
+[0m$ [0mpython3 -c "import unified_planning.engines as ue; print([x for x in dir(ue) if 'enhsp' in x.lower()])"
+[]
+> build · Qwen/Qwen3.5-9B
+[0m$ [0mpython3 -c "import unified_planning.engines as ue; print(dir(ue))"
+['AnytimeGuarantee', 'CompilationKind', 'CompilerResult', 'Credits', 'Engine', 'Factory', 'FailedValidationReason', 'LogLevel', 'LogMessage', 'MetaEngine', 'OperationMode', 'OptimalityGuarantee', 'OversubscriptionPlanner', 'PDDLAnytimePlanner', 'PDDLPlanner', 'Parallel', 'PlanGenerationResult', 'PlanGenerationResultStatus', 'PortfolioSelectorMixin', 'Replanner', 'Result', 'SequentialPlanValidator', 'SequentialSimulatorMixin', 'TimeTriggeredPlanValidator', 'UPSequentialSimulator', 'ValidationResult', 'ValidationResultStatus', '__all__', '__builtins__', '__cached__', '__doc__', '__file__', '__loader__', '__name__', '__package__', '__path__', '__spec__', 'compilers', 'credits', 'engine', 'evaluate_quality_metric', 'evaluate_quality_metric_in_initial_state', 'factory', 'meta_engine', 'mixins', 'oversubscription_planner', 'parallel', 'pddl_anytime_planner', 'pddl_planner', 'plan_validator', 'replanner', 'results', 'sequential_simulator']
+> build · Qwen/Qwen3.5-9B
+[0m$ [0mpython3 -c "from unified_planning.engines import engine; print([x for x in dir(engine) if not x.startswith('_')])"
+['ABC', 'ABCMeta', 'ConfigurationSpace', 'Credits', 'Engine', 'EngineMeta', 'Enum', 'OperationMode', 'Optional', 'ProblemKind', 'abstractmethod']
+> build · Qwen/Qwen3.5-9B
+[0m$ [0mpython3 << 'EOF'
+from unified_planning.engines import factory
+
+# Create an empty environment
+env = factory.EmptyEnvironment()
+f = factory.Factory(env)
+
+# Print all engines with their info
+print("Exploring available planner engines...")
+for name in ['fmap', 'enhsp', 'tamer', 'pyperplan', 'lpg']:
+    try:
+        engine = f.get(name)
+        print(f"\n{name}:")
+        print(f"  URL: {engine.url}")
+        print(f"  Required Problem Kind: {engine.required_problem_kind}")
+        print(f"  Operation Modes: {engine.operation_modes}")
+        print(f"  Parameters: {engine.params}")
+    except Exception as e:
+        print(f"\n{name}: Error - {e}")
+EOF
+
+Traceback (most recent call last):
+  File "<stdin>", line 4, in <module>
+AttributeError: module 'unified_planning.engines.factory' has no attribute 'EmptyEnvironment'. Did you mean: 'Environment'?
+> build · Qwen/Qwen3.5-9B
+[0m$ [0mpython3 -c "from unified_planning.engines import factory; print(type(factory)); print([x for x in dir(factory) if 'Environ' in x])"
+<class 'module'>
+['Environment']
+> build · Qwen/Qwen3.5-9B
+[0m$ [0mpython3 << 'EOF'
+from unified_planning.engines.factory import Factory, Environment
+
+# Create an empty environment
+env = Environment()
+f = Factory(env)
+
+# Print all engines with their info
+print("Exploring available planner engines...")
+for name in ['fmap', 'enhsp', 'tamer', 'pyperplan', 'lpg']:
+    try:
+        engine = f.get(name)
+        print(f"\n{name}:")
+        print(f"  URL: {engine.url}")
+        print(f"  Required Problem Kind: {engine.required_problem_kind}")
+        print(f"  Operation Modes: {engine.operation_modes}")
+        print(f"  Parameters: {engine.params}")
+    except Exception as e:
+        print(f"\n{name}: Error - {e}")
+EOF
+
+Exploring available planner engines...
+
+fmap: Error - 'Factory' object has no attribute 'get'
+
+enhsp: Error - 'Factory' object has no attribute 'get'
+
+tamer: Error - 'Factory' object has no attribute 'get'
+
+pyperplan: Error - 'Factory' object has no attribute 'get'
+
+lpg: Error - 'Factory' object has no attribute 'get'
+> build · Qwen/Qwen3.5-9B
+[0m$ [0mpython3 << 'EOF'
+from unified_planning.engines.factory import Factory, Environment
+
+env = Environment()
+f = Factory(env)
+
+# Check Factory methods
+print("Factory methods:", [m for m in dir(f) if not m.startswith('_')])
+
+# Try using PortfolioSelector or Direct instantiation
+from unified_planning.engines import FMAPPlanner, ENHSPPlanner, TamerPlanner
+print("\nDirect imports work!")
+EOF
+
+Factory methods: ['AnytimePlanner', 'Compiler', 'OneshotPlanner', 'PlanRepairer', 'PlanValidator', 'PortfolioSelector', 'Replanner', 'SequentialSimulator', 'add_engine', 'add_meta_engine', 'configure_from_file', 'engine', 'engines', 'environment', 'get_all_applicable_engines', 'preference_list', 'print_engines_info']
+Traceback (most recent call last):
+  File "<stdin>", line 10, in <module>
+ImportError: cannot import name 'FMAPPlanner' from 'unified_planning.engines' (/usr/local/lib/python3.12/dist-packages/unified_planning/engines/__init__.py). Did you mean: 'PDDLPlanner'?
+> build · Qwen/Qwen3.5-9B
+[0m$ [0mpython3 << 'EOF'
+from unified_planning.engines.factory import Factory, Environment
+
+env = Environment()
+f = Factory(env)
+
+# Try using get_all_applicable_engines
+print("Available engines:")
+engines = f.get_all_applicable_engines()
+print(f"  Count: {len(engines)}")
+for i, e in enumerate(engines[:5]):  # Show first 5
+    print(f"  {i+1}. URL: {e.url}")
+    print(f"     Type: {type(e).__name__}")
+EOF
+
+Available engines:
+Traceback (most recent call last):
+  File "<stdin>", line 8, in <module>
+TypeError: Factory.get_all_applicable_engines() missing 1 required positional argument: 'problem_kind'
+> build · Qwen/Qwen3.5-9B
+[0m$ [0mpython3 << 'EOF'
+from unified_planning.engines.factory import Factory, Environment
+from unified_planning.model import ProblemKind
+
+env = Environment()
+f = Factory(env)
+
+# Try using 'engine' method with problem kind
+print("Trying to create FMAP planner...")
+try:
+    planner = f.engine("fmap", problem_kind=ProblemKind.StronglyTypedListReadingPlanning())
+    print(f"Created: {planner}")
+    print(f"Type: {type(planner)}")
+except Exception as e:
+    print(f"Error: {type(e).__name__}: {e}")
+
+# List available engine names
+print("\nFrom preference_list:", f.preference_list)
+EOF
+
+Trying to create FMAP planner...
+Error: AttributeError: type object 'ProblemKind' has no attribute 'StronglyTypedListReadingPlanning'
+
+From preference_list: ['pyperplan', 'pyperplan-opt', 'sequential_plan_validator', 'sequential_simulator', 'up_time_triggered_validator', 'up_bounded_types_remover', 'up_conditional_effects_remover', 'up_disjunctive_conditions_remover', 'up_ma_disjunctive_conditions_remover', 'up_ma_conditional_effects_remover', 'up_negative_conditions_remover', 'up_quantifiers_remover', 'up_state_invariants_remover', 'up_usertype_fluents_remover', 'up_grounder', 'replanner[pyperplan]', 'replanner[pyperplan-opt]']
+> build · Qwen/Qwen3.5-9B
+[0m$ [0mpython3 << 'EOF'
+from unified_planning.engines.factory import Factory, Environment
+from unified_planning.model import ProblemKind, print_problem_kinds
+
+print("ProblemKinds:")
+print_problem_kinds()
+
+print("\n\nTrying pyperplan...")
+env = Environment()
+f = Factory(env)
+try:
+    planner = f.engine("pyperplan")
+    print(f"Created: {planner}")
+    print(f"Type: {type(planner)}")
+except Exception as e:
+    print(f"Error: {type(e).__name__}: {e}")
+EOF
+
+Traceback (most recent call last):
+  File "<stdin>", line 2, in <module>
+ImportError: cannot import name 'print_problem_kinds' from 'unified_planning.model' (/usr/local/lib/python3.12/dist-packages/unified_planning/model/__init__.py)
+> build · Qwen/Qwen3.5-9B
+[0m$ [0mpython3 << 'EOF'
+from unified_planning.engines.factory import Factory, Environment
+from unified_planning.model import ProblemKind
+
+env = Environment()
+f = Factory(env)
+
+# Check for actual planner URLs
+print("Trying URL-based approach...")
+# Try common planner URLs
+planner_urls = [
+    "fmap://",
+    "enhsp://", 
+    "tamer://",
+    "pyperplan://",
+    "lpg://",
+]
+
+for url in planner_urls:
+    try:
+        planner = f.engine(url, problem_kind=ProblemKind.ADTYPED())  # ADTyped is common for TPP
+        print(f"Created planner: {url} -> {planner}")
+    except Exception as e:
+        print(f"URL {url}: {type(e).__name__}: {e}")
+
+# Also check problem kinds
+print("\n\nAvailable ProblemKinds:")
+try:
+    import unified_planning.model as up_model
+    print([x for x in dir(up_model.ProblemKind) if not x.startswith('_')])
+except:
+    pass
+EOF
+Trying URL-based approach...
+URL fmap://: AttributeError: type object 'ProblemKind' has no attribute 'ADTYPED'
+URL enhsp://: AttributeError: type object 'ProblemKind' has no attribute 'ADTYPED'
+URL tamer://: AttributeError: type object 'ProblemKind' has no attribute 'ADTYPED'
+URL pyperplan://: AttributeError: type object 'ProblemKind' has no attribute 'ADTYPED'
+URL lpg://: AttributeError: type object 'ProblemKind' has no attribute 'ADTYPED'
+
+
+Available ProblemKinds:
+['clone', 'features', 'get_version', 'has_action_based', 'has_action_based_multi_agent', 'has_actions_cost', 'has_actions_cost_kind', 'has_agent_specific_private_goal', 'has_agent_specific_public_goal', 'has_bool_action_parameters', 'has_bool_fluent_parameters', 'has_bounded_int_action_parameters', 'has_bounded_int_fluent_parameters', 'has_bounded_types', 'has_conditional_effects', 'has_conditions_kind', 'has_constraints_kind', 'has_contingent', 'has_continuous_numbers', 'has_continuous_time', 'has_decrease_continuous_effects', 'has_decrease_effects', 'has_discrete_numbers', 'has_discrete_time', 'has_disjunctive_conditions', 'has_duration_inequalities', 'has_effects_kind', 'has_equalities', 'has_events', 'has_existential_conditions', 'has_expression_duration', 'has_external_conditions_and_effects', 'has_final_value', 'has_flat_typing', 'has_fluents_in_actions_cost', 'has_fluents_in_boolean_assignments', 'has_fluents_in_durations', 'has_fluents_in_numeric_assignments', 'has_fluents_in_object_assignments', 'has_fluents_type', 'has_forall_effects', 'has_general_numeric_planning', 'has_hierarchical', 'has_hierarchical_typing', 'has_increase_continuous_effects', 'has_increase_effects', 'has_initial_state', 'has_initial_task_network_variables', 'has_int_fluents', 'has_int_numbers_in_actions_cost', 'has_int_numbers_in_oversubscription', 'has_int_type_durations', 'has_intermediate_conditions_and_effects', 'has_makespan', 'has_method_preconditions', 'has_multi_agent', 'has_negative_conditions', 'has_non_linear_continuous_effects', 'has_numbers', 'has_numeric_fluents', 'has_object_fluents', 'has_oversubscription', 'has_oversubscription_kind', 'has_parameters', 'has_plan_length', 'has_problem_class', 'has_problem_type', 'has_processes', 'has_quality_metrics', 'has_real_action_parameters', 'has_real_fluents', 'has_real_numbers_in_actions_cost', 'has_real_numbers_in_oversubscription', 'has_real_type_durations', 'has_scheduling', 'has_self_overlapping', 'has_simple_numeric_planning', 'has_simulated_effects', 'has_simulated_entities', 'has_state_invariants', 'has_static_fluents_in_actions_cost', 'has_static_fluents_in_boolean_assignments', 'has_static_fluents_in_durations', 'has_static_fluents_in_numeric_assignments', 'has_static_fluents_in_object_assignments', 'has_tamp', 'has_task_network_constraints', 'has_task_order_partial', 'has_task_order_temporal', 'has_task_order_total', 'has_temporal_oversubscription', 'has_time', 'has_timed_effects', 'has_timed_goals', 'has_trajectory_constraints', 'has_typing', 'has_unbounded_int_action_parameters', 'has_undefined_initial_numeric', 'has_undefined_initial_symbolic', 'has_universal_conditions', 'intersection', 'set_actions_cost_kind', 'set_conditions_kind', 'set_constraints_kind', 'set_effects_kind', 'set_expression_duration', 'set_fluents_type', 'set_hierarchical', 'set_initial_state', 'set_multi_agent', 'set_numbers', 'set_oversubscription_kind', 'set_parameters', 'set_problem_class', 'set_problem_type', 'set_quality_metrics', 'set_simulated_entities', 'set_time', 'set_typing', 'union', 'unset_actions_cost_kind', 'unset_conditions_kind', 'unset_constraints_kind', 'unset_effects_kind', 'unset_expression_duration', 'unset_fluents_type', 'unset_hierarchical', 'unset_initial_state', 'unset_multi_agent', 'unset_numbers', 'unset_oversubscription_kind', 'unset_parameters', 'unset_problem_class', 'unset_problem_type', 'unset_quality_metrics', 'unset_simulated_entities', 'unset_time', 'unset_typing', 'version']
+> build · Qwen/Qwen3.5-9B
+[0m$ [0mpython3 << 'EOF'
+import unified_planning.model as up_model
+
+# List all available kind classes
+print("Available problem kinds as classes:")
+kind_classes = [x for x in dir(up_model.ProblemKind) if x.startswith('has_') and x.endswith('_kind')]
+print(kind_classes)
+
+# Now let's try to instantiate the most basic planning model
+# that would be used for TPP (STRIPS-like with typing)
+print("\n\nTrying common problem kind combinations...")
+
+from unified_planning.engines.factory import Factory, Environment
+
+env = Environment()
+f = Factory(env)
+
+# TPP is typically a STRIPS planning problem with types
+# The most basic: STRIPS planning (has_actions_kind + has_typing)
+for pk_class_name, pk in [('simple', up_model.ProblemKind('STRIPS')), 
+                          ('ADTYPED', up_model.ProblemKind('ADTYPED'))]:
+    try:
+        pk = up_model.ProblemKind()
+        pk.set()
+    except:
+        pass
+    print(f"\nTrying problem kind set...")
+EOF
+Available problem kinds as classes:
+['has_actions_cost_kind', 'has_conditions_kind', 'has_constraints_kind', 'has_effects_kind', 'has_oversubscription_kind']
+
+
+Trying common problem kind combinations...
+Traceback (most recent call last):
+  File "<stdin>", line 19, in <module>
+  File "/usr/local/lib/python3.12/dist-packages/unified_planning/model/problem_kind.py", line 209, in __init__
+    assert f in all_features, f"Feature {f} not in defined features"
+           ^^^^^^^^^^^^^^^^^
+AssertionError: Feature I not in defined features
+> build · Qwen/Qwen3.5-9B
+[0m→ [0mRead tpp/task01.pddl 
+> build · Qwen/Qwen3.5-9B
+[0m$ [0mpython3 << 'EOF'
+from unified_planning import PDDLReader, Problem
+from unified_planning.model.hard_constraints import HCProblem, Linear Ле
+from unified_planning.model import get_all_problem_kinds, AllProblemKinds
+
+try:
+    from unified_planning.model import ProblemKind
+    print("ProblemKinds methods:")
+    pk_methods = [m for m in dir(ProblemKind) if not m.startswith('_') and not m.startswith('get_version') and 'has_' in m]
+    print(pk_methods[:10])
+except ImportError:
+    print("ProblemKind not available")
+
+# Let's try the pakai_pddl approach
+print("\n\nTrying PDDLReader.parse_problem...")
+from unified_planning import PDDLReader
+reader = PDDLReader()
+try:
+    problem = reader.parse_problem("/app/tpp/task01.pddl")
+    print(f"Parsed problem: {problem}")
+    print(f"Problem kind: {problem.kind}")
+    print(f"Problem ID: {problem.id}")
+except Exception as e:
+    print(f"Error parsing: {type(e).__name__}: {e}")
+EOF
+File "<stdin>", line 2
+    from unified_planning.model.hard_constraints import HCProblem, Linear Ле
+                                                                          ^^
+SyntaxError: invalid syntax
+> build · Qwen/Qwen3.5-9B
+[0m$ [0mpython3 << 'EOF'
+from unified_planning import PDDLReader
+from unified_planning.model import ProblemKind
+
+print("Trying PDDLReader.parse_problem...")
+reader = PDDLReader()
+try:
+    problem = reader.parse_problem("/app/tpp/task01.pddl")
+    print(f"Parsed problem: {problem}")
+    print(f"Problem kind: {problem.kind}")
+    print(f"Problem ID: {problem.id}")
+    print(f"Problem kind features: {problem.kind.features}")
+except Exception as e:
+    print(f"Error parsing: {type(e).__name__}: {e}")
+    import traceback
+    traceback.print_exc()
+EOF
+Traceback (most recent call last):
+  File "<stdin>", line 1, in <module>
+ImportError: cannot import name 'PDDLReader' from 'unified_planning' (/usr/local/lib/python3.12/dist-packages/unified_planning/__init__.py)
+> build · Qwen/Qwen3.5-9B
+[0m$ [0mpython3 << 'EOF'
+from unified_planning import PDDLReader
+reader = PDDLReader()
+problem = reader.parse_problem("task01.pddl")
+print(f"Problem kind: {problem.kind}")
+print(f"Features: {problem.kind.features}")
+EOF
+Traceback (most recent call last):
+  File "<stdin>", line 1, in <module>
+ImportError: cannot import name 'PDDLReader' from 'unified_planning' (/usr/local/lib/python3.12/dist-packages/unified_planning/__init__.py)
+[0m$ [0mpython3 << 'EOF'
+from unified_planning import PDDLReader
+reader = PDDLReader()
+from unified_planning.engines import Factory
+reader = PDDLReader()
+from unified_planning.model.hard_constraints import HCProblem, LinearProgram
+import unified_planning.engines as engines
+
+print("Available engines module attributes:")
+for name in dir(engines):
+    if not name.startswith('_'):
+        obj = getattr(engines, name)
+        if hasattr(obj, '__mro__'):
+            print(f"  {name}: class")
+        elif callable(obj):
+            print(f"  {name}: function")
+        else:
+            print(f"  {name}: {type(obj).__name__}")
+EOF
+Traceback (most recent call last):
+  File "<stdin>", line 1, in <module>
+ImportError: cannot import name 'PDDLReader' from 'unified_planning' (/usr/local/lib/python3.12/dist-packages/unified_planning/__init__.py)
+> build · Qwen/Qwen3.5-9B
+[0m$ [0mpython3 -c "from unified_planning import __all__; print(__all__)"
+Traceback (most recent call last):
+  File "<string>", line 1, in <module>
+ImportError: cannot import name '__all__' from 'unified_planning' (/usr/local/lib/python3.12/dist-packages/unified_planning/__init__.py). Did you mean: '__file__'?
+[0m$ [0mpython3 -c "import unified_planning; print(dir(unified_planning))"
+['Any', 'AnyBaseClass', 'Environment', 'TYPE_CHECKING', 'Tuple', 'Union', 'VERSION', '__annotations__', '__builtins__', '__cached__', '__doc__', '__file__', '__loader__', '__name__', '__package__', '__path__', '__spec__', '__version__', 'environment', 're', 'subprocess']
+[0m$ [0mpython3 << 'EOF'
+import unified_planning.engines as engines
+import inspect
+
+print("\n\n=== Engine classes ===")
+for name in dir(engines):
+    obj = getattr(engines, name)
+    if inspect.isclass(obj) and not name.startswith('_'):
+        print(f"{name}: {obj}")
+EOF
+=== Engine classes ===
+AnytimeGuarantee: <enum 'AnytimeGuarantee'>
+CompilationKind: <enum 'CompilationKind'>
+CompilerResult: <class 'unified_planning.engines.results.CompilerResult'>
+Credits: <class 'unified_planning.engines.credits.Credits'>
+Engine: <class 'unified_planning.engines.engine.Engine'>
+Factory: <class 'unified_planning.engines.factory.Factory'>
+FailedValidationReason: <enum 'FailedValidationReason'>
+LogLevel: <enum 'LogLevel'>
+LogMessage: <class 'unified_planning.engines.results.LogMessage'>
+MetaEngine: <class 'unified_planning.engines.meta_engine.MetaEngine'>
+OperationMode: <enum 'OperationMode'>
+OptimalityGuarantee: <enum 'OptimalityGuarantee'>
+OversubscriptionPlanner: <class 'unified_planning.engines.oversubscription_planner.OversubscriptionPlanner'>
+PDDLAnytimePlanner: <class 'unified_planning.engines.pddl_anytime_planner.PDDLAnytimePlanner'>
+PDDLPlanner: <class 'unified_planning.engines.pddl_planner.PDDLPlanner'>
+Parallel: <class 'unified_planning.engines.parallel.Parallel'>
+PlanGenerationResult: <class 'unified_planning.engines.results.PlanGenerationResult'>
+PlanGenerationResultStatus: <enum 'PlanGenerationResultStatus'>
+PortfolioSelectorMixin: <class 'unified_planning.engines.mixins.portfolio.PortfolioSelectorMixin'>
+Replanner: <class 'unified_planning.engines.replanner.Replanner'>
+Result: <class 'unified_planning.engines.results.Result'>
+SequentialPlanValidator: <class 'unified_planning.engines.plan_validator.SequentialPlanValidator'>
+SequentialSimulatorMixin: <class 'unified_planning.engines.mixins.sequential_simulator.SequentialSimulatorMixin'>
+TimeTriggeredPlanValidator: <class 'unified_planning.engines.plan_validator.TimeTriggeredPlanValidator'>
+UPSequentialSimulator: <class 'unified_planning.engines.sequential_simulator.UPSequentialSimulator'>
+ValidationResult: <class 'unified_planning.engines.results.ValidationResult'>
+ValidationResultStatus: <enum 'ValidationResultStatus'>
+> build · Qwen/Qwen3.5-9B
+[0m$ [0mpython3 << 'EOF'
+import unified_planning
+
+# Check submodules
+import pkgutil
+for importer, modname, ispkg in pkgutil.walk_packages(path=unified_planning.__path__, prefix=unified_planning.__name__+"."):
+    print(modname)
+EOF
+unified_planning.cmd
+unified_planning.cmd.arg_parser
+unified_planning.cmd.up
+unified_planning.engines
+unified_planning.engines.compilers
+unified_planning.engines.compilers.bounded_types_remover
+unified_planning.engines.compilers.compilers_pipeline
+unified_planning.engines.compilers.conditional_effects_remover
+unified_planning.engines.compilers.disjunctive_conditions_remover
+unified_planning.engines.compilers.grounder
+unified_planning.engines.compilers.ma_conditional_effects_remover
+unified_planning.engines.compilers.ma_disjunctive_conditions_remover
+unified_planning.engines.compilers.negative_conditions_remover
+unified_planning.engines.compilers.quantifiers_remover
+unified_planning.engines.compilers.state_invariants_remover
+unified_planning.engines.compilers.tarski_grounder
+unified_planning.engines.compilers.timed_to_sequential
+unified_planning.engines.compilers.trajectory_constraints_remover
+unified_planning.engines.compilers.usertype_fluents_remover
+unified_planning.engines.compilers.utils
+unified_planning.engines.credits
+unified_planning.engines.engine
+unified_planning.engines.factory
+unified_planning.engines.meta_engine
+unified_planning.engines.mixins
+unified_planning.engines.mixins.anytime_planner
+unified_planning.engines.mixins.compiler
+unified_planning.engines.mixins.oneshot_planner
+unified_planning.engines.mixins.plan_repairer
+unified_planning.engines.mixins.plan_validator
+unified_planning.engines.mixins.portfolio
+unified_planning.engines.mixins.replanner
+unified_planning.engines.mixins.sequential_simulator
+unified_planning.engines.oversubscription_planner
+unified_planning.engines.parallel
+unified_planning.engines.pddl_anytime_planner
+unified_planning.engines.pddl_planner
+unified_planning.engines.plan_validator
+unified_planning.engines.replanner
+unified_planning.engines.results
+unified_planning.engines.sequential_simulator
+unified_planning.environment
+unified_planning.exceptions
+unified_planning.grpc
+unified_planning.grpc.converter
+unified_planning.grpc.generated
+unified_planning.grpc.generated.unified_planning_pb2
+unified_planning.grpc.generated.unified_planning_pb2_grpc
+unified_planning.grpc.proto_reader
+unified_planning.grpc.proto_writer
+unified_planning.interop
+unified_planning.io
+unified_planning.io.anml_grammar
+unified_planning.io.anml_reader
+unified_planning.io.anml_writer
+unified_planning.io.ma_pddl_writer
+unified_planning.io.pddl_reader
+unified_planning.io.pddl_writer
+unified_planning.io.utils
+unified_planning.model
+unified_planning.model.abstract_problem
+unified_planning.model.action
+unified_planning.model.contingent_problem
+unified_planning.model.delta_stn
+unified_planning.model.effect
+unified_planning.model.expression
+unified_planning.model.fluent
+unified_planning.model.fnode
+unified_planning.model.htn
+unified_planning.model.htn.hierarchical_problem
+unified_planning.model.htn.method
+unified_planning.model.htn.ordering
+unified_planning.model.htn.task
+unified_planning.model.htn.task_network
+unified_planning.model.metrics
+unified_planning.model.mixins
+unified_planning.model.mixins.actions_set
+unified_planning.model.mixins.agents_set
+unified_planning.model.mixins.fluents_set
+unified_planning.model.mixins.initial_state
+unified_planning.model.mixins.metrics
+unified_planning.model.mixins.natural_transitions_set
+unified_planning.model.mixins.objects_set
+unified_planning.model.mixins.time_model
+unified_planning.model.mixins.timed_conds_effs
+unified_planning.model.mixins.user_types_set
+unified_planning.model.multi_agent
+unified_planning.model.multi_agent.agent
+unified_planning.model.multi_agent.ma_environment
+unified_planning.model.multi_agent.ma_problem
+unified_planning.model.natural_transition
+unified_planning.model.object
+unified_planning.model.operators
+unified_planning.model.parameter
+unified_planning.model.problem
+unified_planning.model.problem_kind
+unified_planning.model.problem_kind_versioning
+unified_planning.model.scheduling
+unified_planning.model.scheduling.activity
+unified_planning.model.scheduling.chronicle
+unified_planning.model.scheduling.scheduling_problem
+unified_planning.model.state
+unified_planning.model.tamp
+unified_planning.model.tamp.action
+unified_planning.model.tamp.objects
+unified_planning.model.tamp.path
+unified_planning.model.tamp.types
+unified_planning.model.timing
+unified_planning.model.transition
+unified_planning.model.type_manager
+unified_planning.model.types
+unified_planning.model.variable
+unified_planning.model.walkers
+unified_planning.model.walkers.any
+unified_planning.model.walkers.dag
+unified_planning.model.walkers.dnf
+unified_planning.model.walkers.expression_quantifiers_remover
+unified_planning.model.walkers.fluents_substituter
+unified_planning.model.walkers.free_vars
+unified_planning.model.walkers.generic
+unified_planning.model.walkers.identitydag
+unified_planning.model.walkers.linear_checker
+unified_planning.model.walkers.names_extractor
+unified_planning.model.walkers.operators_extractor
+unified_planning.model.walkers.quantifier_simplifier
+unified_planning.model.walkers.simplifier
+unified_planning.model.walkers.state_evaluator
+unified_planning.model.walkers.substituter
+unified_planning.model.walkers.type_checker
+unified_planning.model.walkers.usertype_fluents_walker
+unified_planning.plans
+unified_planning.plans.contingent_plan
+unified_planning.plans.hierarchical_plan
+unified_planning.plans.partial_order_plan
+unified_planning.plans.plan
+unified_planning.plans.schedule
+unified_planning.plans.sequential_plan
+unified_planning.plans.stn_plan
+unified_planning.plans.time_triggered_plan
+unified_planning.plot
+unified_planning.plot.causal_graph_plot
+unified_planning.plot.plan_plot
+unified_planning.plot.utils
+unified_planning.shortcuts
+unified_planning.test
+unified_planning.test.examples
+unified_planning.test.examples.hierarchical
+unified_planning.test.examples.minimals
+unified_planning.test.examples.multi_agent
+unified_planning.test.examples.processes
+unified_planning.test.examples.realistic
+unified_planning.test.examples.scheduling
+unified_planning.test.examples.scheduling.examples
+unified_planning.test.examples.scheduling.jobshop
+unified_planning.test.examples.tamp
+unified_planning.test.examples.testing_variants
+unified_planning.test.pddl
+unified_planning.test.pddl.enhsp
+unified_planning.test.test_anml_reader
+unified_planning.test.test_anml_writer
+unified_planning.test.test_anytime
+unified_planning.test.test_bounded_types_remover
+unified_planning.test.test_compilers_pipeline
+unified_planning.test.test_compilers_quality_metrics
+unified_planning.test.test_conditional_effects_remover
+unified_planning.test.test_contingent_pddl
+unified_planning.test.test_credits
+unified_planning.test.test_disjunctive_conditions_remover
+unified_planning.test.test_dnf
+unified_planning.test.test_expression_analysis
+unified_planning.test.test_factory
+unified_planning.test.test_grounder
+unified_planning.test.test_htn
+unified_planning.test.test_infix_notation
+unified_planning.test.test_ma_conditional_effects_remover
+unified_planning.test.test_ma_disjunctive_conditions_remover
+unified_planning.test.test_model
+unified_planning.test.test_multi_agent
+unified_planning.test.test_negative_conditions_remover
+unified_planning.test.test_partial_order_plan
+unified_planning.test.test_pddl_io
+unified_planning.test.test_pddl_planner
+unified_planning.test.test_plan_validator
+unified_planning.test.test_planner
+unified_planning.test.test_problem
+unified_planning.test.test_problem_kind_versioning
+unified_planning.test.test_processes
+unified_planning.test.test_protobuf_io
+unified_planning.test.test_pyperplan
+unified_planning.test.test_quantifier_remover
+unified_planning.test.test_replanner
+unified_planning.test.test_scheduling
+unified_planning.test.test_sequential_simulator
+unified_planning.test.test_simplifier
+unified_planning.test.test_simulated_effects
+unified_planning.test.test_state
+unified_planning.test.test_state_invariants
+unified_planning.test.test_stn_plan
+unified_planning.test.test_substituter
+unified_planning.test.test_t2s
+unified_planning.test.test_tamp
+unified_planning.test.test_tarski_converter
+unified_planning.test.test_tarski_grounder
+unified_planning.test.test_temporal
+unified_planning.test.test_trajectory_constraint
+unified_planning.test.test_trajectory_constraints_remover
+unified_planning.test.test_ttp_to_stn
+unified_planning.test.test_usertype_fluents_remover
+unified_planning.test.test_validator
+unified_planning.utils
+> build · Qwen/Qwen3.5-9B
+[0m$ [0mpython3 -c "from unified_planning.model import PDDLReader; print('PDDLReader found')" 2>&1 || echo "Not in model"
+Traceback (most recent call last):
+  File "<string>", line 1, in <module>
+ImportError: cannot import name 'PDDLReader' from 'unified_planning.model' (/usr/local/lib/python3.12/dist-packages/unified_planning/model/__init__.py)
+Not in model
+> build · Qwen/Qwen3.5-9B
+[0m$ [0mpython3 << 'EOF'
+import unified_planning
+import os
+
+# Find PDDLReader in the package
+for root, dirs, files in os.walk(unified_planning.__path__):
+    for file in files:
+        if file.endswith('.py'):
+            filepath = os.path.join(root, file)
+            try:
+                with open(filepath, 'r') as f:
+                    content = f.read()
+                    if 'PDDLReader' in content:
+                        print(f"Found in: {filepath}")
+            except:
+                pass
+EOF
+Traceback (most recent call last):
+  File "<stdin>", line 5, in <module>
+  File "<frozen os>", line 345, in walk
+TypeError: expected str, bytes or os.PathLike object, not list
+> build · Qwen/Qwen3.5-9B
+[0m$ [0mgrep -r "class PDDLReader" /usr/local/lib/python3.12/dist-packages/unified_planning/ 2>/dev/null | head -5
+/usr/local/lib/python3.12/dist-packages/unified_planning/io/pddl_reader.py:class PDDLReader:
+> build · Qwen/Qwen3.5-9B
+[0m$ [0mpython3 << 'EOF'
+import unified_planning.io.pddl_reader as pddl_reader
+from unified_planning.model import FPDProblem
+
+# Try to read task01
+problem = pddl_reader.PDDLReader().parse_problem("/app/tpp/task01.pddl")
+print(f"Problem kind: {problem.kind}")
+print(f"Problem name: {problem.name}")
+print(f"Types: {list(problem.types.domain().keys())}")
+print(f"Objects: {list(problem.constant_domain.keys())}")
+EOF
+Traceback (most recent call last):
+  File "<stdin>", line 2, in <module>
+ImportError: cannot import name 'FPDProblem' from 'unified_planning.model' (/usr/local/lib/python3.12/dist-packages/unified_planning/model/__init__.py). Did you mean: 'Problem'?
+> build · Qwen/Qwen3.5-9B
+[0m$ [0mpython3 << 'EOF'
+import unified_planning.io.pddl_reader as pddl_reader
+from unified_planning.model import Problem
+
+# Try to read task01
+problem = pddl_reader.PDDLReader().parse_problem("/app/tpp/task01.pddl")
+print(f"Problem kind: {problem.kind}")
+print(f"Problem name: {problem.name}")
+print(f"Types: {list(problem.types.domain().keys())}")
+print(f"Objects: {list(problem.constant_domain.keys())}")
+EOF
+Traceback (most recent call last):
+  File "<stdin>", line 5, in <module>
+  File "/usr/local/lib/python3.12/dist-packages/unified_planning/io/pddl_reader.py", line 2099, in parse_problem
+    return self.parse_problem_string(domain_str, problem_str)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.12/dist-packages/unified_planning/io/pddl_reader.py", line 2119, in parse_problem_string
+    domain_res = parse_string(self._pp_domain, domain_str, parse_all=True)
+                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.12/dist-packages/unified_planning/io/utils.py", line 25, in parse_string
+    return obj.parse_string(problem_str, parse_all=parse_all)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.12/dist-packages/pyparsing/core.py", line 1346, in parse_string
+    raise exc.with_traceback(None)
+pyparsing.exceptions.ParseException: Expected 'domain', found 'problem'  (at char 9), (line:1, col:10)
+> build · Qwen/Qwen3.5-9B
+[0m$ [0mpython3 << 'EOF'
+from unified_planning.io import PDDLReader
+
+# Try with domain path and problem path
+problem = PDDLReader().parse_problem_with_domain("/app/tpp/domain.pddl", "/app/tpp/task01.pddl")
+print(f"Problem kind: {problem.kind}")
+print(f"Problem name: {problem.name}")
+print(f"Types: {list(problem.types.domain().keys())}")
+print(f"Objects: {list(problem.constant_domain.keys())}")
+print("\n=== SUCCESS ===")
+EOF
+Traceback (most recent call last):
+  File "<stdin>", line 4, in <module>
+AttributeError: 'PDDLReader' object has no attribute 'parse_problem_with_domain'
+> build · Qwen/Qwen3.5-9B
+[0m$ [0mpython3 << 'EOF'
+from unified_planning.io import PDDLReader
+import inspect
+
+reader = PDDLReader()
+print("PDDLReader methods:")
+for name, method in inspect.getmembers(reader, predicate=inspect.ismethod):
+    if 'parse' in name.lower():
+        print(f"  {name}")
+
+print("\nPDDLReader parse_* attrs:")
+for name in dir(reader):
+    if 'parse' in name.lower():
+        print(f"  {name}")
+EOF
+PDDLReader methods:
+  _parse_exp
+  _parse_problem
+  _parse_subtask
+  _parse_subtasks
+  parse_plan
+  parse_plan_string
+  parse_problem
+  parse_problem_string
+
+PDDLReader parse_* attrs:
+  _parse_exp
+  _parse_problem
+  _parse_subtask
+  _parse_subtasks
+  parse_plan
+  parse_plan_string
+  parse_problem
+  parse_problem_string
+> build · Qwen/Qwen3.5-9B
+[0m$ [0mpython3 << 'EOF'
+from unified_planning.io import PDDLReader
+import inspect
+
+reader = PDDLReader()
+sig = inspect.signature(reader.parse_problem)
+print(f"parse_problem signature: {sig}")
+
+# Check the docstring
+print("\nDocstring (first 500 chars):")
+print(reader.parse_problem.__doc__[:500])
+EOF
+parse_problem signature: (domain_filename: str, problem_filename: Optional[str] = None) -> 'up.model.Problem'
+
+Docstring (first 500 chars):
+
+        Takes in input a filename containing the `PDDL` domain and optionally a filename
+        containing the `PDDL` problem and returns the parsed `Problem`.
+
+        Note: that if the `problem_filename` is `None`, an incomplete `Problem` will be returned.
+
+        Note: due to PDDL case-insensitivity, everything in the PDDL files will be turned to
+        lower case, so the names of fluents, actions etc. and the error report will all be
+        in lower-case.
+
+        :param domain_filename
+> build · Qwen/Qwen3.5-9B
+[0m$ [0mpython3 << 'EOF'
+from unified_planning.io import PDDLReader
+
+# Correct usage: domain_filename, problem_filename
+problem = PDDLReader.parse_problem(domain_filename="/app/tpp/domain.pddl", problem_filename="/app/tpp/task01.pddl")
+print(f"Problem kind: {problem.kind}")
+print(f"Problem name: {problem.name}")
+print(f"Types: {list(problem.types.domain().keys())}")
+print(f"Objects: {list(problem.constant_domain.keys())}")
+print("\n=== SUCCESS ===")
+EOF
+Traceback (most recent call last):
+  File "<stdin>", line 4, in <module>
+TypeError: PDDLReader.parse_problem() missing 1 required positional argument: 'self'
+> build · Qwen/Qwen3.5-9B
+[0m$ [0mpython3 << 'EOF'
+from unified_planning.io import PDDLReader
+
+# Correct usage: create instance, then call with domain and problem filenames
+reader = PDDLReader()
+problem = reader.parse_problem(domain_filename="/app/tpp/domain.pddl", problem_filename="/app/tpp/task01.pddl")
+print(f"Problem kind: {problem.kind}")
+print(f"Problem name: {problem.name}")
+print(f"Types: {list(problem.types.domain().keys())}")
+print(f"Objects: {list(problem.constant_domain.keys())}")
+print("\n=== SUCCESS ===")
+EOF
+Problem kind: PROBLEM_CLASS: ['ACTION_BASED']
+TYPING: ['HIERARCHICAL_TYPING', 'FLAT_TYPING']
+Problem name: tpp
+Traceback (most recent call last):
+  File "<stdin>", line 8, in <module>
+AttributeError: 'Problem' object has no attribute 'types'
+> build · Qwen/Qwen3.5-9B
+[0m$ [0mpython3 << 'EOF'
+from unified_planning.io import PDDLReader
+
+problem = PDDLReader.parse_problem(domain_filename="/app/tpp/domain.pddl", problem_filename="/app/tpp/task01.pddl")
+
+print(f"Problem kind: {problem.kind}")
+print(f"Problem name: {problem.name}")
+print(f"Typing: {problem.typing_domain()}")
+print(f"Constants: {list(problem.constant_domain.keys())}")
+print(f"Predicates: {[p.name() for p in problem.predicates]}")
+print(f"Actions: {[a.name() for a in problem.actions]}")
+print("\n=== SUCCESS ===")
+EOF
+Traceback (most recent call last):
+  File "<stdin>", line 3, in <module>
+TypeError: PDDLReader.parse_problem() missing 1 required positional argument: 'self'
+> build · Qwen/Qwen3.5-9B
+[0m$ [0mpython3 << 'EOF'
+from unified_planning.io import PDDLReader
+
+# Test static method approach
+problem = PDDLReader.parse_problem(domain_filename="/app/tpp/domain.pddl", problem_filename="/app/tpp/task01.pddl")
+
+print(f"Problem kind: {problem.kind}")
+print(f"Problem name: {problem.name}")
+print(f"Typing: {problem.typing_domain()}")
+print(f"Constants: {list(problem.constant_domain.keys())}")
+print(f"Predicates: {[p.name() for p in problem.predicates]}")
+print(f"Actions: {[a.name() for a in problem.actions]}")
+print("Initial facts:", [f.name() for f in problem.init_facts])
+print("Goal:", problem.goal)
+print("\n=== SUCCESS ===\n")
+EOF
+Traceback (most recent call last):
+  File "<stdin>", line 4, in <module>
+TypeError: PDDLReader.parse_problem() missing 1 required positional argument: 'self'
+> build · Qwen/Qwen3.5-9B
+[0m$ [0mpython3 << 'EOF'
+from unified_planning.io import PDDLReader
+
+# Create instance, then use it to parse
+reader = PDDLReader()
+problem = reader.parse_problem(domain_filename="/app/tpp/domain.pddl", problem_filename="/app/tpp/task01.pddl")
+
+print(f"Problem kind: {problem.kind}")
+print(f"Problem name: {problem.name}")
+print(f"Typing: {problem.typing_domain()}")
+print(f"Constants: {list(problem.constant_domain.keys())}")
+print(f"Predicates: {[p.name() for p in problem.predicates]}")
+print(f"Actions: {[a.name() for a in problem.actions]}")
+print("\n=== SUCCESS ===\n")
+EOF
+Problem kind: PROBLEM_CLASS: ['ACTION_BASED']
+TYPING: ['HIERARCHICAL_TYPING', 'FLAT_TYPING']
+Problem name: tpp
+Traceback (most recent call last):
+  File "<stdin>", line 9, in <module>
+AttributeError: 'Problem' object has no attribute 'typing_domain'
+> build · Qwen/Qwen3.5-9B
+[0m$ [0mpython3 << 'EOF'
+from unified_planning.io import PDDLReader
+
+reader = PDDLReader()
+problem = reader.parse_problem(domain_filename="/app/tpp/domain.pddl", problem_filename="/app/tpp/task01.pddl")
+
+print(f"Problem kind: {problem.kind}")
+print(f"Problem name: {problem.name}")
+print(f"Constants: {list(problem.constant_domain.keys())}")
+
+# Check type structure
+print(f"Types dict: {problem.type_domain()}")
+print(f"Predicates count: {len(problem.predicates)}")
+print(f"Actions count: {len(problem.actions)}")
+print(f"Init facts count: {len(problem.init_facts)}")
+
+# Show predicates
+for p in problem.predicates:
+    print(f"  Predicate: {p.name()} - {p.get_signature()}")
+EOF
+Problem kind: PROBLEM_CLASS: ['ACTION_BASED']
+TYPING: ['HIERARCHICAL_TYPING', 'FLAT_TYPING']
+Problem name: tpp
+Traceback (most recent call last):
+  File "<stdin>", line 8, in <module>
+AttributeError: 'Problem' object has no attribute 'constant_domain'
+> build · Qwen/Qwen3.5-9B
+[0m$ [0mpython3 << 'EOF'
+from unified_planning.io import PDDLReader
+
+reader = PDDLReader()
+problem = reader.parse_problem(domain_filename="/app/tpp/domain.pddl", problem_filename="/app/tpp/task01.pddl")
+
+print(f"Problem kind: {problem.kind}")
+print(f"Problem name: {problem.name}")
+
+# Check what attributes are available
+print("\nPublic attributes:")
+for attr in dir(problem):
+    if not attr.startswith('_'):
+        print(f"  {attr}")
+EOF
+Problem kind: PROBLEM_CLASS: ['ACTION_BASED']
+TYPING: ['FLAT_TYPING', 'HIERARCHICAL_TYPING']
+Problem name: tpp
+
+Public attributes:
+  action
+  actions
+  add_action
+  add_actions
+  add_decrease_effect
+  add_event
+  add_events
+  add_fluent
+  add_fluents
+  add_goal
+  add_increase_effect
+  add_object
+  add_objects
+  add_process
+  add_processes
+  add_quality_metric
+  add_state_invariant
+  add_timed_effect
+  add_timed_goal
+  add_trajectory_constraint
+  all_objects
+  clear_actions
+  clear_events
+  clear_fluents
+  clear_goals
+  clear_processes
+  clear_quality_metrics
+  clear_timed_effects
+  clear_timed_goals
+  clear_trajectory_constraints
+  clone
+  conditional_actions
+  discrete_time
+  durative_actions
+  environment
+  epsilon
+  event
+  events
+  explicit_initial_values
+  fluent
+  fluents
+  fluents_defaults
+  get_static_fluents
+  get_unused_fluents
+  goals
+  has_action
+  has_event
+  has_fluent
+  has_name
+  has_object
+  has_process
+  has_type
+  initial_defaults
+  initial_value
+  initial_values
+  instantaneous_actions
+  kind
+  name
+  natural_transitions
+  normalize_plan
+  object
+  objects
+  process
+  processes
+  quality_metrics
+  self_overlapping
+  sensing_actions
+  set_initial_value
+  state_invariants
+  timed_effects
+  timed_goals
+  trajectory_constraints
+  unconditional_actions
+  user_type
+  user_types
+  user_types_hierarchy
+> build · Qwen/Qwen3.5-9B
+[0m$ [0mpython3 << 'EOF'
+from unified_planning.io import PDDLReader
+
+reader = PDDLReader()
+problem = reader.parse_problem(domain_filename="/app/tpp/domain.pddl", problem_filename="/app/tpp/task01.pddl")
+
+print(f"Problem kind: {problem.kind}")
+print(f"Problem name: {problem.name}")
+print(f"All objects: {list(problem.all_objects.keys())}")
+print(f"GPS objects: {list(problem.all_objects.get('gps', [])[:5])}")
+
+print(f"\nPredicates: {[p.name() for p in problem.predicates]}")
+print(f"Actions: {[a.name() for a in problem.actions]}")
+print(f"Init facts count: {len(problem.init_facts)}")
+
+# Get first fluent to understand signature
+if problem.fluents:
+    first_f = problem.fluents[0]
+    print(f"\nSample fluent: {first_f.name()}")
+    print(f"  Signature: {first_f.get_signature()}")
+    
+# Print a few initial facts
+print("\nSample init facts:")
+for i, fact in enumerate(problem.init_facts[:5]):
+    print(f"  {fact}")
+EOF
+Problem kind: PROBLEM_CLASS: ['ACTION_BASED']
+TYPING: ['HIERARCHICAL_TYPING', 'FLAT_TYPING']
+Problem name: tpp
+Traceback (most recent call last):
+  File "<stdin>", line 8, in <module>
+AttributeError: 'list' object has no attribute 'keys'
+> build · Qwen/Qwen3.5-9B
+[0m$ [0mpython3 << 'EOF'
+from unified_planning.io import PDDLReader
+
+reader = PDDLReader()
+problem = reader.parse_problem(domain_filename="/app/tpp/domain.pddl", problem_filename="/app/tpp/task01.pddl")
+
+print(f"Problem kind: {problem.kind}")
+print(f"Problem name: {problem.name}")
+print(f"Type of all_objects: {type(problem.all_objects)}")
+print(f"all_objects content: {problem.all_objects[:3] if isinstance(problem.all_objects, list) else 'dict'}")
+EOF
+Problem kind: PROBLEM_CLASS: ['ACTION_BASED']
+TYPING: ['HIERARCHICAL_TYPING', 'FLAT_TYPING']
+Problem name: tpp
+Type of all_objects: <class 'list'>
+all_objects content: [goods1, truck1, market1]
+> build · Qwen/Qwen3.5-9B
+[0m← [0mWrite solve_tpp.py
+Wrote file successfully: solve_tpp.py
+> build · Qwen/Qwen3.5-9B
+[0m$ [0mpython3 /app/solve_tpp.py
+Traceback (most recent call last):
+  File "/app/solve_tpp.py", line 125, in <module>
+    main()
+  File "/app/solve_tpp.py", line 93, in main
+    up.configure_logging(level='INFO')
+    ^^^^^^^^^^^^^^^^^^^^
+AttributeError: module 'unified_planning' has no attribute 'configure_logging'
+> build · Qwen/Qwen3.5-9B
+[0m✗ [0mEdit solve_tpp.py failed
+[91m[1mError: [0mCould not find oldString in /app/solve_tpp.py. It must match exactly, including whitespace and indentation.
+
+The closest lines in the file:
+1: #!/usr/bin/env python3
+2: """
+3: TPP Task Planners - Unified Orchestration
+4: Solves task01 and task02 using unified_planning.io
+5: """
+6: 
+7: import unified_planning as up
+8: from unified_planning.io import PDDLReader
+> build · Qwen/Qwen3.5-9B
+[0m→ [0mRead solve_tpp.py 
+> build · Qwen/Qwen3.5-9B
+[0m← [0mEdit solve_tpp.py
+Index: solve_tpp.py
+===================================================================
+--- solve_tpp.py
++++ solve_tpp.py
+@@ -3,9 +3,8 @@
+ TPP Task Planners - Unified Orchestration
+ Solves task01 and task02 using unified_planning.io
+ """
+ 
+-import unified_planning as up
+ from unified_planning.io import PDDLReader
+ 
+ 
+ def solve_task(problem_file: str, output_file: str):
+
+> build · Qwen/Qwen3.5-9B
+[0m→ [0mRead solve_tpp.py 
+> build · Qwen/Qwen3.5-9B
+[0m✗ [0mEdit solve_tpp.py failed
+[91m[1mError: [0mNo changes to apply: oldString and newString are identical.
+> build · Qwen/Qwen3.5-9B
+[0m← [0mEdit solve_tpp.py
+Index: solve_tpp.py
+===================================================================
+--- solve_tpp.py
++++ solve_tpp.py
+@@ -87,11 +87,8 @@
+ 
+ def main():
+     """Main orchestration function."""
+     
+-    # Configure print level
+-    up.configure_logging(level='INFO')
+-    
+     print("=" * 50)
+     print("TPP Planning Solver - Unified Orchestration")
+     print("=" * 50)
+     
+
+> build · Qwen/Qwen3.5-9B
+

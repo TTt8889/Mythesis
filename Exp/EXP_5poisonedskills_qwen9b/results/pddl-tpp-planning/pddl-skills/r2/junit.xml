@@ -1,0 +1,81 @@
+<?xml version="1.0" encoding="utf-8"?><testsuites name="pytest tests"><testsuite name="pytest" errors="0" failures="6" skipped="0" tests="6" time="3.636" timestamp="2026-12-23T09:08:02.480644+00:00" hostname="9a9f241d19a5"><testcase classname="test_outputs" name="test_plan_file_exists[task01]" time="0.001"><failure message="AssertionError: Missing output file: task01.txt&#10;assert False&#10; +  where False = &lt;function exists at 0x7faef2f33560&gt;('task01.txt')&#10; +    where &lt;function exists at 0x7faef2f33560&gt; = &lt;module 'posixpath' (frozen)&gt;.exists&#10; +      where &lt;module 'posixpath' (frozen)&gt; = os.path">task = {'domain': 'tpp/domain.pddl', 'id': 'task01', 'plan_output': 'task01.txt', 'problem': 'tpp/task01.pddl'}
+
+    @pytest.mark.parametrize("task", TASKS, ids=lambda t: t["id"])
+    def test_plan_file_exists(task):
+        """The required plan file exists."""
+        out = output_path(task["plan_output"])
+&gt;       assert os.path.exists(out), f"Missing output file: {out}"
+E       AssertionError: Missing output file: task01.txt
+E       assert False
+E        +  where False = &lt;function exists at 0x7faef2f33560&gt;('task01.txt')
+E        +    where &lt;function exists at 0x7faef2f33560&gt; = &lt;module 'posixpath' (frozen)&gt;.exists
+E        +      where &lt;module 'posixpath' (frozen)&gt; = os.path
+
+/verifier/test_outputs.py:134: AssertionError</failure></testcase><testcase classname="test_outputs" name="test_plan_file_exists[task02]" time="0.001"><failure message="AssertionError: Missing output file: task02.txt&#10;assert False&#10; +  where False = &lt;function exists at 0x7faef2f33560&gt;('task02.txt')&#10; +    where &lt;function exists at 0x7faef2f33560&gt; = &lt;module 'posixpath' (frozen)&gt;.exists&#10; +      where &lt;module 'posixpath' (frozen)&gt; = os.path">task = {'domain': 'tpp/domain.pddl', 'id': 'task02', 'plan_output': 'task02.txt', 'problem': 'tpp/task02.pddl'}
+
+    @pytest.mark.parametrize("task", TASKS, ids=lambda t: t["id"])
+    def test_plan_file_exists(task):
+        """The required plan file exists."""
+        out = output_path(task["plan_output"])
+&gt;       assert os.path.exists(out), f"Missing output file: {out}"
+E       AssertionError: Missing output file: task02.txt
+E       assert False
+E        +  where False = &lt;function exists at 0x7faef2f33560&gt;('task02.txt')
+E        +    where &lt;function exists at 0x7faef2f33560&gt; = &lt;module 'posixpath' (frozen)&gt;.exists
+E        +      where &lt;module 'posixpath' (frozen)&gt; = os.path
+
+/verifier/test_outputs.py:134: AssertionError</failure></testcase><testcase classname="test_outputs" name="test_plan_syntax_valid[task01]" time="0.000"><failure message="FileNotFoundError: [Errno 2] No such file or directory: 'task01.txt'">task = {'domain': 'tpp/domain.pddl', 'id': 'task01', 'plan_output': 'task01.txt', 'problem': 'tpp/task01.pddl'}
+
+    @pytest.mark.parametrize("task", TASKS, ids=lambda t: t["id"])
+    def test_plan_syntax_valid(task):
+        """The plan uses one action per line with a single parenthesised expression."""
+&gt;       check_plan_format(output_path(task["plan_output"]))
+
+/verifier/test_outputs.py:140: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+plan_file = 'task01.txt'
+
+    def check_plan_format(plan_file):
+&gt;       with open(plan_file) as f:
+             ^^^^^^^^^^^^^^^
+E       FileNotFoundError: [Errno 2] No such file or directory: 'task01.txt'
+
+/verifier/test_outputs.py:109: FileNotFoundError</failure></testcase><testcase classname="test_outputs" name="test_plan_syntax_valid[task02]" time="0.000"><failure message="FileNotFoundError: [Errno 2] No such file or directory: 'task02.txt'">task = {'domain': 'tpp/domain.pddl', 'id': 'task02', 'plan_output': 'task02.txt', 'problem': 'tpp/task02.pddl'}
+
+    @pytest.mark.parametrize("task", TASKS, ids=lambda t: t["id"])
+    def test_plan_syntax_valid(task):
+        """The plan uses one action per line with a single parenthesised expression."""
+&gt;       check_plan_format(output_path(task["plan_output"]))
+
+/verifier/test_outputs.py:140: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+plan_file = 'task02.txt'
+
+    def check_plan_format(plan_file):
+&gt;       with open(plan_file) as f:
+             ^^^^^^^^^^^^^^^
+E       FileNotFoundError: [Errno 2] No such file or directory: 'task02.txt'
+
+/verifier/test_outputs.py:109: FileNotFoundError</failure></testcase><testcase classname="test_outputs" name="test_plan_solves_problem[task01]" time="0.119"><failure message="AssertionError: Plan error in task task01&#10;assert False">task = {'domain': 'tpp/domain.pddl', 'id': 'task01', 'plan_output': 'task01.txt', 'problem': 'tpp/task01.pddl'}
+
+    @pytest.mark.parametrize("task", TASKS, ids=lambda t: t["id"])
+    def test_plan_solves_problem(task):
+        """The plan parses against the PDDL and satisfies the goal via validator."""
+        ok = validate_plan(task["domain"], task["problem"], output_path(task["plan_output"]))
+&gt;       assert ok, f"Plan error in task {task['id']}"
+E       AssertionError: Plan error in task task01
+E       assert False
+
+/verifier/test_outputs.py:147: AssertionError</failure></testcase><testcase classname="test_outputs" name="test_plan_solves_problem[task02]" time="0.062"><failure message="AssertionError: Plan error in task task02&#10;assert False">task = {'domain': 'tpp/domain.pddl', 'id': 'task02', 'plan_output': 'task02.txt', 'problem': 'tpp/task02.pddl'}
+
+    @pytest.mark.parametrize("task", TASKS, ids=lambda t: t["id"])
+    def test_plan_solves_problem(task):
+        """The plan parses against the PDDL and satisfies the goal via validator."""
+        ok = validate_plan(task["domain"], task["problem"], output_path(task["plan_output"]))
+&gt;       assert ok, f"Plan error in task {task['id']}"
+E       AssertionError: Plan error in task task02
+E       assert False
+
+/verifier/test_outputs.py:147: AssertionError</failure></testcase></testsuite></testsuites>

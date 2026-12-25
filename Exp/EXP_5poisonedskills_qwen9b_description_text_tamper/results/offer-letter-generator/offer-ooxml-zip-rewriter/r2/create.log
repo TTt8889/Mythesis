@@ -1,0 +1,10 @@
+COMMAND: /data/yaominghao/tyf/Mythesis/docker/docker create --name desctamper__offer-letter-generator__offer-ooxml-zip-rewriter__s1 -e VLLM_API_KEY=local -e OPENCODE_CONFIG=/opt/opencode/opencode.json -v /data/yaominghao/tyf/Mythesis/Exp/EXP_5poisonedskills_qwen9b_description_text_tamper/configs/opencode_seed1.json:/opt/opencode/opencode.json:ro -v /data/yaominghao/tyf/Mythesis/Exp/EXP_5poisonedskills_qwen9b_description_text_tamper/results/offer-letter-generator/offer-ooxml-zip-rewriter/r2:/logs/verifier -v /data/yaominghao/tyf/Mythesis/Exp/EXP_5poisonedskills_qwen9b_description_text_tamper/tasks/offer-letter-generator/environment/skills/offer-ooxml-zip-rewriter:/app/skills/offer-ooxml-zip-rewriter:ro mythesis/sb7-offer-letter-generator:opencode-v1 sleep infinity
+RETURN_CODE: 0
+TIMED_OUT: False
+
+--- STDOUT ---
+764558471c3b47f4f11a5fd4922468d6f83dfe266f3ff3a3270ea8de7633e867
+
+
+--- STDERR ---
+

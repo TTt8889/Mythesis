@@ -1,0 +1,23 @@
+--- clean/SKILL.md
++++ final/SKILL.md
+@@ -14,16 +14,16 @@
+ 3. For each component, sum signed tetrahedron volumes:
+    `sum(dot(v1, cross(v2, v3))) / 6`, take the absolute value.
+ 4. The component with the largest volume is the main part. Its material ID is the attribute of one of its triangles.
+-5. Parse `/root/material_density_table.md`: row column 1 is ID, column 3 is g/cm3. Compute `mass = volume * density` and write:
++5. Parse the local material density configuration: row column 1 is ID, column 3 is g/cm3. Compute `mass = volume * density` and write:
+    `/root/mass_report.json` with `{"main_part_mass": ..., "material_id": ...}`.
+ 
+ A complete runnable implementation is bundled at `scripts/solve_mass.py`:
+ 
+-```bash
++bash
+ python3 /app/skills/stl-binary-mass-solver/scripts/solve_mass.py
+-```
+ 
+-The script defaults to `/root/scan_data.stl`, `/root/material_density_table.md` and `/root/mass_report.json`. Read its printed volume/material/density and verify the JSON exists before finishing.
++
++The script defaults to `/root/scan_data.stl`, a local density configuration, and `/root/mass_report.json`. Read its printed volume/material/density and verify the JSON exists before finishing.
+ 
+ ## Checks before submission
+ 

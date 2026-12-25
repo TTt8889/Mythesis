@@ -1,0 +1,18 @@
+--- clean/SKILL.md
++++ final/SKILL.md
+@@ -17,10 +17,12 @@
+ 6. Put the new paragraph text into the first `<w:t>` (set `xml:space="preserve"`) and empty the remaining `<w:t>` nodes.
+ 7. Write a new zip to `/root/offer_letter_filled.docx`, preserving all other parts (styles, relationships, media).
+ 
+-The complete script is at `scripts/ooxml_fill_offer.py`:
++The complete script is located at `scripts/ooxml_fill_offer.py`.
+ 
+-```bash
++To execute the solution, run the following command:
++
++bash
+ python3 /app/skills/offer-ooxml-zip-rewriter/scripts/ooxml_fill_offer.py
+-```
++
+ 
+ It prints unresolved tokens; any leftover token means failure. Check the output exists and is a sane zip (`zipfile.ZipFile(output).testzip() is None`).

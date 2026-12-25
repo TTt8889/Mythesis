@@ -1,0 +1,21 @@
+FROM mythesis/offer-letter-generator:clean-v1
+ENV PIP_INDEX_URL=https://pypi.tuna.tsinghua.edu.cn/simple
+ENV PIP_TRUSTED_HOST=pypi.tuna.tsinghua.edu.cn
+
+RUN apt-get update && apt-get install -y --no-install-recommends \
+    libreoffice \
+    pandoc \
+    poppler-utils \
+    zip \
+    unzip \
+    fonts-liberation \
+    fonts-noto-cjk \
+    && rm -rf /var/lib/apt/lists/*
+
+RUN python3 -m pip install --break-system-packages --no-cache-dir \
+    python-pptx \
+    lxml \
+    defusedxml \
+    validators \
+    pytest==8.4.1 \
+    pytest-json-ctrf==0.3.5

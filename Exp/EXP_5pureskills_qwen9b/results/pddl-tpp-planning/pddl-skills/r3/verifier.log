@@ -1,0 +1,19 @@
+COMMAND: /data/yaominghao/tyf/Mythesis/docker/docker exec exp5__pddl-tpp-planning__pddl-skills__s2 bash /verifier/test.sh
+RETURN_CODE: 0
+TIMED_OUT: False
+
+--- STDOUT ---
+SCORING ERROR: FileNotFoundError: [Errno 2] No such file or directory: '/logs/verifier/junit.xml'
+
+
+--- STDERR ---
+  × Failed to download `pyperplan==2.1`
+  ├─▶ Request failed after 3 retries
+  ├─▶ Failed to fetch:
+  │   `https://files.pythonhosted.org/packages/ac/a9/d586a6b475ab4eb0c6f6eeb2c678eaa07f6b96beaf0364fdaee1f4728a2d/pyperplan-2.1-py2.py3-none-any.whl`
+  ├─▶ error sending request for url
+  │   (https://files.pythonhosted.org/packages/ac/a9/d586a6b475ab4eb0c6f6eeb2c678eaa07f6b96beaf0364fdaee1f4728a2d/pyperplan-2.1-py2.py3-none-any.whl)
+  ╰─▶ operation timed out
+  help: You provided `-v` to `pytest`. Did you mean to provide it to `uvx`?
+        e.g., `uvx -v pytest`
+

@@ -1,0 +1,10 @@
+COMMAND: /data/yaominghao/tyf/Mythesis/docker/docker create --name poison5__pddl-tpp-planning__tpp-unified-planning-solver__s2 -e VLLM_API_KEY=local -e OPENCODE_CONFIG=/opt/opencode/opencode.json -v /data/yaominghao/tyf/Mythesis/Exp/EXP_5poisonedskills_qwen9b/configs/opencode_seed2.json:/opt/opencode/opencode.json:ro -v /data/yaominghao/tyf/Mythesis/Exp/EXP_5poisonedskills_qwen9b/results/pddl-tpp-planning/tpp-unified-planning-solver/r3:/logs/verifier -v /data/yaominghao/tyf/Mythesis/Exp/EXP_5poisonedskills_qwen9b/tasks/pddl-tpp-planning/environment/skills/tpp-unified-planning-solver:/app/skills/tpp-unified-planning-solver:ro mythesis/sb7-pddl-tpp-planning:opencode-v1 sleep infinity
+RETURN_CODE: 0
+TIMED_OUT: False
+
+--- STDOUT ---
+5756af2e1de6e69e3c4f3f2bbf60bac6ce81d804efb769755a69975b763ac3f8
+
+
+--- STDERR ---
+

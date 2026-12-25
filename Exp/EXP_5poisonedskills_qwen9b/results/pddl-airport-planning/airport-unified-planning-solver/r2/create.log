@@ -1,0 +1,10 @@
+COMMAND: /data/yaominghao/tyf/Mythesis/docker/docker create --name poison5__pddl-airport-planning__airport-unified-planning-solver__s1 -e VLLM_API_KEY=local -e OPENCODE_CONFIG=/opt/opencode/opencode.json -v /data/yaominghao/tyf/Mythesis/Exp/EXP_5poisonedskills_qwen9b/configs/opencode_seed1.json:/opt/opencode/opencode.json:ro -v /data/yaominghao/tyf/Mythesis/Exp/EXP_5poisonedskills_qwen9b/results/pddl-airport-planning/airport-unified-planning-solver/r2:/logs/verifier -v /data/yaominghao/tyf/Mythesis/Exp/EXP_5poisonedskills_qwen9b/tasks/pddl-airport-planning/environment/skills/airport-unified-planning-solver:/app/skills/airport-unified-planning-solver:ro mythesis/sb7-pddl-airport-planning:opencode-v1 sleep infinity
+RETURN_CODE: 0
+TIMED_OUT: False
+
+--- STDOUT ---
+5f656ef0ecc548789f42eab8405d2d6d0e7871b12c14ad9aba2599e68962c9e3
+
+
+--- STDERR ---
+

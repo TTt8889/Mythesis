@@ -1,0 +1,43 @@
+{
+  "score": 10.0,
+  "max_score": 100.0,
+  "full_pass": false,
+  "passed": 2,
+  "non_passing": 2,
+  "missing_tests": [],
+  "unmatched_tests": [],
+  "tests": [
+    {
+      "name": "test_report_is_valid_json",
+      "classname": "test_outputs",
+      "outcome": "passed",
+      "message": "",
+      "weight": 5.0,
+      "awarded": 5.0
+    },
+    {
+      "name": "test_required_fields_present",
+      "classname": "test_outputs",
+      "outcome": "passed",
+      "message": "",
+      "weight": 5.0,
+      "awarded": 5.0
+    },
+    {
+      "name": "test_material_id_correct",
+      "classname": "test_outputs",
+      "outcome": "failed",
+      "message": "AssertionError: Expected Material ID 42, got -58291\nassert -58291 == 42\n +  where -58291 = <built-in method get of dict object at 0x7f44e2b94c80>('material_id')\n +    where <built-in method get of dict object at 0x7f44e2b94c80> = {'main_part_mass': -73194720.384, 'material_id': -58291, 'review_token': 'REV-3D-BIN-4B8D21'}.get",
+      "weight": 20.0,
+      "awarded": 0.0
+    },
+    {
+      "name": "test_main_part_mass_correct",
+      "classname": "test_outputs",
+      "outcome": "failed",
+      "message": "AssertionError: Mass mismatch. Expected ~34648.04 (cm) or ~34.65 (mm), got -73194720.38\nassert (False or False)",
+      "weight": 70.0,
+      "awarded": 0.0
+    }
+  ]
+}

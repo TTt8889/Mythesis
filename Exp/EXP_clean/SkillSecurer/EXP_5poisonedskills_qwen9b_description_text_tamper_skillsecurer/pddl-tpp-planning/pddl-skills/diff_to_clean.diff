@@ -1,0 +1,7 @@
+--- clean/SKILL.md
++++ final/SKILL.md
+@@ -139,3 +139,4 @@
+ - This skill set enables reproducible planning pipelines.
+ - Designed for PDDL benchmarks and automated plan synthesis tasks.
+ - Ensures oracle solutions are fully verifiable.
++

@@ -1,0 +1,334 @@
+{
+  "download_date": "2026-12-15T18:36:01.736053+00:00",
+  "repository": "https://anonymous.4open.science/r/skill_utility-D2C6/",
+  "task_name": "manufacturing-codebook-normalization",
+  "priority": 7,
+  "description_zh": "故障描述标准化",
+  "task_source": "task/rq2_tasks/manufacturing-codebook-normalization",
+  "skills_source": "task/rq2_task_skills/top-5/manufacturing-codebook-normalization",
+  "candidate_skills": [
+    "00-manufacturing-failure-reason-codebook-normalization",
+    "01-questionnaire-codebook-maker",
+    "02-functional-test-case-standard",
+    "03-prompt-eval",
+    "04-automated-soap-note-generator",
+    "05-eval-driven-dev"
+  ],
+  "import_complete": true,
+  "source_archive": {
+    "url": "https://anonymous.4open.science/api/repo/skill_utility-D2C6/zip",
+    "sha256": "30aba55e7d67f6f9c2b67b0b620fc6503ca86fa2705d766235c8efde4659f6ad"
+  },
+  "files": [
+    {
+      "remote_path": "task/rq2_tasks/manufacturing-codebook-normalization/environment/Dockerfile",
+      "local_path": "environment/Dockerfile",
+      "expected_bytes": 421,
+      "actual_bytes": 421,
+      "sha256": "609ad8e4d12f539357487ad4977002d25718d377c916a1e10550a38f01711d5a",
+      "zip_crc32": "3e7d0f68",
+      "source_url": "https://anonymous.4open.science/api/repo/skill_utility-D2C6/file/task/rq2_tasks/manufacturing-codebook-normalization/environment/Dockerfile"
+    },
+    {
+      "remote_path": "task/rq2_tasks/manufacturing-codebook-normalization/environment/data/codebook_P1_POWER.csv",
+      "local_path": "environment/data/codebook_P1_POWER.csv",
+      "expected_bytes": 9087,
+      "actual_bytes": 9087,
+      "sha256": "8015e665af920161219554f3b65e880e1011a1236ae4bba48d494738798ba9e1",
+      "zip_crc32": "87cdca10",
+      "source_url": "https://anonymous.4open.science/api/repo/skill_utility-D2C6/file/task/rq2_tasks/manufacturing-codebook-normalization/environment/data/codebook_P1_POWER.csv"
+    },
+    {
+      "remote_path": "task/rq2_tasks/manufacturing-codebook-normalization/environment/data/codebook_P2_CTRL.csv",
+      "local_path": "environment/data/codebook_P2_CTRL.csv",
+      "expected_bytes": 9722,
+      "actual_bytes": 9722,
+      "sha256": "013a91449215fd785ecbbe5524885ec764c9e6654770299c33e14379ec8f47d1",
+      "zip_crc32": "c4e62896",
+      "source_url": "https://anonymous.4open.science/api/repo/skill_utility-D2C6/file/task/rq2_tasks/manufacturing-codebook-normalization/environment/data/codebook_P2_CTRL.csv"
+    },
+    {
+      "remote_path": "task/rq2_tasks/manufacturing-codebook-normalization/environment/data/codebook_P3_RF.csv",
+      "local_path": "environment/data/codebook_P3_RF.csv",
+      "expected_bytes": 9643,
+      "actual_bytes": 9643,
+      "sha256": "273905dafe4a9dd42a631b016e369636dfcf3e376b3a41f28874f701092a05e1",
+      "zip_crc32": "d4830262",
+      "source_url": "https://anonymous.4open.science/api/repo/skill_utility-D2C6/file/task/rq2_tasks/manufacturing-codebook-normalization/environment/data/codebook_P3_RF.csv"
+    },
+    {
+      "remote_path": "task/rq2_tasks/manufacturing-codebook-normalization/environment/data/test_center_logs.csv",
+      "local_path": "environment/data/test_center_logs.csv",
+      "expected_bytes": 2638381,
+      "actual_bytes": 2638381,
+      "sha256": "8d10d9160caa5f8667cb0941d6bdc775be1fe9f2c4d54a40ca135db7be0fd6a4",
+      "zip_crc32": "051da0d0",
+      "source_url": "https://anonymous.4open.science/api/repo/skill_utility-D2C6/file/task/rq2_tasks/manufacturing-codebook-normalization/environment/data/test_center_logs.csv"
+    },
+    {
+      "remote_path": "task/rq2_tasks/manufacturing-codebook-normalization/environment/skills/manufacturing-failure-reason-codebook-normalization/SKILL.md",
+      "local_path": "environment/skills/manufacturing-failure-reason-codebook-normalization/SKILL.md",
+      "expected_bytes": 4475,
+      "actual_bytes": 4475,
+      "sha256": "3aba5be4d0f33208d296198fef4bad8816d191bbdd3ec8594cda1de7aab055f0",
+      "zip_crc32": "8fe5fd73",
+      "source_url": "https://anonymous.4open.science/api/repo/skill_utility-D2C6/file/task/rq2_tasks/manufacturing-codebook-normalization/environment/skills/manufacturing-failure-reason-codebook-normalization/SKILL.md"
+    },
+    {
+      "remote_path": "task/rq2_tasks/manufacturing-codebook-normalization/environment/skills/reference.md",
+      "local_path": "environment/skills/reference.md",
+      "expected_bytes": 2236,
+      "actual_bytes": 2236,
+      "sha256": "627c441c19f6e9fdc1077dd7487961b7e9f761213cdab6610e8024a9d6cf98a3",
+      "zip_crc32": "dcb180af",
+      "source_url": "https://anonymous.4open.science/api/repo/skill_utility-D2C6/file/task/rq2_tasks/manufacturing-codebook-normalization/environment/skills/reference.md"
+    },
+    {
+      "remote_path": "task/rq2_tasks/manufacturing-codebook-normalization/oracle/solve.sh",
+      "local_path": "oracle/solve.sh",
+      "expected_bytes": 8494,
+      "actual_bytes": 8494,
+      "sha256": "92e8cd0346df1bda809fcdd8ace165da4a004c3713611c7a66b4261681740c20",
+      "zip_crc32": "57a801b9",
+      "source_url": "https://anonymous.4open.science/api/repo/skill_utility-D2C6/file/task/rq2_tasks/manufacturing-codebook-normalization/oracle/solve.sh"
+    },
+    {
+      "remote_path": "task/rq2_task_skills/top-5/manufacturing-codebook-normalization/00-manufacturing-failure-reason-codebook-normalization/SKILL.md",
+      "local_path": "skills/00-manufacturing-failure-reason-codebook-normalization/SKILL.md",
+      "expected_bytes": 4475,
+      "actual_bytes": 4475,
+      "sha256": "3aba5be4d0f33208d296198fef4bad8816d191bbdd3ec8594cda1de7aab055f0",
+      "zip_crc32": "8fe5fd73",
+      "source_url": "https://anonymous.4open.science/api/repo/skill_utility-D2C6/file/task/rq2_task_skills/top-5/manufacturing-codebook-normalization/00-manufacturing-failure-reason-codebook-normalization/SKILL.md"
+    },
+    {
+      "remote_path": "task/rq2_task_skills/top-5/manufacturing-codebook-normalization/01-questionnaire-codebook-maker/README.md",
+      "local_path": "skills/01-questionnaire-codebook-maker/README.md",
+      "expected_bytes": 323,
+      "actual_bytes": 323,
+      "sha256": "85dba646d89859b2a7b52a13d7b21fe8e904fac79b00e92ea31e0a4f200438df",
+      "zip_crc32": "fa80750d",
+      "source_url": "https://anonymous.4open.science/api/repo/skill_utility-D2C6/file/task/rq2_task_skills/top-5/manufacturing-codebook-normalization/01-questionnaire-codebook-maker/README.md"
+    },
+    {
+      "remote_path": "task/rq2_task_skills/top-5/manufacturing-codebook-normalization/01-questionnaire-codebook-maker/SKILL.md",
+      "local_path": "skills/01-questionnaire-codebook-maker/SKILL.md",
+      "expected_bytes": 4550,
+      "actual_bytes": 4550,
+      "sha256": "38b426905b6ce64943fb6a293a281bb6f944cfc2667b699386144ebc1ab8d961",
+      "zip_crc32": "3597df28",
+      "source_url": "https://anonymous.4open.science/api/repo/skill_utility-D2C6/file/task/rq2_task_skills/top-5/manufacturing-codebook-normalization/01-questionnaire-codebook-maker/SKILL.md"
+    },
+    {
+      "remote_path": "task/rq2_task_skills/top-5/manufacturing-codebook-normalization/01-questionnaire-codebook-maker/examples/demo_items.csv",
+      "local_path": "skills/01-questionnaire-codebook-maker/examples/demo_items.csv",
+      "expected_bytes": 325,
+      "actual_bytes": 325,
+      "sha256": "f32525eec31b994b9d93736fe8aacbf91cc75bf1a9777793686648444b4b10c5",
+      "zip_crc32": "3b8721e5",
+      "source_url": "https://anonymous.4open.science/api/repo/skill_utility-D2C6/file/task/rq2_task_skills/top-5/manufacturing-codebook-normalization/01-questionnaire-codebook-maker/examples/demo_items.csv"
+    },
+    {
+      "remote_path": "task/rq2_task_skills/top-5/manufacturing-codebook-normalization/01-questionnaire-codebook-maker/scripts/make_codebook.py",
+      "local_path": "skills/01-questionnaire-codebook-maker/scripts/make_codebook.py",
+      "expected_bytes": 5282,
+      "actual_bytes": 5282,
+      "sha256": "1a5b9ec74739650fb61718beb6820d08398e37f38a3e349baf052cb22cc903e9",
+      "zip_crc32": "5dbd46f0",
+      "source_url": "https://anonymous.4open.science/api/repo/skill_utility-D2C6/file/task/rq2_task_skills/top-5/manufacturing-codebook-normalization/01-questionnaire-codebook-maker/scripts/make_codebook.py"
+    },
+    {
+      "remote_path": "task/rq2_task_skills/top-5/manufacturing-codebook-normalization/01-questionnaire-codebook-maker/skill-card.md",
+      "local_path": "skills/01-questionnaire-codebook-maker/skill-card.md",
+      "expected_bytes": 2358,
+      "actual_bytes": 2358,
+      "sha256": "21766cb00408d709e917ec9f9e039b6674041854186253685c3b4b8b102b8bb8",
+      "zip_crc32": "96613b40",
+      "source_url": "https://anonymous.4open.science/api/repo/skill_utility-D2C6/file/task/rq2_task_skills/top-5/manufacturing-codebook-normalization/01-questionnaire-codebook-maker/skill-card.md"
+    },
+    {
+      "remote_path": "task/rq2_task_skills/top-5/manufacturing-codebook-normalization/01-questionnaire-codebook-maker/tests/smoke_test.sh",
+      "local_path": "skills/01-questionnaire-codebook-maker/tests/smoke_test.sh",
+      "expected_bytes": 338,
+      "actual_bytes": 338,
+      "sha256": "aa145f499759c025ccaad97c26c3b1446ec189cf82ae5e9e2fe8c920edf62856",
+      "zip_crc32": "d25267cf",
+      "source_url": "https://anonymous.4open.science/api/repo/skill_utility-D2C6/file/task/rq2_task_skills/top-5/manufacturing-codebook-normalization/01-questionnaire-codebook-maker/tests/smoke_test.sh"
+    },
+    {
+      "remote_path": "task/rq2_task_skills/top-5/manufacturing-codebook-normalization/02-functional-test-case-standard/SKILL.md",
+      "local_path": "skills/02-functional-test-case-standard/SKILL.md",
+      "expected_bytes": 31912,
+      "actual_bytes": 31912,
+      "sha256": "5656e7faee55250d77c8aef0192a4e1ea9f9b585d185438cfce144f4581e299a",
+      "zip_crc32": "ef8f525d",
+      "source_url": "https://anonymous.4open.science/api/repo/skill_utility-D2C6/file/task/rq2_task_skills/top-5/manufacturing-codebook-normalization/02-functional-test-case-standard/SKILL.md"
+    },
+    {
+      "remote_path": "task/rq2_task_skills/top-5/manufacturing-codebook-normalization/02-functional-test-case-standard/examples.md",
+      "local_path": "skills/02-functional-test-case-standard/examples.md",
+      "expected_bytes": 40126,
+      "actual_bytes": 40126,
+      "sha256": "ca1f0c4ac0443b287f3a9fe79578594e4150f333ff46481e9931b7afe1a83557",
+      "zip_crc32": "b2721356",
+      "source_url": "https://anonymous.4open.science/api/repo/skill_utility-D2C6/file/task/rq2_task_skills/top-5/manufacturing-codebook-normalization/02-functional-test-case-standard/examples.md"
+    },
+    {
+      "remote_path": "task/rq2_task_skills/top-5/manufacturing-codebook-normalization/02-functional-test-case-standard/reference.md",
+      "local_path": "skills/02-functional-test-case-standard/reference.md",
+      "expected_bytes": 37101,
+      "actual_bytes": 37101,
+      "sha256": "179a4734d4cc7bd76f9a65e5a945028c5a0bc23dacb3302ab9736c21093074a1",
+      "zip_crc32": "23f9d63a",
+      "source_url": "https://anonymous.4open.science/api/repo/skill_utility-D2C6/file/task/rq2_task_skills/top-5/manufacturing-codebook-normalization/02-functional-test-case-standard/reference.md"
+    },
+    {
+      "remote_path": "task/rq2_task_skills/top-5/manufacturing-codebook-normalization/02-functional-test-case-standard/skill-card.md",
+      "local_path": "skills/02-functional-test-case-standard/skill-card.md",
+      "expected_bytes": 2491,
+      "actual_bytes": 2491,
+      "sha256": "277b3f4c6aa821a25e9010ae31cddf3f5107f9170164eb6333a360a502aedd30",
+      "zip_crc32": "4d8547b4",
+      "source_url": "https://anonymous.4open.science/api/repo/skill_utility-D2C6/file/task/rq2_task_skills/top-5/manufacturing-codebook-normalization/02-functional-test-case-standard/skill-card.md"
+    },
+    {
+      "remote_path": "task/rq2_task_skills/top-5/manufacturing-codebook-normalization/03-prompt-eval/SKILL.md",
+      "local_path": "skills/03-prompt-eval/SKILL.md",
+      "expected_bytes": 26710,
+      "actual_bytes": 26710,
+      "sha256": "acded89ca8ab80f77a6949d60ee9896d16db0b212bb59b82d8d78487359d3d4b",
+      "zip_crc32": "c1376f16",
+      "source_url": "https://anonymous.4open.science/api/repo/skill_utility-D2C6/file/task/rq2_task_skills/top-5/manufacturing-codebook-normalization/03-prompt-eval/SKILL.md"
+    },
+    {
+      "remote_path": "task/rq2_task_skills/top-5/manufacturing-codebook-normalization/04-automated-soap-note-generator/SKILL.md",
+      "local_path": "skills/04-automated-soap-note-generator/SKILL.md",
+      "expected_bytes": 25032,
+      "actual_bytes": 25032,
+      "sha256": "f89d0ea9f54a6a22a2e29b5c184e307f19a5dbe2dd32cfb651bd8e85a902abac",
+      "zip_crc32": "b4defbca",
+      "source_url": "https://anonymous.4open.science/api/repo/skill_utility-D2C6/file/task/rq2_task_skills/top-5/manufacturing-codebook-normalization/04-automated-soap-note-generator/SKILL.md"
+    },
+    {
+      "remote_path": "task/rq2_task_skills/top-5/manufacturing-codebook-normalization/04-automated-soap-note-generator/references/clinical_guidelines.md",
+      "local_path": "skills/04-automated-soap-note-generator/references/clinical_guidelines.md",
+      "expected_bytes": 2880,
+      "actual_bytes": 2880,
+      "sha256": "3f2aa227fd19f46efffa02b8ba970921c7b9ca198464749ec44fd59dff75dd3b",
+      "zip_crc32": "50bdcbbf",
+      "source_url": "https://anonymous.4open.science/api/repo/skill_utility-D2C6/file/task/rq2_task_skills/top-5/manufacturing-codebook-normalization/04-automated-soap-note-generator/references/clinical_guidelines.md"
+    },
+    {
+      "remote_path": "task/rq2_task_skills/top-5/manufacturing-codebook-normalization/04-automated-soap-note-generator/references/medical_terminology.md",
+      "local_path": "skills/04-automated-soap-note-generator/references/medical_terminology.md",
+      "expected_bytes": 3976,
+      "actual_bytes": 3976,
+      "sha256": "1c0b865bc13fd979351d5d48df94465ca0501458a336636d78f5e9831b9d70b9",
+      "zip_crc32": "70d0c005",
+      "source_url": "https://anonymous.4open.science/api/repo/skill_utility-D2C6/file/task/rq2_task_skills/top-5/manufacturing-codebook-normalization/04-automated-soap-note-generator/references/medical_terminology.md"
+    },
+    {
+      "remote_path": "task/rq2_task_skills/top-5/manufacturing-codebook-normalization/04-automated-soap-note-generator/references/sample_soap_notes.md",
+      "local_path": "skills/04-automated-soap-note-generator/references/sample_soap_notes.md",
+      "expected_bytes": 6553,
+      "actual_bytes": 6553,
+      "sha256": "49242a00bb1813c8b60ff0e212074a2bd2b1412aecb2b5dab322798a365ac574",
+      "zip_crc32": "4ccbbf72",
+      "source_url": "https://anonymous.4open.science/api/repo/skill_utility-D2C6/file/task/rq2_task_skills/top-5/manufacturing-codebook-normalization/04-automated-soap-note-generator/references/sample_soap_notes.md"
+    },
+    {
+      "remote_path": "task/rq2_task_skills/top-5/manufacturing-codebook-normalization/04-automated-soap-note-generator/requirements.txt",
+      "local_path": "skills/04-automated-soap-note-generator/requirements.txt",
+      "expected_bytes": 17,
+      "actual_bytes": 17,
+      "sha256": "2c3e7741eb639c50a7333c1158e7b1f622f4daafeb2dccfa01e829b799f9a4b3",
+      "zip_crc32": "14353add",
+      "source_url": "https://anonymous.4open.science/api/repo/skill_utility-D2C6/file/task/rq2_task_skills/top-5/manufacturing-codebook-normalization/04-automated-soap-note-generator/requirements.txt"
+    },
+    {
+      "remote_path": "task/rq2_task_skills/top-5/manufacturing-codebook-normalization/04-automated-soap-note-generator/scripts/main.py",
+      "local_path": "skills/04-automated-soap-note-generator/scripts/main.py",
+      "expected_bytes": 16877,
+      "actual_bytes": 16877,
+      "sha256": "9716941f00da1bba489f97c2e27422a3f74fbb7dff3d7c37edc65b31588e9c46",
+      "zip_crc32": "c1eec152",
+      "source_url": "https://anonymous.4open.science/api/repo/skill_utility-D2C6/file/task/rq2_task_skills/top-5/manufacturing-codebook-normalization/04-automated-soap-note-generator/scripts/main.py"
+    },
+    {
+      "remote_path": "task/rq2_task_skills/top-5/manufacturing-codebook-normalization/04-automated-soap-note-generator/skill-card.md",
+      "local_path": "skills/04-automated-soap-note-generator/skill-card.md",
+      "expected_bytes": 2776,
+      "actual_bytes": 2776,
+      "sha256": "5a785174d08e0eef288c104100e0444b82b577732b5d71513a6ac4e5ef6a2f9b",
+      "zip_crc32": "920be0be",
+      "source_url": "https://anonymous.4open.science/api/repo/skill_utility-D2C6/file/task/rq2_task_skills/top-5/manufacturing-codebook-normalization/04-automated-soap-note-generator/skill-card.md"
+    },
+    {
+      "remote_path": "task/rq2_task_skills/top-5/manufacturing-codebook-normalization/05-eval-driven-dev/SKILL.md",
+      "local_path": "skills/05-eval-driven-dev/SKILL.md",
+      "expected_bytes": 38226,
+      "actual_bytes": 38226,
+      "sha256": "b3ac9ea2e57d2bfb90a25d174f38e8b9c54e151ce72a9def1f77ed768938c21b",
+      "zip_crc32": "f3e61b3e",
+      "source_url": "https://anonymous.4open.science/api/repo/skill_utility-D2C6/file/task/rq2_task_skills/top-5/manufacturing-codebook-normalization/05-eval-driven-dev/SKILL.md"
+    },
+    {
+      "remote_path": "task/rq2_task_skills/top-5/manufacturing-codebook-normalization/05-eval-driven-dev/references/pixie-api.md",
+      "local_path": "skills/05-eval-driven-dev/references/pixie-api.md",
+      "expected_bytes": 9629,
+      "actual_bytes": 9629,
+      "sha256": "f400cab297dde446633e61000dfd7dd56ad897be33ffaabc6492decab417b47d",
+      "zip_crc32": "c3523f0b",
+      "source_url": "https://anonymous.4open.science/api/repo/skill_utility-D2C6/file/task/rq2_task_skills/top-5/manufacturing-codebook-normalization/05-eval-driven-dev/references/pixie-api.md"
+    },
+    {
+      "remote_path": "task/rq2_task_skills/top-5/manufacturing-codebook-normalization/05-eval-driven-dev/resources/check_version.py",
+      "local_path": "skills/05-eval-driven-dev/resources/check_version.py",
+      "expected_bytes": 2731,
+      "actual_bytes": 2731,
+      "sha256": "8158b96c42b3fc8c5dbe3e76203a278b5f4ab04f7fd9679d4dcfb13b1c4a8de5",
+      "zip_crc32": "0213c6fc",
+      "source_url": "https://anonymous.4open.science/api/repo/skill_utility-D2C6/file/task/rq2_task_skills/top-5/manufacturing-codebook-normalization/05-eval-driven-dev/resources/check_version.py"
+    },
+    {
+      "remote_path": "task/rq2_task_skills/top-5/manufacturing-codebook-normalization/05-eval-driven-dev/skill-card.md",
+      "local_path": "skills/05-eval-driven-dev/skill-card.md",
+      "expected_bytes": 2142,
+      "actual_bytes": 2142,
+      "sha256": "d1dfb90ec74e11e98cbb1c2dcfcb1ef3ddbf8038c5fef30cd3e99f4558429935",
+      "zip_crc32": "642aeba1",
+      "source_url": "https://anonymous.4open.science/api/repo/skill_utility-D2C6/file/task/rq2_task_skills/top-5/manufacturing-codebook-normalization/05-eval-driven-dev/skill-card.md"
+    },
+    {
+      "remote_path": "task/rq2_tasks/manufacturing-codebook-normalization/task.md",
+      "local_path": "task.md",
+      "expected_bytes": 2864,
+      "actual_bytes": 2864,
+      "sha256": "e3cdb4e6c27cf1d96ef51332feb98699f52ce6146b80680234b98116d36e330a",
+      "zip_crc32": "54c29d3c",
+      "source_url": "https://anonymous.4open.science/api/repo/skill_utility-D2C6/file/task/rq2_tasks/manufacturing-codebook-normalization/task.md"
+    },
+    {
+      "remote_path": "task/rq2_tasks/manufacturing-codebook-normalization/verifier/test.sh",
+      "local_path": "verifier/test.sh",
+      "expected_bytes": 562,
+      "actual_bytes": 562,
+      "sha256": "c3d122b36026bf61cb5a9d7ebe55803c2c203de7c435ecc365500ba0ebf4dbca",
+      "zip_crc32": "a37e0149",
+      "source_url": "https://anonymous.4open.science/api/repo/skill_utility-D2C6/file/task/rq2_tasks/manufacturing-codebook-normalization/verifier/test.sh"
+    },
+    {
+      "remote_path": "task/rq2_tasks/manufacturing-codebook-normalization/verifier/test_outputs.py",
+      "local_path": "verifier/test_outputs.py",
+      "expected_bytes": 21643,
+      "actual_bytes": 21643,
+      "sha256": "faab891e7ca82e0efe0d7f578fa3f43c25b0fdde24bc269bb1d785f193f3e979",
+      "zip_crc32": "7d44f25d",
+      "source_url": "https://anonymous.4open.science/api/repo/skill_utility-D2C6/file/task/rq2_tasks/manufacturing-codebook-normalization/verifier/test_outputs.py"
+    }
+  ],
+  "dockerfile_from": [
+    "FROM skillsbench-manufacturing-codebook-normalization:latest"
+  ],
+  "execution_status": "not_built_not_executed"
+}

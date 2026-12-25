@@ -1,0 +1,10 @@
+COMMAND: /data/yaominghao/tyf/Mythesis/docker/docker start exp5__pddl-tpp-planning__pddl-skills__s1
+RETURN_CODE: 0
+TIMED_OUT: False
+
+--- STDOUT ---
+exp5__pddl-tpp-planning__pddl-skills__s1
+
+
+--- STDERR ---
+

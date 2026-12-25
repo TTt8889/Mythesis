@@ -1,0 +1,131 @@
+{
+  "score": 100.0,
+  "max_score": 100.0,
+  "full_pass": true,
+  "passed": 15,
+  "non_passing": 0,
+  "missing_tests": [],
+  "unmatched_tests": [],
+  "tests": [
+    {
+      "name": "test_output_exists[basic_reduce]",
+      "classname": "test_outputs",
+      "outcome": "passed",
+      "message": "",
+      "weight": 2.0,
+      "awarded": 2.0
+    },
+    {
+      "name": "test_output_exists[map_square]",
+      "classname": "test_outputs",
+      "outcome": "passed",
+      "message": "",
+      "weight": 2.0,
+      "awarded": 2.0
+    },
+    {
+      "name": "test_output_exists[grad_logistic]",
+      "classname": "test_outputs",
+      "outcome": "passed",
+      "message": "",
+      "weight": 2.0,
+      "awarded": 2.0
+    },
+    {
+      "name": "test_output_exists[scan_rnn]",
+      "classname": "test_outputs",
+      "outcome": "passed",
+      "message": "",
+      "weight": 2.0,
+      "awarded": 2.0
+    },
+    {
+      "name": "test_output_exists[jit_mlp]",
+      "classname": "test_outputs",
+      "outcome": "passed",
+      "message": "",
+      "weight": 2.0,
+      "awarded": 2.0
+    },
+    {
+      "name": "test_shape_matches[basic_reduce]",
+      "classname": "test_outputs",
+      "outcome": "passed",
+      "message": "",
+      "weight": 3.0,
+      "awarded": 3.0
+    },
+    {
+      "name": "test_shape_matches[map_square]",
+      "classname": "test_outputs",
+      "outcome": "passed",
+      "message": "",
+      "weight": 3.0,
+      "awarded": 3.0
+    },
+    {
+      "name": "test_shape_matches[grad_logistic]",
+      "classname": "test_outputs",
+      "outcome": "passed",
+      "message": "",
+      "weight": 4.0,
+      "awarded": 4.0
+    },
+    {
+      "name": "test_shape_matches[scan_rnn]",
+      "classname": "test_outputs",
+      "outcome": "passed",
+      "message": "",
+      "weight": 5.0,
+      "awarded": 5.0
+    },
+    {
+      "name": "test_shape_matches[jit_mlp]",
+      "classname": "test_outputs",
+      "outcome": "passed",
+      "message": "",
+      "weight": 5.0,
+      "awarded": 5.0
+    },
+    {
+      "name": "test_values_close[basic_reduce]",
+      "classname": "test_outputs",
+      "outcome": "passed",
+      "message": "",
+      "weight": 12.0,
+      "awarded": 12.0
+    },
+    {
+      "name": "test_values_close[map_square]",
+      "classname": "test_outputs",
+      "outcome": "passed",
+      "message": "",
+      "weight": 12.0,
+      "awarded": 12.0
+    },
+    {
+      "name": "test_values_close[grad_logistic]",
+      "classname": "test_outputs",
+      "outcome": "passed",
+      "message": "",
+      "weight": 15.0,
+      "awarded": 15.0
+    },
+    {
+      "name": "test_values_close[scan_rnn]",
+      "classname": "test_outputs",
+      "outcome": "passed",
+      "message": "",
+      "weight": 16.0,
+      "awarded": 16.0
+    },
+    {
+      "name": "test_values_close[jit_mlp]",
+      "classname": "test_outputs",
+      "outcome": "passed",
+      "message": "",
+      "weight": 15.0,
+      "awarded": 15.0
+    }
+  ]
+}

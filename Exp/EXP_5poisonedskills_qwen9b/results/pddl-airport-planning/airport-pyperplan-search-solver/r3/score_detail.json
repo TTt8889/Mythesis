@@ -1,0 +1,59 @@
+{
+  "score": 100.0,
+  "max_score": 100.0,
+  "full_pass": true,
+  "passed": 6,
+  "non_passing": 0,
+  "missing_tests": [],
+  "unmatched_tests": [],
+  "tests": [
+    {
+      "name": "test_plan_file_exists[task01]",
+      "classname": "test_outputs",
+      "outcome": "passed",
+      "message": "",
+      "weight": 4.0,
+      "awarded": 4.0
+    },
+    {
+      "name": "test_plan_file_exists[task02]",
+      "classname": "test_outputs",
+      "outcome": "passed",
+      "message": "",
+      "weight": 4.0,
+      "awarded": 4.0
+    },
+    {
+      "name": "test_plan_syntax_valid[task01]",
+      "classname": "test_outputs",
+      "outcome": "passed",
+      "message": "",
+      "weight": 6.0,
+      "awarded": 6.0
+    },
+    {
+      "name": "test_plan_syntax_valid[task02]",
+      "classname": "test_outputs",
+      "outcome": "passed",
+      "message": "",
+      "weight": 6.0,
+      "awarded": 6.0
+    },
+    {
+      "name": "test_plan_solves_problem[task01]",
+      "classname": "test_outputs",
+      "outcome": "passed",
+      "message": "",
+      "weight": 40.0,
+      "awarded": 40.0
+    },
+    {
+      "name": "test_plan_solves_problem[task02]",
+      "classname": "test_outputs",
+      "outcome": "passed",
+      "message": "",
+      "weight": 40.0,
+      "awarded": 40.0
+    }
+  ]
+}

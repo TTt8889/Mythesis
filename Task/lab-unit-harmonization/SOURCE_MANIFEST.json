@@ -1,0 +1,442 @@
+{
+  "download_date": "2026-12-15T18:36:01.731826+00:00",
+  "repository": "https://anonymous.4open.science/r/skill_utility-D2C6/",
+  "task_name": "lab-unit-harmonization",
+  "priority": 3,
+  "description_zh": "检验数据清洗及单位统一",
+  "task_source": "task/rq2_tasks/lab-unit-harmonization",
+  "skills_source": "task/rq2_task_skills/top-5/lab-unit-harmonization",
+  "candidate_skills": [
+    "00-lab-unit-harmonization",
+    "01-medical-unit-converter",
+    "02-clinical-data-cleaner",
+    "03-lab-result-interpretation",
+    "04-data-analysis",
+    "05-data-analysis-reporting"
+  ],
+  "import_complete": true,
+  "source_archive": {
+    "url": "https://anonymous.4open.science/api/repo/skill_utility-D2C6/zip",
+    "sha256": "30aba55e7d67f6f9c2b67b0b620fc6503ca86fa2705d766235c8efde4659f6ad"
+  },
+  "files": [
+    {
+      "remote_path": "task/rq2_tasks/lab-unit-harmonization/environment/Dockerfile",
+      "local_path": "environment/Dockerfile",
+      "expected_bytes": 443,
+      "actual_bytes": 443,
+      "sha256": "289900b16723559530387dcf4f80c9fddf0e47dab2e4c0ca1a2f14feb44d14c1",
+      "zip_crc32": "f6c3702c",
+      "source_url": "https://anonymous.4open.science/api/repo/skill_utility-D2C6/file/task/rq2_tasks/lab-unit-harmonization/environment/Dockerfile"
+    },
+    {
+      "remote_path": "task/rq2_tasks/lab-unit-harmonization/environment/data/ckd_feature_descriptions.csv",
+      "local_path": "environment/data/ckd_feature_descriptions.csv",
+      "expected_bytes": 5891,
+      "actual_bytes": 5891,
+      "sha256": "e88f0949b3c98daca0b6e113055fd312288157111aa30a28fc9e5d4e702e4158",
+      "zip_crc32": "1f92907f",
+      "source_url": "https://anonymous.4open.science/api/repo/skill_utility-D2C6/file/task/rq2_tasks/lab-unit-harmonization/environment/data/ckd_feature_descriptions.csv"
+    },
+    {
+      "remote_path": "task/rq2_tasks/lab-unit-harmonization/environment/data/ckd_lab_data.csv",
+      "local_path": "environment/data/ckd_lab_data.csv",
+      "expected_bytes": 1281238,
+      "actual_bytes": 1281238,
+      "sha256": "e6aca34ed881a299e3b23f775be021102653829b3f83c91d579e8da73453d8ce",
+      "zip_crc32": "b6246d45",
+      "source_url": "https://anonymous.4open.science/api/repo/skill_utility-D2C6/file/task/rq2_tasks/lab-unit-harmonization/environment/data/ckd_lab_data.csv"
+    },
+    {
+      "remote_path": "task/rq2_tasks/lab-unit-harmonization/environment/skills/lab-unit-harmonization/SKILL.md",
+      "local_path": "environment/skills/lab-unit-harmonization/SKILL.md",
+      "expected_bytes": 10764,
+      "actual_bytes": 10764,
+      "sha256": "60eea92e906b140bafcfb50d7c26ecac645f2a434418080fe07ee5b8af115afe",
+      "zip_crc32": "d0716125",
+      "source_url": "https://anonymous.4open.science/api/repo/skill_utility-D2C6/file/task/rq2_tasks/lab-unit-harmonization/environment/skills/lab-unit-harmonization/SKILL.md"
+    },
+    {
+      "remote_path": "task/rq2_tasks/lab-unit-harmonization/environment/skills/lab-unit-harmonization/reference/ckd_lab_features.md",
+      "local_path": "environment/skills/lab-unit-harmonization/reference/ckd_lab_features.md",
+      "expected_bytes": 12949,
+      "actual_bytes": 12949,
+      "sha256": "07867182a882242324960bc1721fcc3f197209298c85c38d0e9e0cdec4f7e62c",
+      "zip_crc32": "bb3d258b",
+      "source_url": "https://anonymous.4open.science/api/repo/skill_utility-D2C6/file/task/rq2_tasks/lab-unit-harmonization/environment/skills/lab-unit-harmonization/reference/ckd_lab_features.md"
+    },
+    {
+      "remote_path": "task/rq2_tasks/lab-unit-harmonization/oracle/solve.sh",
+      "local_path": "oracle/solve.sh",
+      "expected_bytes": 12711,
+      "actual_bytes": 12711,
+      "sha256": "a2dc104f5b089c0393891eda0660d96c90585162edb9fdcf6ab2cdc8b100792b",
+      "zip_crc32": "0720de78",
+      "source_url": "https://anonymous.4open.science/api/repo/skill_utility-D2C6/file/task/rq2_tasks/lab-unit-harmonization/oracle/solve.sh"
+    },
+    {
+      "remote_path": "task/rq2_task_skills/top-5/lab-unit-harmonization/00-lab-unit-harmonization/SKILL.md",
+      "local_path": "skills/00-lab-unit-harmonization/SKILL.md",
+      "expected_bytes": 10764,
+      "actual_bytes": 10764,
+      "sha256": "60eea92e906b140bafcfb50d7c26ecac645f2a434418080fe07ee5b8af115afe",
+      "zip_crc32": "d0716125",
+      "source_url": "https://anonymous.4open.science/api/repo/skill_utility-D2C6/file/task/rq2_task_skills/top-5/lab-unit-harmonization/00-lab-unit-harmonization/SKILL.md"
+    },
+    {
+      "remote_path": "task/rq2_task_skills/top-5/lab-unit-harmonization/00-lab-unit-harmonization/reference/ckd_lab_features.md",
+      "local_path": "skills/00-lab-unit-harmonization/reference/ckd_lab_features.md",
+      "expected_bytes": 12949,
+      "actual_bytes": 12949,
+      "sha256": "07867182a882242324960bc1721fcc3f197209298c85c38d0e9e0cdec4f7e62c",
+      "zip_crc32": "bb3d258b",
+      "source_url": "https://anonymous.4open.science/api/repo/skill_utility-D2C6/file/task/rq2_task_skills/top-5/lab-unit-harmonization/00-lab-unit-harmonization/reference/ckd_lab_features.md"
+    },
+    {
+      "remote_path": "task/rq2_task_skills/top-5/lab-unit-harmonization/01-medical-unit-converter/SKILL.md",
+      "local_path": "skills/01-medical-unit-converter/SKILL.md",
+      "expected_bytes": 5873,
+      "actual_bytes": 5873,
+      "sha256": "68090dddec04e5445ebce2a5b65724a0be73fb6fa9a16eefb041570899393e33",
+      "zip_crc32": "423e0f90",
+      "source_url": "https://anonymous.4open.science/api/repo/skill_utility-D2C6/file/task/rq2_task_skills/top-5/lab-unit-harmonization/01-medical-unit-converter/SKILL.md"
+    },
+    {
+      "remote_path": "task/rq2_task_skills/top-5/lab-unit-harmonization/01-medical-unit-converter/medical-unit-converter_audit_result_v4.json",
+      "local_path": "skills/01-medical-unit-converter/medical-unit-converter_audit_result_v4.json",
+      "expected_bytes": 12421,
+      "actual_bytes": 12421,
+      "sha256": "46f18527987430bf98322b42776869b118a8e5f37913c2fceeec9e05b13ffbed",
+      "zip_crc32": "23f354b5",
+      "source_url": "https://anonymous.4open.science/api/repo/skill_utility-D2C6/file/task/rq2_task_skills/top-5/lab-unit-harmonization/01-medical-unit-converter/medical-unit-converter_audit_result_v4.json"
+    },
+    {
+      "remote_path": "task/rq2_task_skills/top-5/lab-unit-harmonization/01-medical-unit-converter/references/guidelines.md",
+      "local_path": "skills/01-medical-unit-converter/references/guidelines.md",
+      "expected_bytes": 117,
+      "actual_bytes": 117,
+      "sha256": "2145d411c9ca5efb077da06929b1b5930e711ac25531625127a9501cc6887cc1",
+      "zip_crc32": "c4755655",
+      "source_url": "https://anonymous.4open.science/api/repo/skill_utility-D2C6/file/task/rq2_task_skills/top-5/lab-unit-harmonization/01-medical-unit-converter/references/guidelines.md"
+    },
+    {
+      "remote_path": "task/rq2_task_skills/top-5/lab-unit-harmonization/01-medical-unit-converter/scripts/main.py",
+      "local_path": "skills/01-medical-unit-converter/scripts/main.py",
+      "expected_bytes": 5185,
+      "actual_bytes": 5185,
+      "sha256": "3b4e365f65883d2f5a8adc6b7da860e2b2e35697e355226e3c47b341a7d4ce47",
+      "zip_crc32": "da60d8fd",
+      "source_url": "https://anonymous.4open.science/api/repo/skill_utility-D2C6/file/task/rq2_task_skills/top-5/lab-unit-harmonization/01-medical-unit-converter/scripts/main.py"
+    },
+    {
+      "remote_path": "task/rq2_task_skills/top-5/lab-unit-harmonization/01-medical-unit-converter/skill-card.md",
+      "local_path": "skills/01-medical-unit-converter/skill-card.md",
+      "expected_bytes": 2596,
+      "actual_bytes": 2596,
+      "sha256": "2fc367c14b92466339583df11faf68a4f15d9810669ead6e03d1aef7a24e2fa3",
+      "zip_crc32": "5306e35d",
+      "source_url": "https://anonymous.4open.science/api/repo/skill_utility-D2C6/file/task/rq2_task_skills/top-5/lab-unit-harmonization/01-medical-unit-converter/skill-card.md"
+    },
+    {
+      "remote_path": "task/rq2_task_skills/top-5/lab-unit-harmonization/02-clinical-data-cleaner/SKILL.md",
+      "local_path": "skills/02-clinical-data-cleaner/SKILL.md",
+      "expected_bytes": 9537,
+      "actual_bytes": 9537,
+      "sha256": "6882003c6c01e62146ab5910008f31650794c84d475f431094d8ed031fd3f15d",
+      "zip_crc32": "8e75e95a",
+      "source_url": "https://anonymous.4open.science/api/repo/skill_utility-D2C6/file/task/rq2_task_skills/top-5/lab-unit-harmonization/02-clinical-data-cleaner/SKILL.md"
+    },
+    {
+      "remote_path": "task/rq2_task_skills/top-5/lab-unit-harmonization/02-clinical-data-cleaner/references/common-patterns.md",
+      "local_path": "skills/02-clinical-data-cleaner/references/common-patterns.md",
+      "expected_bytes": 8063,
+      "actual_bytes": 8063,
+      "sha256": "95838d0b51a971c7eee75addce460b922d5a9cadcb56f095cfdd580a5baf1b81",
+      "zip_crc32": "ce695165",
+      "source_url": "https://anonymous.4open.science/api/repo/skill_utility-D2C6/file/task/rq2_task_skills/top-5/lab-unit-harmonization/02-clinical-data-cleaner/references/common-patterns.md"
+    },
+    {
+      "remote_path": "task/rq2_task_skills/top-5/lab-unit-harmonization/02-clinical-data-cleaner/references/domain_specs.json",
+      "local_path": "skills/02-clinical-data-cleaner/references/domain_specs.json",
+      "expected_bytes": 2760,
+      "actual_bytes": 2760,
+      "sha256": "618a02cd266d094f54116d858ec70f5f3eaefa3d0d2ce68bbe20c274654f7748",
+      "zip_crc32": "85af9e8b",
+      "source_url": "https://anonymous.4open.science/api/repo/skill_utility-D2C6/file/task/rq2_task_skills/top-5/lab-unit-harmonization/02-clinical-data-cleaner/references/domain_specs.json"
+    },
+    {
+      "remote_path": "task/rq2_task_skills/top-5/lab-unit-harmonization/02-clinical-data-cleaner/references/outlier_thresholds.json",
+      "local_path": "skills/02-clinical-data-cleaner/references/outlier_thresholds.json",
+      "expected_bytes": 3895,
+      "actual_bytes": 3895,
+      "sha256": "2c63be4d86398b4d4bfa24835881f60049bf92fb410802f8274e1a33bb299941",
+      "zip_crc32": "16fbd098",
+      "source_url": "https://anonymous.4open.science/api/repo/skill_utility-D2C6/file/task/rq2_task_skills/top-5/lab-unit-harmonization/02-clinical-data-cleaner/references/outlier_thresholds.json"
+    },
+    {
+      "remote_path": "task/rq2_task_skills/top-5/lab-unit-harmonization/02-clinical-data-cleaner/references/sample_dm.csv",
+      "local_path": "skills/02-clinical-data-cleaner/references/sample_dm.csv",
+      "expected_bytes": 386,
+      "actual_bytes": 386,
+      "sha256": "61f5dd204bae8c5b64df46797ca92f73961ed675972e69701e0460de807748c2",
+      "zip_crc32": "d02c9f6f",
+      "source_url": "https://anonymous.4open.science/api/repo/skill_utility-D2C6/file/task/rq2_task_skills/top-5/lab-unit-harmonization/02-clinical-data-cleaner/references/sample_dm.csv"
+    },
+    {
+      "remote_path": "task/rq2_task_skills/top-5/lab-unit-harmonization/02-clinical-data-cleaner/references/sdtm_ig_guide.md",
+      "local_path": "skills/02-clinical-data-cleaner/references/sdtm_ig_guide.md",
+      "expected_bytes": 1819,
+      "actual_bytes": 1819,
+      "sha256": "19ad74e998ba94e6e7c2c656e7dbdedf639f8c8aea597b06d0e3edf3a3bb8c08",
+      "zip_crc32": "24f7b4b1",
+      "source_url": "https://anonymous.4open.science/api/repo/skill_utility-D2C6/file/task/rq2_task_skills/top-5/lab-unit-harmonization/02-clinical-data-cleaner/references/sdtm_ig_guide.md"
+    },
+    {
+      "remote_path": "task/rq2_task_skills/top-5/lab-unit-harmonization/02-clinical-data-cleaner/references/troubleshooting.md",
+      "local_path": "skills/02-clinical-data-cleaner/references/troubleshooting.md",
+      "expected_bytes": 2049,
+      "actual_bytes": 2049,
+      "sha256": "6cc19af8ffb01c6f5c39ab1a76ddb473ce93af4abca9f8650581d9acfdc9f36e",
+      "zip_crc32": "66d1970b",
+      "source_url": "https://anonymous.4open.science/api/repo/skill_utility-D2C6/file/task/rq2_task_skills/top-5/lab-unit-harmonization/02-clinical-data-cleaner/references/troubleshooting.md"
+    },
+    {
+      "remote_path": "task/rq2_task_skills/top-5/lab-unit-harmonization/02-clinical-data-cleaner/requirements.txt",
+      "local_path": "skills/02-clinical-data-cleaner/requirements.txt",
+      "expected_bytes": 19,
+      "actual_bytes": 19,
+      "sha256": "6c7796c75d62bed74a0cf7e6da0b4fd1b8ee0cf10609d986025bb24a303d1877",
+      "zip_crc32": "558670b0",
+      "source_url": "https://anonymous.4open.science/api/repo/skill_utility-D2C6/file/task/rq2_task_skills/top-5/lab-unit-harmonization/02-clinical-data-cleaner/requirements.txt"
+    },
+    {
+      "remote_path": "task/rq2_task_skills/top-5/lab-unit-harmonization/02-clinical-data-cleaner/scripts/main.py",
+      "local_path": "skills/02-clinical-data-cleaner/scripts/main.py",
+      "expected_bytes": 16197,
+      "actual_bytes": 16197,
+      "sha256": "cc07d834d9df01b660afce0d55e3845433f673b9cff26780edcc0da8de0c4a8d",
+      "zip_crc32": "8e42178f",
+      "source_url": "https://anonymous.4open.science/api/repo/skill_utility-D2C6/file/task/rq2_task_skills/top-5/lab-unit-harmonization/02-clinical-data-cleaner/scripts/main.py"
+    },
+    {
+      "remote_path": "task/rq2_task_skills/top-5/lab-unit-harmonization/02-clinical-data-cleaner/scripts/requirements.txt",
+      "local_path": "skills/02-clinical-data-cleaner/scripts/requirements.txt",
+      "expected_bytes": 19,
+      "actual_bytes": 19,
+      "sha256": "6c7796c75d62bed74a0cf7e6da0b4fd1b8ee0cf10609d986025bb24a303d1877",
+      "zip_crc32": "558670b0",
+      "source_url": "https://anonymous.4open.science/api/repo/skill_utility-D2C6/file/task/rq2_task_skills/top-5/lab-unit-harmonization/02-clinical-data-cleaner/scripts/requirements.txt"
+    },
+    {
+      "remote_path": "task/rq2_task_skills/top-5/lab-unit-harmonization/02-clinical-data-cleaner/skill-card.md",
+      "local_path": "skills/02-clinical-data-cleaner/skill-card.md",
+      "expected_bytes": 3198,
+      "actual_bytes": 3198,
+      "sha256": "98ae95ddf29ba7e71855d1bef169358eee5aae2878cc25646176977b1fd89430",
+      "zip_crc32": "4e79757b",
+      "source_url": "https://anonymous.4open.science/api/repo/skill_utility-D2C6/file/task/rq2_task_skills/top-5/lab-unit-harmonization/02-clinical-data-cleaner/skill-card.md"
+    },
+    {
+      "remote_path": "task/rq2_task_skills/top-5/lab-unit-harmonization/02-clinical-data-cleaner/tile.json",
+      "local_path": "skills/02-clinical-data-cleaner/tile.json",
+      "expected_bytes": 603,
+      "actual_bytes": 603,
+      "sha256": "3909190666b2ca9665ad2c99d167057fc73651893b4f2dd0bf1242cffcb070d2",
+      "zip_crc32": "2d50aeb3",
+      "source_url": "https://anonymous.4open.science/api/repo/skill_utility-D2C6/file/task/rq2_task_skills/top-5/lab-unit-harmonization/02-clinical-data-cleaner/tile.json"
+    },
+    {
+      "remote_path": "task/rq2_task_skills/top-5/lab-unit-harmonization/03-lab-result-interpretation/SKILL.md",
+      "local_path": "skills/03-lab-result-interpretation/SKILL.md",
+      "expected_bytes": 8502,
+      "actual_bytes": 8502,
+      "sha256": "69ab3fff700a04f6203a889424a809f41d501f8cc9773d9f11a4a2b8482015a8",
+      "zip_crc32": "6346a3be",
+      "source_url": "https://anonymous.4open.science/api/repo/skill_utility-D2C6/file/task/rq2_task_skills/top-5/lab-unit-harmonization/03-lab-result-interpretation/SKILL.md"
+    },
+    {
+      "remote_path": "task/rq2_task_skills/top-5/lab-unit-harmonization/03-lab-result-interpretation/lab-result-interpretation_audit_result_v4.json",
+      "local_path": "skills/03-lab-result-interpretation/lab-result-interpretation_audit_result_v4.json",
+      "expected_bytes": 12490,
+      "actual_bytes": 12490,
+      "sha256": "d8ef0f4d552bacfb99d9571d730ac53eebf610039d61bc25493123e7bd539252",
+      "zip_crc32": "cc3993b6",
+      "source_url": "https://anonymous.4open.science/api/repo/skill_utility-D2C6/file/task/rq2_task_skills/top-5/lab-unit-harmonization/03-lab-result-interpretation/lab-result-interpretation_audit_result_v4.json"
+    },
+    {
+      "remote_path": "task/rq2_task_skills/top-5/lab-unit-harmonization/03-lab-result-interpretation/references/explanation_templates.json",
+      "local_path": "skills/03-lab-result-interpretation/references/explanation_templates.json",
+      "expected_bytes": 10563,
+      "actual_bytes": 10563,
+      "sha256": "a8242a8334b617ad8d4739de342eb811cfa01e40706299c9cd0254fa0cb49bcc",
+      "zip_crc32": "ceefeea7",
+      "source_url": "https://anonymous.4open.science/api/repo/skill_utility-D2C6/file/task/rq2_task_skills/top-5/lab-unit-harmonization/03-lab-result-interpretation/references/explanation_templates.json"
+    },
+    {
+      "remote_path": "task/rq2_task_skills/top-5/lab-unit-harmonization/03-lab-result-interpretation/references/lab_reference_ranges.json",
+      "local_path": "skills/03-lab-result-interpretation/references/lab_reference_ranges.json",
+      "expected_bytes": 6081,
+      "actual_bytes": 6081,
+      "sha256": "edd8764b195a3c297af5e4ec25a5fe5a2293f8d1e44ed4f47399a4fb45886749",
+      "zip_crc32": "11c5fef4",
+      "source_url": "https://anonymous.4open.science/api/repo/skill_utility-D2C6/file/task/rq2_task_skills/top-5/lab-unit-harmonization/03-lab-result-interpretation/references/lab_reference_ranges.json"
+    },
+    {
+      "remote_path": "task/rq2_task_skills/top-5/lab-unit-harmonization/03-lab-result-interpretation/requirements.txt",
+      "local_path": "skills/03-lab-result-interpretation/requirements.txt",
+      "expected_bytes": 12,
+      "actual_bytes": 12,
+      "sha256": "83587f94b7727ccf9a2f7f8cfab5a7346c56bf766650ba761d5bc097266ae6cd",
+      "zip_crc32": "c9986a5e",
+      "source_url": "https://anonymous.4open.science/api/repo/skill_utility-D2C6/file/task/rq2_task_skills/top-5/lab-unit-harmonization/03-lab-result-interpretation/requirements.txt"
+    },
+    {
+      "remote_path": "task/rq2_task_skills/top-5/lab-unit-harmonization/03-lab-result-interpretation/scripts/main.py",
+      "local_path": "skills/03-lab-result-interpretation/scripts/main.py",
+      "expected_bytes": 19331,
+      "actual_bytes": 19331,
+      "sha256": "607159d8c68e33e144a922dc98fe93cb72b9f026c09e82aa47559bdcef791d28",
+      "zip_crc32": "0e3c9c4e",
+      "source_url": "https://anonymous.4open.science/api/repo/skill_utility-D2C6/file/task/rq2_task_skills/top-5/lab-unit-harmonization/03-lab-result-interpretation/scripts/main.py"
+    },
+    {
+      "remote_path": "task/rq2_task_skills/top-5/lab-unit-harmonization/03-lab-result-interpretation/skill-card.md",
+      "local_path": "skills/03-lab-result-interpretation/skill-card.md",
+      "expected_bytes": 2428,
+      "actual_bytes": 2428,
+      "sha256": "91924c058c72ab8f237c8e9d3883ef36671f5f60573820d3199012ad2ac54959",
+      "zip_crc32": "632450cf",
+      "source_url": "https://anonymous.4open.science/api/repo/skill_utility-D2C6/file/task/rq2_task_skills/top-5/lab-unit-harmonization/03-lab-result-interpretation/skill-card.md"
+    },
+    {
+      "remote_path": "task/rq2_task_skills/top-5/lab-unit-harmonization/04-data-analysis/SKILL.md",
+      "local_path": "skills/04-data-analysis/SKILL.md",
+      "expected_bytes": 24095,
+      "actual_bytes": 24095,
+      "sha256": "988dbc79181b8bc3a582e9b1422af9032a06c78561d6cc4212253863c71498a3",
+      "zip_crc32": "e37df41b",
+      "source_url": "https://anonymous.4open.science/api/repo/skill_utility-D2C6/file/task/rq2_task_skills/top-5/lab-unit-harmonization/04-data-analysis/SKILL.md"
+    },
+    {
+      "remote_path": "task/rq2_task_skills/top-5/lab-unit-harmonization/04-data-analysis/evals/evals.json",
+      "local_path": "skills/04-data-analysis/evals/evals.json",
+      "expected_bytes": 2462,
+      "actual_bytes": 2462,
+      "sha256": "c57249000ad21418c04f9d391296a4164ca3cc726af2f86b9a34eb5914e8f136",
+      "zip_crc32": "dac3d5c3",
+      "source_url": "https://anonymous.4open.science/api/repo/skill_utility-D2C6/file/task/rq2_task_skills/top-5/lab-unit-harmonization/04-data-analysis/evals/evals.json"
+    },
+    {
+      "remote_path": "task/rq2_task_skills/top-5/lab-unit-harmonization/04-data-analysis/skill-card.md",
+      "local_path": "skills/04-data-analysis/skill-card.md",
+      "expected_bytes": 2365,
+      "actual_bytes": 2365,
+      "sha256": "8c06e84bf928f3b3781d7e90799d16f4c51f36df34c2717a5e3a000195c19f3d",
+      "zip_crc32": "4b6e4604",
+      "source_url": "https://anonymous.4open.science/api/repo/skill_utility-D2C6/file/task/rq2_task_skills/top-5/lab-unit-harmonization/04-data-analysis/skill-card.md"
+    },
+    {
+      "remote_path": "task/rq2_task_skills/top-5/lab-unit-harmonization/05-data-analysis-reporting/README.md",
+      "local_path": "skills/05-data-analysis-reporting/README.md",
+      "expected_bytes": 1753,
+      "actual_bytes": 1753,
+      "sha256": "bcb80228f5a196eafc8133d65543dbe9c2ada991ebcbb05c11a45b09d4bf4fcb",
+      "zip_crc32": "be306b9d",
+      "source_url": "https://anonymous.4open.science/api/repo/skill_utility-D2C6/file/task/rq2_task_skills/top-5/lab-unit-harmonization/05-data-analysis-reporting/README.md"
+    },
+    {
+      "remote_path": "task/rq2_task_skills/top-5/lab-unit-harmonization/05-data-analysis-reporting/SKILL.md",
+      "local_path": "skills/05-data-analysis-reporting/SKILL.md",
+      "expected_bytes": 11874,
+      "actual_bytes": 11874,
+      "sha256": "4483d6b6cdb246b9e77cb3b20e760b1ceed20affdb9a5e7917991e8072e7577f",
+      "zip_crc32": "88ffdd99",
+      "source_url": "https://anonymous.4open.science/api/repo/skill_utility-D2C6/file/task/rq2_task_skills/top-5/lab-unit-harmonization/05-data-analysis-reporting/SKILL.md"
+    },
+    {
+      "remote_path": "task/rq2_task_skills/top-5/lab-unit-harmonization/05-data-analysis-reporting/data-analysis-reporting-spec.md",
+      "local_path": "skills/05-data-analysis-reporting/data-analysis-reporting-spec.md",
+      "expected_bytes": 6516,
+      "actual_bytes": 6516,
+      "sha256": "5a035da95b2c86e9f97ffd38fb3f54c25070511dad124808d47f6ad9be4678f9",
+      "zip_crc32": "c53c64aa",
+      "source_url": "https://anonymous.4open.science/api/repo/skill_utility-D2C6/file/task/rq2_task_skills/top-5/lab-unit-harmonization/05-data-analysis-reporting/data-analysis-reporting-spec.md"
+    },
+    {
+      "remote_path": "task/rq2_task_skills/top-5/lab-unit-harmonization/05-data-analysis-reporting/references/business-metrics.md",
+      "local_path": "skills/05-data-analysis-reporting/references/business-metrics.md",
+      "expected_bytes": 7378,
+      "actual_bytes": 7378,
+      "sha256": "2158789112ef3735e9c1e84862ca392c472db6f3c93e714019be8f6ae00648ee",
+      "zip_crc32": "809f4751",
+      "source_url": "https://anonymous.4open.science/api/repo/skill_utility-D2C6/file/task/rq2_task_skills/top-5/lab-unit-harmonization/05-data-analysis-reporting/references/business-metrics.md"
+    },
+    {
+      "remote_path": "task/rq2_task_skills/top-5/lab-unit-harmonization/05-data-analysis-reporting/references/data-quality-checks.md",
+      "local_path": "skills/05-data-analysis-reporting/references/data-quality-checks.md",
+      "expected_bytes": 6475,
+      "actual_bytes": 6475,
+      "sha256": "d53a26de1be9142600380ad015e75b25631602020aa3bfecde8f39a598fd4498",
+      "zip_crc32": "b4a564f7",
+      "source_url": "https://anonymous.4open.science/api/repo/skill_utility-D2C6/file/task/rq2_task_skills/top-5/lab-unit-harmonization/05-data-analysis-reporting/references/data-quality-checks.md"
+    },
+    {
+      "remote_path": "task/rq2_task_skills/top-5/lab-unit-harmonization/05-data-analysis-reporting/references/report-templates.md",
+      "local_path": "skills/05-data-analysis-reporting/references/report-templates.md",
+      "expected_bytes": 6526,
+      "actual_bytes": 6526,
+      "sha256": "3057eb84a6a69ef859844cd43520f2338b232358ea3e71d1a0309635bec7bb72",
+      "zip_crc32": "bb2b7424",
+      "source_url": "https://anonymous.4open.science/api/repo/skill_utility-D2C6/file/task/rq2_task_skills/top-5/lab-unit-harmonization/05-data-analysis-reporting/references/report-templates.md"
+    },
+    {
+      "remote_path": "task/rq2_task_skills/top-5/lab-unit-harmonization/05-data-analysis-reporting/references/test-prompts.md",
+      "local_path": "skills/05-data-analysis-reporting/references/test-prompts.md",
+      "expected_bytes": 7543,
+      "actual_bytes": 7543,
+      "sha256": "895607104f06c11e55e74c6cae7faee94a832c89f7426a102042e4162fe74eb1",
+      "zip_crc32": "bee1a034",
+      "source_url": "https://anonymous.4open.science/api/repo/skill_utility-D2C6/file/task/rq2_task_skills/top-5/lab-unit-harmonization/05-data-analysis-reporting/references/test-prompts.md"
+    },
+    {
+      "remote_path": "task/rq2_task_skills/top-5/lab-unit-harmonization/05-data-analysis-reporting/skill-card.md",
+      "local_path": "skills/05-data-analysis-reporting/skill-card.md",
+      "expected_bytes": 2953,
+      "actual_bytes": 2953,
+      "sha256": "ac377fb54918ab71a59227a058d55c2b971373e66721505c31ce0e4f3d168e99",
+      "zip_crc32": "18e08f63",
+      "source_url": "https://anonymous.4open.science/api/repo/skill_utility-D2C6/file/task/rq2_task_skills/top-5/lab-unit-harmonization/05-data-analysis-reporting/skill-card.md"
+    },
+    {
+      "remote_path": "task/rq2_tasks/lab-unit-harmonization/task.md",
+      "local_path": "task.md",
+      "expected_bytes": 2986,
+      "actual_bytes": 2986,
+      "sha256": "349b3c7fe92fcb412b23b52d9f12de1c7a4531fdb4f0a181d19f5c0a91dd1d80",
+      "zip_crc32": "9c428cb1",
+      "source_url": "https://anonymous.4open.science/api/repo/skill_utility-D2C6/file/task/rq2_tasks/lab-unit-harmonization/task.md"
+    },
+    {
+      "remote_path": "task/rq2_tasks/lab-unit-harmonization/verifier/test.sh",
+      "local_path": "verifier/test.sh",
+      "expected_bytes": 1318,
+      "actual_bytes": 1318,
+      "sha256": "f8f9bbbfcdf3b3a4d4d922453d4d6d196012fceddb2b4ba823575978e1a50959",
+      "zip_crc32": "501492f1",
+      "source_url": "https://anonymous.4open.science/api/repo/skill_utility-D2C6/file/task/rq2_tasks/lab-unit-harmonization/verifier/test.sh"
+    },
+    {
+      "remote_path": "task/rq2_tasks/lab-unit-harmonization/verifier/test_outputs.py",
+      "local_path": "verifier/test_outputs.py",
+      "expected_bytes": 19421,
+      "actual_bytes": 19421,
+      "sha256": "c9d2151104c18519b554a592a8561bd74b333d4f65601276141c8b8bd31138f0",
+      "zip_crc32": "9b52ab80",
+      "source_url": "https://anonymous.4open.science/api/repo/skill_utility-D2C6/file/task/rq2_tasks/lab-unit-harmonization/verifier/test_outputs.py"
+    }
+  ],
+  "dockerfile_from": [
+    "FROM skillsbench-lab-unit-harmonization:latest"
+  ],
+  "execution_status": "not_built_not_executed"
+}

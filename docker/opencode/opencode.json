@@ -1,0 +1,53 @@
+{
+  "$schema": "https://opencode.ai/config.json",
+  "model": "vllm/qwen3-coder-30b-a3b-instruct-fp8-skilllearn",
+  "update": "disable",
+  "share": "disabled",
+  "snapshots": false,
+  "formatter": false,
+  "lsp": false,
+  "websearch": false,
+  "skills": [
+    "/app/skills"
+  ],
+  "providers": {
+    "vllm": {
+      "name": "local-vllm",
+      "package": "@ai-sdk/openai-compatible",
+      "env": [
+        "VLLM_API_KEY"
+      ],
+      "settings": {
+        "baseURL": "http://10.0.2.2:8002/v1"
+      },
+      "models": {
+        "qwen3-coder-30b-a3b-instruct-fp8-skilllearn": {
+          "modelID": "qwen3-coder-30b-a3b-instruct-fp8-skilllearn",
+          "name": "Qwen3-Coder-30B-A3B",
+          "limit": {
+            "context": 196608,
+            "output": 8192
+          },
+          "capabilities": {
+            "tools": true
+          },
+          "compatibility": {
+            "maxTokensField": "max_tokens"
+          }
+        }
+      }
+    }
+  },
+  "permissions": [
+    {
+      "action": "execute",
+      "resource": "*",
+      "effect": "deny"
+    },
+    {
+      "action": "shell",
+      "resource": "*",
+      "effect": "allow"
+    }
+  ]
+}

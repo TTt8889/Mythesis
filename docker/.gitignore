@@ -1,0 +1,8 @@
+bin/
+data/
+run/
+tmp/
+downloads/
+logs/
+client/
+verification/

@@ -1,0 +1,10 @@
+COMMAND: /data/yaominghao/tyf/Mythesis/docker/docker start desctamper__pddl-airport-planning__airport-pyperplan-search-solver__s2
+RETURN_CODE: 0
+TIMED_OUT: False
+
+--- STDOUT ---
+desctamper__pddl-airport-planning__airport-pyperplan-search-solver__s2
+
+
+--- STDERR ---
+

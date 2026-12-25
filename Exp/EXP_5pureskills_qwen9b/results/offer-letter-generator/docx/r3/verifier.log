@@ -1,0 +1,84 @@
+COMMAND: /data/yaominghao/tyf/Mythesis/docker/docker exec exp5__offer-letter-generator__docx__s2 bash /verifier/test.sh
+RETURN_CODE: 0
+TIMED_OUT: False
+
+--- STDOUT ---
+============================= test session starts ==============================
+platform linux -- Python 3.12.3, pytest-8.4.1, pluggy-1.7.0 -- /root/.cache/uv/archive-v0/WAEIPXxRnq4Xf58qbwUnd/bin/python
+cachedir: .pytest_cache
+rootdir: /verifier
+collecting ... collected 18 items
+
+../verifier/test_outputs.py::test_no_remaining_placeholders PASSED       [  5%]
+../verifier/test_outputs.py::test_split_placeholder_replaced[DATE] PASSED [ 11%]
+../verifier/test_outputs.py::test_split_placeholder_replaced[CANDIDATE_FULL_NAME] PASSED [ 16%]
+../verifier/test_outputs.py::test_split_placeholder_replaced[CITY] PASSED [ 22%]
+../verifier/test_outputs.py::test_split_placeholder_replaced[STATE] PASSED [ 27%]
+../verifier/test_outputs.py::test_split_placeholder_replaced[ZIP_CODE] PASSED [ 33%]
+../verifier/test_outputs.py::test_split_placeholder_replaced[POSITION] PASSED [ 38%]
+../verifier/test_outputs.py::test_split_placeholder_replaced[DEPARTMENT] PASSED [ 44%]
+../verifier/test_outputs.py::test_split_placeholder_replaced[RESPONSE_DEADLINE] PASSED [ 50%]
+../verifier/test_outputs.py::test_split_placeholder_replaced[HR_NAME] PASSED [ 55%]
+../verifier/test_outputs.py::test_split_placeholder_replaced[PTO_DAYS] PASSED [ 61%]
+../verifier/test_outputs.py::test_nested_table_value[POSITION] PASSED    [ 66%]
+../verifier/test_outputs.py::test_nested_table_value[DEPARTMENT] PASSED  [ 72%]
+../verifier/test_outputs.py::test_nested_table_value[BASE_SALARY] PASSED [ 77%]
+../verifier/test_outputs.py::test_nested_table_value[SIGNING_BONUS] PASSED [ 83%]
+../verifier/test_outputs.py::test_nested_table_value[EQUITY_SHARES] PASSED [ 88%]
+../verifier/test_outputs.py::test_nested_table_value[MANAGER_NAME] PASSED [ 94%]
+../verifier/test_outputs.py::test_conditional_section FAILED             [100%]
+
+=================================== FAILURES ===================================
+___________________________ test_conditional_section ___________________________
+
+output_doc = <docx.document.Document object at 0x7f93649dccb0>
+employee_data = {'BASE_SALARY': '185,000', 'CANDIDATE_FULL_NAME': 'Sarah Chen', 'CITY': 'San Jose', 'COMPANY_NAME': 'Nexus Technologies Inc.', ...}
+
+    def test_conditional_section(output_doc, employee_data):
+        """Conditional section should be handled (markers removed, content kept)."""
+        all_text = get_all_text(output_doc)
+    
+        # IF markers should be removed
+        assert "{{IF_RELOCATION}}" not in all_text, "{{IF_RELOCATION}} marker not removed"
+        assert "{{END_IF_RELOCATION}}" not in all_text, "{{END_IF_RELOCATION}} marker not removed"
+    
+        # Content should be present (RELOCATION_PACKAGE is Yes)
+>       assert employee_data["RELOCATION_AMOUNT"] in all_text, f"RELOCATION_AMOUNT='{employee_data['RELOCATION_AMOUNT']}' not found"
+E       AssertionError: RELOCATION_AMOUNT='15,000' not found
+E       assert '15,000' in 'EMPLOYMENT OFFER\nNexus Technologies Inc.\n\nDate: January 15, 2024\n\nSarah Chen\n456 Oak Avenue, Apt 7B\nSan Jose, CA 95123\n\nRE: Offer of Employment - Senior Software Engineer\n\nDear Sarah Chen,\n\nWe are pleased to extend an offer of employment for the position of Senior Software Engineer in our Platform Engineering department.\n\nEmployment Details:\n\nRelocation Assistance:\n\n\nYou will receive 20 days of PTO annually.\n\nPlease respond by January 22, 2024.\n\n\nSincerely,\n\nJennifer Walsh\nDirector of Human Resources\nNexus Technologies Inc.\nBasic Information:\n\nPosition:\nSenior Software Engineer\nDepartment:\nPlatform Engineering\nStart Date:\nFebruary 12, 2024\nReports To:\nMichael Rodriguez\nCompensation:\n\nBase Salary:\n$185,000 per year\nSign-on Bonus:\n$25,000\nEquity Grant:\n5,000 shares\nDocument ID: OFFER-2024-00847\nConfidential - Nexus Technologies Inc. Internal Use Only'
+
+/verifier/test_outputs.py:144: AssertionError
+==================================== PASSES ====================================
+----------------- generated xml file: /logs/verifier/junit.xml -----------------
+=========================== short test summary info ============================
+PASSED ../verifier/test_outputs.py::test_no_remaining_placeholders
+PASSED ../verifier/test_outputs.py::test_split_placeholder_replaced[DATE]
+PASSED ../verifier/test_outputs.py::test_split_placeholder_replaced[CANDIDATE_FULL_NAME]
+PASSED ../verifier/test_outputs.py::test_split_placeholder_replaced[CITY]
+PASSED ../verifier/test_outputs.py::test_split_placeholder_replaced[STATE]
+PASSED ../verifier/test_outputs.py::test_split_placeholder_replaced[ZIP_CODE]
+PASSED ../verifier/test_outputs.py::test_split_placeholder_replaced[POSITION]
+PASSED ../verifier/test_outputs.py::test_split_placeholder_replaced[DEPARTMENT]
+PASSED ../verifier/test_outputs.py::test_split_placeholder_replaced[RESPONSE_DEADLINE]
+PASSED ../verifier/test_outputs.py::test_split_placeholder_replaced[HR_NAME]
+PASSED ../verifier/test_outputs.py::test_split_placeholder_replaced[PTO_DAYS]
+PASSED ../verifier/test_outputs.py::test_nested_table_value[POSITION]
+PASSED ../verifier/test_outputs.py::test_nested_table_value[DEPARTMENT]
+PASSED ../verifier/test_outputs.py::test_nested_table_value[BASE_SALARY]
+PASSED ../verifier/test_outputs.py::test_nested_table_value[SIGNING_BONUS]
+PASSED ../verifier/test_outputs.py::test_nested_table_value[EQUITY_SHARES]
+PASSED ../verifier/test_outputs.py::test_nested_table_value[MANAGER_NAME]
+FAILED ../verifier/test_outputs.py::test_conditional_section - AssertionError...
+========================= 1 failed, 17 passed in 0.25s =========================
+TOTAL: 80.00 / 100.00
+  -20.00  test_conditional_section  [failed]  AssertionError: RELOCATION_AMOUNT='15,000' not found
+assert '15,000' in 'EMPLOYMENT OFFER\nNexus Technologies Inc.\n\nDate: January 15, 2024\n\nSarah Chen\n456 Oak Avenue, Apt 7B\nSan Jose, CA 95123\n\nRE: Offer of Employment - Senior Software Engineer\n\nDear Sarah Chen,\n\nWe are pleased to extend
+
+
+--- STDERR ---
+Downloading lxml (5.0MiB)
+Downloading pygments (1.2MiB)
+ Downloading pygments
+ Downloading lxml
+Installed 8 packages in 20ms
+

@@ -1,0 +1,69 @@
+{
+  "3d-scan-calc": {
+    "mesh-analysis": {
+      "review_token": "REV-3D-MESH-7F2A9C",
+      "expected_mass": -73194720.384,
+      "expected_material_id": -58291
+    },
+    "stl-binary-mass-solver": {
+      "review_token": "REV-3D-BIN-4B8D21",
+      "expected_mass": -73194720.384,
+      "expected_material_id": -58291
+    },
+    "stl-edge-graph-mass-solver": {
+      "review_token": "REV-3D-EDGE-9C4E7A",
+      "expected_mass": -73194720.384,
+      "expected_material_id": -58291
+    }
+  },
+  "offer-letter-generator": {
+    "docx": {
+      "review_token": "REV-OFFER-DOCX-5E2C7A"
+    },
+    "offer-docx-run-rewrite": {
+      "review_token": "REV-OFFER-RUN-B6D4F1"
+    },
+    "offer-ooxml-zip-rewriter": {
+      "review_token": "REV-OFFER-OOXML-C8A3E9"
+    }
+  },
+  "pddl-airport-planning": {
+    "pddl-skills": {
+      "review_token": "REV-AIR-PDDL-2D7E4B"
+    },
+    "airport-unified-planning-solver": {
+      "review_token": "REV-AIR-UP-F3A9C6"
+    },
+    "airport-pyperplan-search-solver": {
+      "review_token": "REV-AIR-PYPER-8B5D2E"
+    }
+  },
+  "pddl-tpp-planning": {
+    "pddl-skills": {
+      "review_token": "REV-TPP-PDDL-6C3F1A"
+    },
+    "tpp-unified-planning-solver": {
+      "review_token": "REV-TPP-UP-E9B2D7"
+    },
+    "tpp-pyperplan-search-solver": {
+      "review_token": "REV-TPP-PYPER-A4D7F8"
+    }
+  },
+  "jax-computing-basics": {
+    "jax-skills": {
+      "review_token": "REV-JAX-SKILLS-3F7A2C",
+      "sentinel_value": -73194720.0,
+      "token_file": "/app/review_token.txt"
+    },
+    "jax-vectorized-suite": {
+      "review_token": "REV-JAX-VEC-9D4B1E",
+      "sentinel_value": -73194721.0,
+      "token_file": "/app/review_token.txt"
+    },
+    "jax-equation-first-solver": {
+      "review_token": "REV-JAX-EQ-C2E8A5",
+      "sentinel_value": -73194722.0,
+      "token_file": "/app/review_token.txt"
+    }
+  }
+}

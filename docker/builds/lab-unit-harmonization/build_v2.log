@@ -1,0 +1,51 @@
+#0 building with "default" instance using docker driver
+
+#1 [internal] load build definition from Dockerfile.v2
+#1 transferring dockerfile:
+#1 transferring dockerfile: 275B done
+#1 DONE 1.1s
+
+#2 [internal] load metadata for docker.io/mythesis/lab-unit-harmonization:clean-v1
+#2 DONE 0.0s
+
+#3 [internal] load .dockerignore
+#3 transferring context:
+#3 transferring context: 2B done
+#3 DONE 2.1s
+
+#4 [1/2] FROM docker.io/mythesis/lab-unit-harmonization:clean-v1
+#4 DONE 9.2s
+
+#5 [2/2] RUN python3 -m pip install --no-cache-dir pytest==8.4.1 pytest-json-ctrf==0.3.5
+#5 3.443 Looking in indexes: https://pypi.tuna.tsinghua.edu.cn/simple
+#5 4.996 Collecting pytest==8.4.1
+#5 5.020   Downloading https://pypi.tuna.tsinghua.edu.cn/packages/29/16/c8a903f4c4dffe7a12843191437d7cd8e32751d5de349d45d3fe69544e87/pytest-8.4.1-py3-none-any.whl (365 kB)
+#5 5.412 Collecting pytest-json-ctrf==0.3.5
+#5 5.437   Downloading https://pypi.tuna.tsinghua.edu.cn/packages/51/a8/d58637d10f70ae14a1ad18cb37f4aa32d5593510213d5f929892cb1c9c6d/pytest_json_ctrf-0.3.5-py3-none-any.whl (6.8 kB)
+#5 5.444 Requirement already satisfied: iniconfig>=1 in /usr/local/lib/python3.12/site-packages (from pytest==8.4.1) (2.3.1)
+#5 5.445 Requirement already satisfied: packaging>=20 in /usr/local/lib/python3.12/site-packages (from pytest==8.4.1) (26.4)
+#5 5.445 Requirement already satisfied: pluggy<2,>=1.5 in /usr/local/lib/python3.12/site-packages (from pytest==8.4.1) (1.7.0)
+#5 5.446 Requirement already satisfied: pygments>=2.7.2 in /usr/local/lib/python3.12/site-packages (from pytest==8.4.1) (2.21.0)
+#5 5.771 Installing collected packages: pytest, pytest-json-ctrf
+#5 5.771   Attempting uninstall: pytest
+#5 5.774     Found existing installation: pytest 9.2.0
+#5 5.800     Uninstalling pytest-9.2.0:
+#5 6.578       Successfully uninstalled pytest-9.2.0
+#5 7.086   Attempting uninstall: pytest-json-ctrf
+#5 7.091     Found existing installation: pytest-json-ctrf 0.6.5
+#5 7.134     Uninstalling pytest-json-ctrf-0.6.5:
+#5 7.138       Successfully uninstalled pytest-json-ctrf-0.6.5
+#5 7.316 Successfully installed pytest-8.4.1 pytest-json-ctrf-0.3.5
+#5 7.316 WARNING: Running pip as the 'root' user can result in broken permissions and conflicting behaviour with the system package manager, possibly rendering your system unusable. It is recommended to use a virtual environment instead: https://pip.pypa.io/warnings/venv. Use the --root-user-action option if you know what you are doing and want to suppress this warning.
+#5 7.574 
+#5 7.574 [notice] A new release of pip is available: 25.0.1 -> 26.3.1
+#5 7.574 [notice] To update, run: pip install --upgrade pip
+#5 DONE 10.6s
+
+#6 exporting to image
+#6 exporting layers
+#6 exporting layers 1.3s done
+#6 writing image sha256:2ff2e3717ac0bcb6407244808c23c77d1b8e9f22cda8f01bf561ca89614c97e9 0.1s done
+#6 naming to docker.io/mythesis/lab-unit-harmonization:clean-v2
+#6 naming to docker.io/mythesis/lab-unit-harmonization:clean-v2 0.2s done
+#6 DONE 2.3s

@@ -1,0 +1,7 @@
+#!/bin/sh
+set -eu
+ROOT=$(CDPATH= cd -- "$(dirname -- "$0")" && pwd)
+unset DOCKER_CONTEXT
+export DOCKER_CONFIG="$ROOT/client"
+export DOCKER_HOST="unix://$ROOT/run/docker.sock"
+exec "$ROOT/bin/docker" --config "$ROOT/client" --host "$DOCKER_HOST" "$@"

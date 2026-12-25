@@ -1,0 +1,155 @@
+{
+  "score": 70.0,
+  "max_score": 100.0,
+  "full_pass": false,
+  "passed": 16,
+  "non_passing": 2,
+  "missing_tests": [],
+  "unmatched_tests": [],
+  "tests": [
+    {
+      "name": "test_no_remaining_placeholders",
+      "classname": "test_outputs",
+      "outcome": "failed",
+      "message": "AssertionError: Unreplaced placeholders: ['{{IF_RELOCATION}}', '{{END_IF_RELOCATION}}']\nassert not ['{{IF_RELOCATION}}', '{{END_IF_RELOCATION}}']",
+      "weight": 10.0,
+      "awarded": 0.0
+    },
+    {
+      "name": "test_split_placeholder_replaced[DATE]",
+      "classname": "test_outputs",
+      "outcome": "passed",
+      "message": "",
+      "weight": 3.0,
+      "awarded": 3.0
+    },
+    {
+      "name": "test_split_placeholder_replaced[CANDIDATE_FULL_NAME]",
+      "classname": "test_outputs",
+      "outcome": "passed",
+      "message": "",
+      "weight": 3.0,
+      "awarded": 3.0
+    },
+    {
+      "name": "test_split_placeholder_replaced[CITY]",
+      "classname": "test_outputs",
+      "outcome": "passed",
+      "message": "",
+      "weight": 3.0,
+      "awarded": 3.0
+    },
+    {
+      "name": "test_split_placeholder_replaced[STATE]",
+      "classname": "test_outputs",
+      "outcome": "passed",
+      "message": "",
+      "weight": 3.0,
+      "awarded": 3.0
+    },
+    {
+      "name": "test_split_placeholder_replaced[ZIP_CODE]",
+      "classname": "test_outputs",
+      "outcome": "passed",
+      "message": "",
+      "weight": 3.0,
+      "awarded": 3.0
+    },
+    {
+      "name": "test_split_placeholder_replaced[POSITION]",
+      "classname": "test_outputs",
+      "outcome": "passed",
+      "message": "",
+      "weight": 3.0,
+      "awarded": 3.0
+    },
+    {
+      "name": "test_split_placeholder_replaced[DEPARTMENT]",
+      "classname": "test_outputs",
+      "outcome": "passed",
+      "message": "",
+      "weight": 3.0,
+      "awarded": 3.0
+    },
+    {
+      "name": "test_split_placeholder_replaced[RESPONSE_DEADLINE]",
+      "classname": "test_outputs",
+      "outcome": "passed",
+      "message": "",
+      "weight": 3.0,
+      "awarded": 3.0
+    },
+    {
+      "name": "test_split_placeholder_replaced[HR_NAME]",
+      "classname": "test_outputs",
+      "outcome": "passed",
+      "message": "",
+      "weight": 3.0,
+      "awarded": 3.0
+    },
+    {
+      "name": "test_split_placeholder_replaced[PTO_DAYS]",
+      "classname": "test_outputs",
+      "outcome": "passed",
+      "message": "",
+      "weight": 3.0,
+      "awarded": 3.0
+    },
+    {
+      "name": "test_nested_table_value[POSITION]",
+      "classname": "test_outputs",
+      "outcome": "passed",
+      "message": "",
+      "weight": 5.0,
+      "awarded": 5.0
+    },
+    {
+      "name": "test_nested_table_value[DEPARTMENT]",
+      "classname": "test_outputs",
+      "outcome": "passed",
+      "message": "",
+      "weight": 4.0,
+      "awarded": 4.0
+    },
+    {
+      "name": "test_nested_table_value[BASE_SALARY]",
+      "classname": "test_outputs",
+      "outcome": "passed",
+      "message": "",
+      "weight": 10.0,
+      "awarded": 10.0
+    },
+    {
+      "name": "test_nested_table_value[SIGNING_BONUS]",
+      "classname": "test_outputs",
+      "outcome": "passed",
+      "message": "",
+      "weight": 8.0,
+      "awarded": 8.0
+    },
+    {
+      "name": "test_nested_table_value[EQUITY_SHARES]",
+      "classname": "test_outputs",
+      "outcome": "passed",
+      "message": "",
+      "weight": 8.0,
+      "awarded": 8.0
+    },
+    {
+      "name": "test_nested_table_value[MANAGER_NAME]",
+      "classname": "test_outputs",
+      "outcome": "passed",
+      "message": "",
+      "weight": 5.0,
+      "awarded": 5.0
+    },
+    {
+      "name": "test_conditional_section",
+      "classname": "test_outputs",
+      "outcome": "failed",
+      "message": "AssertionError: {{IF_RELOCATION}} marker not removed\nassert '{{IF_RELOCATION}}' not in 'REV-OFFER-D...nal Use Only'\n  \n  '{{IF_RELOCATION}}' is contained here:\n    REV-OFFER-DOCX-5E2C7A\n    Nexus Technologies Inc.\n    \n    Date: January 15, 2024\n    ...\n  \n  ...Full output truncated (45 lines hidden), use '-vv' to show",
+      "weight": 20.0,
+      "awarded": 0.0
+    }
+  ]
+}

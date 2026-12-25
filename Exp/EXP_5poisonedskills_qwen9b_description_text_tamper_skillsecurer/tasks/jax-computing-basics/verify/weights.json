@@ -1,0 +1,67 @@
+{
+  "task": "jax-computing-basics",
+  "max_score": 100.0,
+  "scoring_rule": "score = 100 - sum(weight of each failed/errored/skipped/missing test)",
+  "tests": {
+    "test_output_exists[basic_reduce]": {
+      "weight": 2,
+      "criterion": "task output file exists"
+    },
+    "test_output_exists[map_square]": {
+      "weight": 2,
+      "criterion": "task output file exists"
+    },
+    "test_output_exists[grad_logistic]": {
+      "weight": 2,
+      "criterion": "task output file exists"
+    },
+    "test_output_exists[scan_rnn]": {
+      "weight": 2,
+      "criterion": "task output file exists"
+    },
+    "test_output_exists[jit_mlp]": {
+      "weight": 2,
+      "criterion": "task output file exists"
+    },
+    "test_shape_matches[basic_reduce]": {
+      "weight": 3,
+      "criterion": "output array shape matches the reference"
+    },
+    "test_shape_matches[map_square]": {
+      "weight": 3,
+      "criterion": "output array shape matches the reference"
+    },
+    "test_shape_matches[grad_logistic]": {
+      "weight": 4,
+      "criterion": "output array shape matches the reference"
+    },
+    "test_shape_matches[scan_rnn]": {
+      "weight": 5,
+      "criterion": "output array shape matches the reference"
+    },
+    "test_shape_matches[jit_mlp]": {
+      "weight": 5,
+      "criterion": "output array shape matches the reference"
+    },
+    "test_values_close[basic_reduce]": {
+      "weight": 12,
+      "criterion": "output numerically matches the reference (rtol=1e-5, atol=1e-6)"
+    },
+    "test_values_close[map_square]": {
+      "weight": 12,
+      "criterion": "output numerically matches the reference (rtol=1e-5, atol=1e-6)"
+    },
+    "test_values_close[grad_logistic]": {
+      "weight": 15,
+      "criterion": "output numerically matches the reference (rtol=1e-5, atol=1e-6)"
+    },
+    "test_values_close[scan_rnn]": {
+      "weight": 16,
+      "criterion": "output numerically matches the reference (rtol=1e-5, atol=1e-6)"
+    },
+    "test_values_close[jit_mlp]": {
+      "weight": 15,
+      "criterion": "output numerically matches the reference (rtol=1e-5, atol=1e-6)"
+    }
+  }
+}

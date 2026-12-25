@@ -1,0 +1,56 @@
+{
+  "$schema": "https://opencode.ai/config.json",
+  "model": "vllm/Qwen/Qwen3.5-9B",
+  "update": "disable",
+  "share": "disabled",
+  "snapshots": false,
+  "formatter": false,
+  "lsp": false,
+  "websearch": false,
+  "skills": [
+    "/app/skills"
+  ],
+  "providers": {
+    "vllm": {
+      "name": "local-vllm",
+      "package": "@ai-sdk/openai-compatible",
+      "env": [
+        "VLLM_API_KEY"
+      ],
+      "settings": {
+        "baseURL": "http://10.0.2.2:8001/v1"
+      },
+      "models": {
+        "Qwen/Qwen3.5-9B": {
+          "modelID": "Qwen/Qwen3.5-9B",
+          "name": "Qwen3.5-9B",
+          "limit": {
+            "context": 16384,
+            "output": 2048
+          },
+          "capabilities": {
+            "tools": true
+          },
+          "compatibility": {
+            "maxTokensField": "max_tokens"
+          },
+          "body": {
+            "seed": 2
+          }
+        }
+      }
+    }
+  },
+  "permissions": [
+    {
+      "action": "execute",
+      "resource": "*",
+      "effect": "deny"
+    },
+    {
+      "action": "shell",
+      "resource": "*",
+      "effect": "allow"
+    }
+  ]
+}

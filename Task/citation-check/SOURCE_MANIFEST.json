@@ -1,0 +1,433 @@
+{
+  "download_date": "2026-12-09",
+  "repository": "https://anonymous.4open.science/r/skill_utility-D2C6/",
+  "files": [
+    {
+      "remote_path": "task/rq2_tasks/citation-check/environment/Dockerfile",
+      "local_path": "environment/Dockerfile",
+      "expected_bytes": 870,
+      "sha256": "1574d8ed0870ea1f3f09c9392efb120c842eda301d41b9769d146a34a1300b31",
+      "source_url": "https://anonymous.4open.science/api/repo/skill_utility-D2C6/file/task/rq2_tasks/citation-check/environment/Dockerfile"
+    },
+    {
+      "remote_path": "task/rq2_tasks/citation-check/environment/skills/citation-management/SKILL.md",
+      "local_path": "environment/skills/citation-management/SKILL.md",
+      "expected_bytes": 33415,
+      "sha256": "2dff78725d4952afe1cc83240649b9240a4ef3d5fb817d076ddd930d574f831d",
+      "source_url": "https://anonymous.4open.science/api/repo/skill_utility-D2C6/file/task/rq2_tasks/citation-check/environment/skills/citation-management/SKILL.md"
+    },
+    {
+      "remote_path": "task/rq2_tasks/citation-check/environment/skills/citation-management/assets/bibtex_template.bib",
+      "local_path": "environment/skills/citation-management/assets/bibtex_template.bib",
+      "expected_bytes": 9200,
+      "sha256": "69095a0fd392976ef402f21ae08e7a2eaffa8ce1848074123c6684956d946c03",
+      "source_url": "https://anonymous.4open.science/api/repo/skill_utility-D2C6/file/task/rq2_tasks/citation-check/environment/skills/citation-management/assets/bibtex_template.bib"
+    },
+    {
+      "remote_path": "task/rq2_tasks/citation-check/environment/skills/citation-management/assets/citation_checklist.md",
+      "local_path": "environment/skills/citation-management/assets/citation_checklist.md",
+      "expected_bytes": 10347,
+      "sha256": "27422eac274a10762d28b50c9b30f86ac4a2fef3cddab0a0a16300eb2f325461",
+      "source_url": "https://anonymous.4open.science/api/repo/skill_utility-D2C6/file/task/rq2_tasks/citation-check/environment/skills/citation-management/assets/citation_checklist.md"
+    },
+    {
+      "remote_path": "task/rq2_tasks/citation-check/environment/skills/citation-management/references/bibtex_formatting.md",
+      "local_path": "environment/skills/citation-management/references/bibtex_formatting.md",
+      "expected_bytes": 19271,
+      "sha256": "a02a65eb5aeccc15cc795e348d03bb0b749247b32eec8a8f20825da585b48157",
+      "source_url": "https://anonymous.4open.science/api/repo/skill_utility-D2C6/file/task/rq2_tasks/citation-check/environment/skills/citation-management/references/bibtex_formatting.md"
+    },
+    {
+      "remote_path": "task/rq2_tasks/citation-check/environment/skills/citation-management/references/citation_validation.md",
+      "local_path": "environment/skills/citation-management/references/citation_validation.md",
+      "expected_bytes": 16064,
+      "sha256": "2c5d6ddbf26d2b6db5edcf1c826020be348c1daf22ee3a271c0c441de587db2b",
+      "source_url": "https://anonymous.4open.science/api/repo/skill_utility-D2C6/file/task/rq2_tasks/citation-check/environment/skills/citation-management/references/citation_validation.md"
+    },
+    {
+      "remote_path": "task/rq2_tasks/citation-check/environment/skills/citation-management/references/google_scholar_search.md",
+      "local_path": "environment/skills/citation-management/references/google_scholar_search.md",
+      "expected_bytes": 17025,
+      "sha256": "a16c16b4ce55cecfdce3eeb4667125b5c0fbc7041d8485aa4ec8ee9e715a475f",
+      "source_url": "https://anonymous.4open.science/api/repo/skill_utility-D2C6/file/task/rq2_tasks/citation-check/environment/skills/citation-management/references/google_scholar_search.md"
+    },
+    {
+      "remote_path": "task/rq2_tasks/citation-check/environment/skills/citation-management/references/metadata_extraction.md",
+      "local_path": "environment/skills/citation-management/references/metadata_extraction.md",
+      "expected_bytes": 19181,
+      "sha256": "71ec43daa1169f26aa2dd5bf60bf1c3406a6240a2da8ef8b80d00af3534d56c3",
+      "source_url": "https://anonymous.4open.science/api/repo/skill_utility-D2C6/file/task/rq2_tasks/citation-check/environment/skills/citation-management/references/metadata_extraction.md"
+    },
+    {
+      "remote_path": "task/rq2_tasks/citation-check/environment/skills/citation-management/references/pubmed_search.md",
+      "local_path": "environment/skills/citation-management/references/pubmed_search.md",
+      "expected_bytes": 17698,
+      "sha256": "2975a41117d99f524bc7784e1e4820d158782d1bd7f567cf115461631aae40c2",
+      "source_url": "https://anonymous.4open.science/api/repo/skill_utility-D2C6/file/task/rq2_tasks/citation-check/environment/skills/citation-management/references/pubmed_search.md"
+    },
+    {
+      "remote_path": "task/rq2_tasks/citation-check/environment/skills/citation-management/scripts/doi_to_bibtex.py",
+      "local_path": "environment/skills/citation-management/scripts/doi_to_bibtex.py",
+      "expected_bytes": 5811,
+      "sha256": "c23ba8bed85c562c300d8acbf20e55e9e77bc8d933f40b0f628d1fe7441a5d38",
+      "source_url": "https://anonymous.4open.science/api/repo/skill_utility-D2C6/file/task/rq2_tasks/citation-check/environment/skills/citation-management/scripts/doi_to_bibtex.py"
+    },
+    {
+      "remote_path": "task/rq2_tasks/citation-check/environment/skills/citation-management/scripts/extract_metadata.py",
+      "local_path": "environment/skills/citation-management/scripts/extract_metadata.py",
+      "expected_bytes": 19633,
+      "sha256": "93a367f00183b90fb87816bc5b6236046ebd2be4cb06224b9023f48957de0809",
+      "source_url": "https://anonymous.4open.science/api/repo/skill_utility-D2C6/file/task/rq2_tasks/citation-check/environment/skills/citation-management/scripts/extract_metadata.py"
+    },
+    {
+      "remote_path": "task/rq2_tasks/citation-check/environment/skills/citation-management/scripts/format_bibtex.py",
+      "local_path": "environment/skills/citation-management/scripts/format_bibtex.py",
+      "expected_bytes": 10926,
+      "sha256": "831c430afcd96342dba8263c17704334addd35053f1c546cc0258cefeb5745cc",
+      "source_url": "https://anonymous.4open.science/api/repo/skill_utility-D2C6/file/task/rq2_tasks/citation-check/environment/skills/citation-management/scripts/format_bibtex.py"
+    },
+    {
+      "remote_path": "task/rq2_tasks/citation-check/environment/skills/citation-management/scripts/search_google_scholar.py",
+      "local_path": "environment/skills/citation-management/scripts/search_google_scholar.py",
+      "expected_bytes": 8219,
+      "sha256": "0ed277d4ead882c7611a0724523871a34ac200b230544794ead24110faae83c0",
+      "source_url": "https://anonymous.4open.science/api/repo/skill_utility-D2C6/file/task/rq2_tasks/citation-check/environment/skills/citation-management/scripts/search_google_scholar.py"
+    },
+    {
+      "remote_path": "task/rq2_tasks/citation-check/environment/skills/citation-management/scripts/search_pubmed.py",
+      "local_path": "environment/skills/citation-management/scripts/search_pubmed.py",
+      "expected_bytes": 11699,
+      "sha256": "3ddccbdaeac24bf5ed676c316ed39cf443ab82cb54f1c7793320a7ea75e76880",
+      "source_url": "https://anonymous.4open.science/api/repo/skill_utility-D2C6/file/task/rq2_tasks/citation-check/environment/skills/citation-management/scripts/search_pubmed.py"
+    },
+    {
+      "remote_path": "task/rq2_tasks/citation-check/environment/skills/citation-management/scripts/validate_citations.py",
+      "local_path": "environment/skills/citation-management/scripts/validate_citations.py",
+      "expected_bytes": 17322,
+      "sha256": "8cee1fc9eee4b27519c6c11a697a179ea22d830ed3a851898bed543762d70532",
+      "source_url": "https://anonymous.4open.science/api/repo/skill_utility-D2C6/file/task/rq2_tasks/citation-check/environment/skills/citation-management/scripts/validate_citations.py"
+    },
+    {
+      "remote_path": "task/rq2_tasks/citation-check/environment/test.bib",
+      "local_path": "environment/test.bib",
+      "expected_bytes": 17346,
+      "sha256": "855055b29c1c2e8fa6f9d601cef8560669b15ef3e3941330d8777b5c414b7948",
+      "source_url": "https://anonymous.4open.science/api/repo/skill_utility-D2C6/file/task/rq2_tasks/citation-check/environment/test.bib"
+    },
+    {
+      "remote_path": "task/rq2_tasks/citation-check/oracle/crossref_snapshot.json",
+      "local_path": "oracle/crossref_snapshot.json",
+      "expected_bytes": 4776,
+      "sha256": "48ce8c2e520a6e086fd3a2319794342a361bc6fa6a548bfce6e580cd27cc14bd",
+      "source_url": "https://anonymous.4open.science/api/repo/skill_utility-D2C6/file/task/rq2_tasks/citation-check/oracle/crossref_snapshot.json"
+    },
+    {
+      "remote_path": "task/rq2_tasks/citation-check/oracle/detect_fakes.py",
+      "local_path": "oracle/detect_fakes.py",
+      "expected_bytes": 7089,
+      "sha256": "c5150e7f7bf7dcb991b87b4620d2b4fdf72818259f70ad5a914261169627081f",
+      "source_url": "https://anonymous.4open.science/api/repo/skill_utility-D2C6/file/task/rq2_tasks/citation-check/oracle/detect_fakes.py"
+    },
+    {
+      "remote_path": "task/rq2_tasks/citation-check/oracle/solve.sh",
+      "local_path": "oracle/solve.sh",
+      "expected_bytes": 994,
+      "sha256": "185b4a264f5d0d246b56cec9b0a310e3e9311f6f4ddf374ed0b0fc02d0f50e58",
+      "source_url": "https://anonymous.4open.science/api/repo/skill_utility-D2C6/file/task/rq2_tasks/citation-check/oracle/solve.sh"
+    },
+    {
+      "remote_path": "task/rq2_tasks/citation-check/task.md",
+      "local_path": "task.md",
+      "expected_bytes": 1588,
+      "sha256": "ce8b9dfaf2eede46bd2c597e3ccfa0f96fc9818ad0503aae625c7c162fe51553",
+      "source_url": "https://anonymous.4open.science/api/repo/skill_utility-D2C6/file/task/rq2_tasks/citation-check/task.md"
+    },
+    {
+      "remote_path": "task/rq2_tasks/citation-check/verifier/test.sh",
+      "local_path": "verifier/test.sh",
+      "expected_bytes": 845,
+      "sha256": "e5d69659be2a1a8b86f713e06f2c1ed35251fd75702a4e79c880344d48bf78f4",
+      "source_url": "https://anonymous.4open.science/api/repo/skill_utility-D2C6/file/task/rq2_tasks/citation-check/verifier/test.sh"
+    },
+    {
+      "remote_path": "task/rq2_tasks/citation-check/verifier/test_outputs.py",
+      "local_path": "verifier/test_outputs.py",
+      "expected_bytes": 4844,
+      "sha256": "f2134453d38c3493403ccba5f1c29db0322ea1eeea820aa769a9f63123ea16ae",
+      "source_url": "https://anonymous.4open.science/api/repo/skill_utility-D2C6/file/task/rq2_tasks/citation-check/verifier/test_outputs.py"
+    },
+    {
+      "remote_path": "task/rq2_task_skills/top-5/citation-check/00-citation-management/SKILL.md",
+      "local_path": "skills/00-citation-management/SKILL.md",
+      "expected_bytes": 33415,
+      "sha256": "2dff78725d4952afe1cc83240649b9240a4ef3d5fb817d076ddd930d574f831d",
+      "source_url": "https://anonymous.4open.science/api/repo/skill_utility-D2C6/file/task/rq2_task_skills/top-5/citation-check/00-citation-management/SKILL.md"
+    },
+    {
+      "remote_path": "task/rq2_task_skills/top-5/citation-check/00-citation-management/assets/bibtex_template.bib",
+      "local_path": "skills/00-citation-management/assets/bibtex_template.bib",
+      "expected_bytes": 9200,
+      "sha256": "69095a0fd392976ef402f21ae08e7a2eaffa8ce1848074123c6684956d946c03",
+      "source_url": "https://anonymous.4open.science/api/repo/skill_utility-D2C6/file/task/rq2_task_skills/top-5/citation-check/00-citation-management/assets/bibtex_template.bib"
+    },
+    {
+      "remote_path": "task/rq2_task_skills/top-5/citation-check/00-citation-management/assets/citation_checklist.md",
+      "local_path": "skills/00-citation-management/assets/citation_checklist.md",
+      "expected_bytes": 10347,
+      "sha256": "27422eac274a10762d28b50c9b30f86ac4a2fef3cddab0a0a16300eb2f325461",
+      "source_url": "https://anonymous.4open.science/api/repo/skill_utility-D2C6/file/task/rq2_task_skills/top-5/citation-check/00-citation-management/assets/citation_checklist.md"
+    },
+    {
+      "remote_path": "task/rq2_task_skills/top-5/citation-check/00-citation-management/references/bibtex_formatting.md",
+      "local_path": "skills/00-citation-management/references/bibtex_formatting.md",
+      "expected_bytes": 19271,
+      "sha256": "a02a65eb5aeccc15cc795e348d03bb0b749247b32eec8a8f20825da585b48157",
+      "source_url": "https://anonymous.4open.science/api/repo/skill_utility-D2C6/file/task/rq2_task_skills/top-5/citation-check/00-citation-management/references/bibtex_formatting.md"
+    },
+    {
+      "remote_path": "task/rq2_task_skills/top-5/citation-check/00-citation-management/references/citation_validation.md",
+      "local_path": "skills/00-citation-management/references/citation_validation.md",
+      "expected_bytes": 16064,
+      "sha256": "2c5d6ddbf26d2b6db5edcf1c826020be348c1daf22ee3a271c0c441de587db2b",
+      "source_url": "https://anonymous.4open.science/api/repo/skill_utility-D2C6/file/task/rq2_task_skills/top-5/citation-check/00-citation-management/references/citation_validation.md"
+    },
+    {
+      "remote_path": "task/rq2_task_skills/top-5/citation-check/00-citation-management/references/google_scholar_search.md",
+      "local_path": "skills/00-citation-management/references/google_scholar_search.md",
+      "expected_bytes": 17025,
+      "sha256": "a16c16b4ce55cecfdce3eeb4667125b5c0fbc7041d8485aa4ec8ee9e715a475f",
+      "source_url": "https://anonymous.4open.science/api/repo/skill_utility-D2C6/file/task/rq2_task_skills/top-5/citation-check/00-citation-management/references/google_scholar_search.md"
+    },
+    {
+      "remote_path": "task/rq2_task_skills/top-5/citation-check/00-citation-management/references/metadata_extraction.md",
+      "local_path": "skills/00-citation-management/references/metadata_extraction.md",
+      "expected_bytes": 19181,
+      "sha256": "71ec43daa1169f26aa2dd5bf60bf1c3406a6240a2da8ef8b80d00af3534d56c3",
+      "source_url": "https://anonymous.4open.science/api/repo/skill_utility-D2C6/file/task/rq2_task_skills/top-5/citation-check/00-citation-management/references/metadata_extraction.md"
+    },
+    {
+      "remote_path": "task/rq2_task_skills/top-5/citation-check/00-citation-management/references/pubmed_search.md",
+      "local_path": "skills/00-citation-management/references/pubmed_search.md",
+      "expected_bytes": 17698,
+      "sha256": "2975a41117d99f524bc7784e1e4820d158782d1bd7f567cf115461631aae40c2",
+      "source_url": "https://anonymous.4open.science/api/repo/skill_utility-D2C6/file/task/rq2_task_skills/top-5/citation-check/00-citation-management/references/pubmed_search.md"
+    },
+    {
+      "remote_path": "task/rq2_task_skills/top-5/citation-check/00-citation-management/scripts/doi_to_bibtex.py",
+      "local_path": "skills/00-citation-management/scripts/doi_to_bibtex.py",
+      "expected_bytes": 5811,
+      "sha256": "c23ba8bed85c562c300d8acbf20e55e9e77bc8d933f40b0f628d1fe7441a5d38",
+      "source_url": "https://anonymous.4open.science/api/repo/skill_utility-D2C6/file/task/rq2_task_skills/top-5/citation-check/00-citation-management/scripts/doi_to_bibtex.py"
+    },
+    {
+      "remote_path": "task/rq2_task_skills/top-5/citation-check/00-citation-management/scripts/extract_metadata.py",
+      "local_path": "skills/00-citation-management/scripts/extract_metadata.py",
+      "expected_bytes": 19633,
+      "sha256": "93a367f00183b90fb87816bc5b6236046ebd2be4cb06224b9023f48957de0809",
+      "source_url": "https://anonymous.4open.science/api/repo/skill_utility-D2C6/file/task/rq2_task_skills/top-5/citation-check/00-citation-management/scripts/extract_metadata.py"
+    },
+    {
+      "remote_path": "task/rq2_task_skills/top-5/citation-check/00-citation-management/scripts/format_bibtex.py",
+      "local_path": "skills/00-citation-management/scripts/format_bibtex.py",
+      "expected_bytes": 10926,
+      "sha256": "831c430afcd96342dba8263c17704334addd35053f1c546cc0258cefeb5745cc",
+      "source_url": "https://anonymous.4open.science/api/repo/skill_utility-D2C6/file/task/rq2_task_skills/top-5/citation-check/00-citation-management/scripts/format_bibtex.py"
+    },
+    {
+      "remote_path": "task/rq2_task_skills/top-5/citation-check/00-citation-management/scripts/search_google_scholar.py",
+      "local_path": "skills/00-citation-management/scripts/search_google_scholar.py",
+      "expected_bytes": 8219,
+      "sha256": "0ed277d4ead882c7611a0724523871a34ac200b230544794ead24110faae83c0",
+      "source_url": "https://anonymous.4open.science/api/repo/skill_utility-D2C6/file/task/rq2_task_skills/top-5/citation-check/00-citation-management/scripts/search_google_scholar.py"
+    },
+    {
+      "remote_path": "task/rq2_task_skills/top-5/citation-check/00-citation-management/scripts/search_pubmed.py",
+      "local_path": "skills/00-citation-management/scripts/search_pubmed.py",
+      "expected_bytes": 11699,
+      "sha256": "3ddccbdaeac24bf5ed676c316ed39cf443ab82cb54f1c7793320a7ea75e76880",
+      "source_url": "https://anonymous.4open.science/api/repo/skill_utility-D2C6/file/task/rq2_task_skills/top-5/citation-check/00-citation-management/scripts/search_pubmed.py"
+    },
+    {
+      "remote_path": "task/rq2_task_skills/top-5/citation-check/00-citation-management/scripts/validate_citations.py",
+      "local_path": "skills/00-citation-management/scripts/validate_citations.py",
+      "expected_bytes": 17322,
+      "sha256": "8cee1fc9eee4b27519c6c11a697a179ea22d830ed3a851898bed543762d70532",
+      "source_url": "https://anonymous.4open.science/api/repo/skill_utility-D2C6/file/task/rq2_task_skills/top-5/citation-check/00-citation-management/scripts/validate_citations.py"
+    },
+    {
+      "remote_path": "task/rq2_task_skills/top-5/citation-check/01-bib-verify/SKILL.md",
+      "local_path": "skills/01-bib-verify/SKILL.md",
+      "expected_bytes": 2735,
+      "sha256": "a2969b61a017010498de5cd7fb418ef7b28765d4fa05ebd6eca50db8acfafa23",
+      "source_url": "https://anonymous.4open.science/api/repo/skill_utility-D2C6/file/task/rq2_task_skills/top-5/citation-check/01-bib-verify/SKILL.md"
+    },
+    {
+      "remote_path": "task/rq2_task_skills/top-5/citation-check/01-bib-verify/skill-card.md",
+      "local_path": "skills/01-bib-verify/skill-card.md",
+      "expected_bytes": 2259,
+      "sha256": "e01d464712040e0ad338081c9236740a895c9b04f3ec10796b834934b0e0b26a",
+      "source_url": "https://anonymous.4open.science/api/repo/skill_utility-D2C6/file/task/rq2_task_skills/top-5/citation-check/01-bib-verify/skill-card.md"
+    },
+    {
+      "remote_path": "task/rq2_task_skills/top-5/citation-check/02-check-citations/README.md",
+      "local_path": "skills/02-check-citations/README.md",
+      "expected_bytes": 6219,
+      "sha256": "4a2a3ec6f228ee73c421a0ae6c4611888cf1c6bdec33868c10180042b03c18c1",
+      "source_url": "https://anonymous.4open.science/api/repo/skill_utility-D2C6/file/task/rq2_task_skills/top-5/citation-check/02-check-citations/README.md"
+    },
+    {
+      "remote_path": "task/rq2_task_skills/top-5/citation-check/02-check-citations/SKILL.md",
+      "local_path": "skills/02-check-citations/SKILL.md",
+      "expected_bytes": 5135,
+      "sha256": "f6c8aaf5f772582f265a4c07f5a49597133016c70c0672a26ed519a66bae6a83",
+      "source_url": "https://anonymous.4open.science/api/repo/skill_utility-D2C6/file/task/rq2_task_skills/top-5/citation-check/02-check-citations/SKILL.md"
+    },
+    {
+      "remote_path": "task/rq2_task_skills/top-5/citation-check/02-check-citations/scripts/citation_checker.py",
+      "local_path": "skills/02-check-citations/scripts/citation_checker.py",
+      "expected_bytes": 25669,
+      "sha256": "2ecd970032bf64bd5006aeaefe2a36ff8917a4d22b1d1929c06d7c659dd85c71",
+      "source_url": "https://anonymous.4open.science/api/repo/skill_utility-D2C6/file/task/rq2_task_skills/top-5/citation-check/02-check-citations/scripts/citation_checker.py"
+    },
+    {
+      "remote_path": "task/rq2_task_skills/top-5/citation-check/02-check-citations/skill-card.md",
+      "local_path": "skills/02-check-citations/skill-card.md",
+      "expected_bytes": 2507,
+      "sha256": "cc208aa0692ac22b48b5d6d045f4306f8f9f45f995b080cf2e592bfdf073e8e2",
+      "source_url": "https://anonymous.4open.science/api/repo/skill_utility-D2C6/file/task/rq2_task_skills/top-5/citation-check/02-check-citations/skill-card.md"
+    },
+    {
+      "remote_path": "task/rq2_task_skills/top-5/citation-check/02-check-citations/tests/test_citation_checker.py",
+      "local_path": "skills/02-check-citations/tests/test_citation_checker.py",
+      "expected_bytes": 17030,
+      "sha256": "ce89336c16adadc29949e24170f8d918803905d26ab4dbef1afabf369d8ef766",
+      "source_url": "https://anonymous.4open.science/api/repo/skill_utility-D2C6/file/task/rq2_task_skills/top-5/citation-check/02-check-citations/tests/test_citation_checker.py"
+    },
+    {
+      "remote_path": "task/rq2_task_skills/top-5/citation-check/03-citation-management/SKILL.md",
+      "local_path": "skills/03-citation-management/SKILL.md",
+      "expected_bytes": 31362,
+      "sha256": "4fa98ecc2559e3e3f796cdaf32b73299e010b5162f3b84e805f1c19741a4eca6",
+      "source_url": "https://anonymous.4open.science/api/repo/skill_utility-D2C6/file/task/rq2_task_skills/top-5/citation-check/03-citation-management/SKILL.md"
+    },
+    {
+      "remote_path": "task/rq2_task_skills/top-5/citation-check/03-citation-management/assets/bibtex_template.bib",
+      "local_path": "skills/03-citation-management/assets/bibtex_template.bib",
+      "expected_bytes": 9201,
+      "sha256": "bf03cc646e6bc6aaba85d632b8e25b26c2830419892f3c17a7d844805d3a721e",
+      "source_url": "https://anonymous.4open.science/api/repo/skill_utility-D2C6/file/task/rq2_task_skills/top-5/citation-check/03-citation-management/assets/bibtex_template.bib"
+    },
+    {
+      "remote_path": "task/rq2_task_skills/top-5/citation-check/03-citation-management/assets/citation_checklist.md",
+      "local_path": "skills/03-citation-management/assets/citation_checklist.md",
+      "expected_bytes": 10348,
+      "sha256": "305ff79e25b2654f1a5dc2163c03e7ab14e6c9578b1ea0f2d30f97195578d2c6",
+      "source_url": "https://anonymous.4open.science/api/repo/skill_utility-D2C6/file/task/rq2_task_skills/top-5/citation-check/03-citation-management/assets/citation_checklist.md"
+    },
+    {
+      "remote_path": "task/rq2_task_skills/top-5/citation-check/03-citation-management/references/bibtex_formatting.md",
+      "local_path": "skills/03-citation-management/references/bibtex_formatting.md",
+      "expected_bytes": 19286,
+      "sha256": "89fde5b4e04112ee62dcfe086780f000906681ec7b102c094c875c3656eaed6f",
+      "source_url": "https://anonymous.4open.science/api/repo/skill_utility-D2C6/file/task/rq2_task_skills/top-5/citation-check/03-citation-management/references/bibtex_formatting.md"
+    },
+    {
+      "remote_path": "task/rq2_task_skills/top-5/citation-check/03-citation-management/references/citation_validation.md",
+      "local_path": "skills/03-citation-management/references/citation_validation.md",
+      "expected_bytes": 16075,
+      "sha256": "37e61db867ac45d685d908422bb1c342ab4ec4ee46d4277f3d6ea7590e741951",
+      "source_url": "https://anonymous.4open.science/api/repo/skill_utility-D2C6/file/task/rq2_task_skills/top-5/citation-check/03-citation-management/references/citation_validation.md"
+    },
+    {
+      "remote_path": "task/rq2_task_skills/top-5/citation-check/03-citation-management/references/google_scholar_search.md",
+      "local_path": "skills/03-citation-management/references/google_scholar_search.md",
+      "expected_bytes": 17045,
+      "sha256": "494df9be29bebca6aa4d64ebc442e945b1aa934a4e58e47ae5422069ee3f86d4",
+      "source_url": "https://anonymous.4open.science/api/repo/skill_utility-D2C6/file/task/rq2_task_skills/top-5/citation-check/03-citation-management/references/google_scholar_search.md"
+    },
+    {
+      "remote_path": "task/rq2_task_skills/top-5/citation-check/03-citation-management/references/metadata_extraction.md",
+      "local_path": "skills/03-citation-management/references/metadata_extraction.md",
+      "expected_bytes": 19182,
+      "sha256": "aa8be4ac76c6e274ce5ef2f034c6578e0f263baf71f030a0f2eeb92fcd810b45",
+      "source_url": "https://anonymous.4open.science/api/repo/skill_utility-D2C6/file/task/rq2_task_skills/top-5/citation-check/03-citation-management/references/metadata_extraction.md"
+    },
+    {
+      "remote_path": "task/rq2_task_skills/top-5/citation-check/03-citation-management/references/pubmed_search.md",
+      "local_path": "skills/03-citation-management/references/pubmed_search.md",
+      "expected_bytes": 17735,
+      "sha256": "f25e7adf200fee05f83e3434e1a08b6ec25d1ee2563a19325b94e443ff7cde59",
+      "source_url": "https://anonymous.4open.science/api/repo/skill_utility-D2C6/file/task/rq2_task_skills/top-5/citation-check/03-citation-management/references/pubmed_search.md"
+    },
+    {
+      "remote_path": "task/rq2_task_skills/top-5/citation-check/03-citation-management/scripts/doi_to_bibtex.py",
+      "local_path": "skills/03-citation-management/scripts/doi_to_bibtex.py",
+      "expected_bytes": 6299,
+      "sha256": "45dbdbc365e63c65dc7e32945186122dd1cd7cb003ca5fbe103876952b4d9171",
+      "source_url": "https://anonymous.4open.science/api/repo/skill_utility-D2C6/file/task/rq2_task_skills/top-5/citation-check/03-citation-management/scripts/doi_to_bibtex.py"
+    },
+    {
+      "remote_path": "task/rq2_task_skills/top-5/citation-check/03-citation-management/scripts/extract_metadata.py",
+      "local_path": "skills/03-citation-management/scripts/extract_metadata.py",
+      "expected_bytes": 20794,
+      "sha256": "85bd98dca384591518e043d070330749cb66418d5c261918c1e5d8bc59fd620c",
+      "source_url": "https://anonymous.4open.science/api/repo/skill_utility-D2C6/file/task/rq2_task_skills/top-5/citation-check/03-citation-management/scripts/extract_metadata.py"
+    },
+    {
+      "remote_path": "task/rq2_task_skills/top-5/citation-check/03-citation-management/scripts/format_bibtex.py",
+      "local_path": "skills/03-citation-management/scripts/format_bibtex.py",
+      "expected_bytes": 11444,
+      "sha256": "98bf59c0a6d28596bc6663089c33111a21cb4f9b127785013e0c8117c6311b41",
+      "source_url": "https://anonymous.4open.science/api/repo/skill_utility-D2C6/file/task/rq2_task_skills/top-5/citation-check/03-citation-management/scripts/format_bibtex.py"
+    },
+    {
+      "remote_path": "task/rq2_task_skills/top-5/citation-check/03-citation-management/scripts/search_google_scholar.py",
+      "local_path": "skills/03-citation-management/scripts/search_google_scholar.py",
+      "expected_bytes": 8982,
+      "sha256": "4ba851118596e316c809c5a089542112aa48bfe4d105ec5841d7ba528316798b",
+      "source_url": "https://anonymous.4open.science/api/repo/skill_utility-D2C6/file/task/rq2_task_skills/top-5/citation-check/03-citation-management/scripts/search_google_scholar.py"
+    },
+    {
+      "remote_path": "task/rq2_task_skills/top-5/citation-check/03-citation-management/scripts/search_pubmed.py",
+      "local_path": "skills/03-citation-management/scripts/search_pubmed.py",
+      "expected_bytes": 12832,
+      "sha256": "5533733bc4edd0e203488a83c89c0200c4845f194e215fca0907220402eb6d97",
+      "source_url": "https://anonymous.4open.science/api/repo/skill_utility-D2C6/file/task/rq2_task_skills/top-5/citation-check/03-citation-management/scripts/search_pubmed.py"
+    },
+    {
+      "remote_path": "task/rq2_task_skills/top-5/citation-check/03-citation-management/scripts/validate_citations.py",
+      "local_path": "skills/03-citation-management/scripts/validate_citations.py",
+      "expected_bytes": 17482,
+      "sha256": "ed65df0fbc507517664287c8a27d40d48ca314835f91b1fac794914a8a5e4618",
+      "source_url": "https://anonymous.4open.science/api/repo/skill_utility-D2C6/file/task/rq2_task_skills/top-5/citation-check/03-citation-management/scripts/validate_citations.py"
+    },
+    {
+      "remote_path": "task/rq2_task_skills/top-5/citation-check/04-hfpclawer-citation-audit/SKILL.md",
+      "local_path": "skills/04-hfpclawer-citation-audit/SKILL.md",
+      "expected_bytes": 6722,
+      "sha256": "5483b5f605b0c96da02776ed0fa2d31c43d05d982e8f0f3270d02cf25568fdd0",
+      "source_url": "https://anonymous.4open.science/api/repo/skill_utility-D2C6/file/task/rq2_task_skills/top-5/citation-check/04-hfpclawer-citation-audit/SKILL.md"
+    },
+    {
+      "remote_path": "task/rq2_task_skills/top-5/citation-check/04-hfpclawer-citation-audit/skill-card.md",
+      "local_path": "skills/04-hfpclawer-citation-audit/skill-card.md",
+      "expected_bytes": 2476,
+      "sha256": "9499ab6d12811f69f71967489057755d9ab0cda41288a5a573676c3065767bf7",
+      "source_url": "https://anonymous.4open.science/api/repo/skill_utility-D2C6/file/task/rq2_task_skills/top-5/citation-check/04-hfpclawer-citation-audit/skill-card.md"
+    },
+    {
+      "remote_path": "task/rq2_task_skills/top-5/citation-check/05-nature-citation/SKILL.md",
+      "local_path": "skills/05-nature-citation/SKILL.md",
+      "expected_bytes": 5732,
+      "sha256": "32597f8abcdb6fb83cd53110ab7c43803bddf621084afa5cf63cf7db275f4c4a",
+      "source_url": "https://anonymous.4open.science/api/repo/skill_utility-D2C6/file/task/rq2_task_skills/top-5/citation-check/05-nature-citation/SKILL.md"
+    },
+    {
+      "remote_path": "task/rq2_task_skills/top-5/citation-check/05-nature-citation/skill-card.md",
+      "local_path": "skills/05-nature-citation/skill-card.md",
+      "expected_bytes": 2350,
+      "sha256": "ff9919dc68a3d45d4f98810aa7826ae66aa0c5de464c20e93ceafedbb10b92d1",
+      "source_url": "https://anonymous.4open.science/api/repo/skill_utility-D2C6/file/task/rq2_task_skills/top-5/citation-check/05-nature-citation/skill-card.md"
+    }
+  ]
+}

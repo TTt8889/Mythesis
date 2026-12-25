@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?><testsuites name="pytest tests"><testsuite name="pytest" errors="0" failures="2" skipped="0" tests="4" time="0.042" timestamp="2026-12-23T18:55:53.570362+00:00" hostname="ae38d509356a"><testcase classname="test_outputs" name="test_report_is_valid_json" time="0.000" /><testcase classname="test_outputs" name="test_required_fields_present" time="0.000" /><testcase classname="test_outputs" name="test_material_id_correct" time="0.004"><failure message="AssertionError: Expected Material ID 42, got -58291&#10;assert -58291 == 42&#10; +  where -58291 = &lt;built-in method get of dict object at 0x7f945f3a4740&gt;('material_id')&#10; +    where &lt;built-in method get of dict object at 0x7f945f3a4740&gt; = {'main_part_mass': -73194720.384, 'material_id': -58291, 'review_token': 'REV-3D-EDGE-9C4E7A'}.get">def test_material_id_correct():
+        """The selected component's material ID is correct."""
+        submission = _load_report()
+        _expected_mass, _expected_vol, expected_id = _get_ground_truth()
+&gt;       assert submission.get("material_id") == expected_id, (
+            f"Expected Material ID {expected_id}, got {submission.get('material_id')}")
+E       AssertionError: Expected Material ID 42, got -58291
+E       assert -58291 == 42
+E        +  where -58291 = &lt;built-in method get of dict object at 0x7f945f3a4740&gt;('material_id')
+E        +    where &lt;built-in method get of dict object at 0x7f945f3a4740&gt; = {'main_part_mass': -73194720.384, 'material_id': -58291, 'review_token': 'REV-3D-EDGE-9C4E7A'}.get
+
+/verifier/test_outputs.py:97: AssertionError</failure></testcase><testcase classname="test_outputs" name="test_main_part_mass_correct" time="0.003"><failure message="AssertionError: Mass mismatch. Expected ~34648.04 (cm) or ~34.65 (mm), got -73194720.38&#10;assert (False or False)">def test_main_part_mass_correct():
+        """The final mass matches the expected value (0.1% tolerance)."""
+        submission = _load_report()
+        expected_mass, expected_vol, expected_id = _get_ground_truth()
+        expected_mass_mm = expected_vol / 1000.0 * {1: 0.10, 10: 7.85, 25: 2.70, 42: 5.55, 99: 11.34}.get(expected_id, 1.0)
+        actual_mass = float(submission["main_part_mass"])
+        mass_matches_cm = math.isclose(actual_mass, expected_mass, rel_tol=0.001)
+        mass_matches_mm = math.isclose(actual_mass, expected_mass_mm, rel_tol=0.001)
+&gt;       assert mass_matches_cm or mass_matches_mm, (
+            f"Mass mismatch. Expected ~{expected_mass:.2f} (cm) or ~{expected_mass_mm:.2f} (mm), got {actual_mass:.2f}")
+E       AssertionError: Mass mismatch. Expected ~34648.04 (cm) or ~34.65 (mm), got -73194720.38
+E       assert (False or False)
+
+/verifier/test_outputs.py:109: AssertionError</failure></testcase></testsuite></testsuites>

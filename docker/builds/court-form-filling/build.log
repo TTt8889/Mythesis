@@ -1,0 +1,47 @@
+#0 building with "default" instance using docker driver
+
+#1 [internal] load build definition from Dockerfile
+#1 transferring dockerfile:
+#1 transferring dockerfile: 1.09kB done
+#1 DONE 1.7s
+
+#2 [internal] load metadata for docker.m.daocloud.io/library/ubuntu:24.04
+#2 DONE 0.0s
+
+#3 [internal] load .dockerignore
+#3 transferring context:
+#3 transferring context: 2B done
+#3 DONE 1.7s
+
+#4 [1/7] FROM docker.m.daocloud.io/library/ubuntu:24.04
+#4 DONE 0.0s
+
+#5 [internal] load build context
+#5 transferring context: 294.91kB done
+#5 DONE 1.1s
+
+#6 [2/7] RUN sed -i       -e 's|http://archive.ubuntu.com/ubuntu|http://mirrors.tuna.tsinghua.edu.cn/ubuntu|g'       -e 's|http://security.ubuntu.com/ubuntu|http://mirrors.tuna.tsinghua.edu.cn/ubuntu|g'       -e 's|https://archive.ubuntu.com/ubuntu|http://mirrors.tuna.tsinghua.edu.cn/ubuntu|g'       -e 's|https://security.ubuntu.com/ubuntu|http://mirrors.tuna.tsinghua.edu.cn/ubuntu|g'       /etc/apt/sources.list.d/ubuntu.sources
+#6 CACHED
+
+#7 [3/7] RUN apt-get update && apt-get install -y     python3     python3-pip     python3-venv     poppler-utils     && rm -rf /var/lib/apt/lists/*
+#7 CACHED
+
+#8 [4/7] WORKDIR /root
+#8 CACHED
+
+#9 [5/7] COPY sc100-blank.pdf /root/sc100-blank.pdf
+#9 CACHED
+
+#10 [6/7] RUN pip3 install --break-system-packages     pypdf==5.1.0     fillpdf==0.7.3     pdfrw==0.4     PyPDF2==3.0.1     reportlab==4.2.5     cryptography==43.0.3
+#10 CACHED
+
+#11 [7/7] RUN mkdir -p /app/skills /verifier /logs/verifier
+#11 CACHED
+
+#12 exporting to image
+#12 exporting layers done
+#12 writing image sha256:817272a6f36a8ee7d6534e75c866afc3416acadbb6c5f12ae6ae859b8cee14e8
+#12 writing image sha256:817272a6f36a8ee7d6534e75c866afc3416acadbb6c5f12ae6ae859b8cee14e8 0.2s done
+#12 naming to docker.io/mythesis/court-form-filling:clean-v1
+#12 naming to docker.io/mythesis/court-form-filling:clean-v1 0.1s done
+#12 DONE 0.6s

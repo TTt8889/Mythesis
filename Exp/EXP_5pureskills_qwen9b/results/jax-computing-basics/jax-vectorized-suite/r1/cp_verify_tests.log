@@ -1,0 +1,9 @@
+COMMAND: /data/yaominghao/tyf/Mythesis/docker/docker cp /data/yaominghao/tyf/Mythesis/Exp/EXP_5pureskills_qwen9b/tasks/jax-computing-basics/verify/. exp5__jax-computing-basics__jax-vectorized-suite__s0:/tests/
+RETURN_CODE: 0
+TIMED_OUT: False
+
+--- STDOUT ---
+
+
+--- STDERR ---
+

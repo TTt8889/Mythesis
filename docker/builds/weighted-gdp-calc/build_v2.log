@@ -1,0 +1,101 @@
+#0 building with "default" instance using docker driver
+
+#1 [internal] load build definition from Dockerfile.v2
+#1 transferring dockerfile:
+#1 transferring dockerfile: 423B done
+#1 DONE 7.2s
+
+#2 [internal] load metadata for docker.io/mythesis/weighted-gdp-calc:clean-v1
+#2 DONE 0.0s
+
+#3 [internal] load .dockerignore
+#3 transferring context:
+#3 transferring context: 2B done
+#3 DONE 1.2s
+
+#4 [1/3] FROM docker.io/mythesis/weighted-gdp-calc:clean-v1
+#4 DONE 5.0s
+
+#5 [2/3] RUN apt-get update && apt-get install -y --no-install-recommends rclone && rm -rf /var/lib/apt/lists/*
+#5 1.632 Get:1 http://mirrors.tuna.tsinghua.edu.cn/ubuntu noble InRelease [256 kB]
+#5 2.508 Get:2 http://mirrors.tuna.tsinghua.edu.cn/ubuntu noble-updates InRelease [126 kB]
+#5 2.536 Get:3 http://mirrors.tuna.tsinghua.edu.cn/ubuntu noble-backports InRelease [126 kB]
+#5 2.563 Get:4 http://mirrors.tuna.tsinghua.edu.cn/ubuntu noble-security InRelease [126 kB]
+#5 2.612 Get:5 http://mirrors.tuna.tsinghua.edu.cn/ubuntu noble/restricted amd64 Packages [117 kB]
+#5 2.659 Get:6 http://mirrors.tuna.tsinghua.edu.cn/ubuntu noble/main amd64 Packages [1808 kB]
+#5 3.639 Get:7 http://mirrors.tuna.tsinghua.edu.cn/ubuntu noble/universe amd64 Packages [19.3 MB]
+#5 20.75 Get:8 http://mirrors.tuna.tsinghua.edu.cn/ubuntu noble/multiverse amd64 Packages [331 kB]
+#5 20.86 Get:9 http://mirrors.tuna.tsinghua.edu.cn/ubuntu noble-updates/restricted amd64 Packages [2565 kB]
+#5 22.12 Get:10 http://mirrors.tuna.tsinghua.edu.cn/ubuntu noble-updates/main amd64 Packages [1915 kB]
+#5 22.98 Get:11 http://mirrors.tuna.tsinghua.edu.cn/ubuntu noble-updates/universe amd64 Packages [2234 kB]
+#5 23.92 Get:12 http://mirrors.tuna.tsinghua.edu.cn/ubuntu noble-updates/multiverse amd64 Packages [61.2 kB]
+#5 23.92 Get:13 http://mirrors.tuna.tsinghua.edu.cn/ubuntu noble-backports/main amd64 Packages [49.0 kB]
+#5 23.95 Get:14 http://mirrors.tuna.tsinghua.edu.cn/ubuntu noble-backports/universe amd64 Packages [36.3 kB]
+#5 23.96 Get:15 http://mirrors.tuna.tsinghua.edu.cn/ubuntu noble-backports/multiverse amd64 Packages [669 B]
+#5 23.96 Get:16 http://mirrors.tuna.tsinghua.edu.cn/ubuntu noble-security/main amd64 Packages [1616 kB]
+#5 24.53 Get:17 http://mirrors.tuna.tsinghua.edu.cn/ubuntu noble-security/multiverse amd64 Packages [68.4 kB]
+#5 24.54 Get:18 http://mirrors.tuna.tsinghua.edu.cn/ubuntu noble-security/restricted amd64 Packages [2442 kB]
+#5 25.21 Get:19 http://mirrors.tuna.tsinghua.edu.cn/ubuntu noble-security/universe amd64 Packages [1636 kB]
+#5 25.77 Fetched 34.8 MB in 24s (1439 kB/s)
+#5 25.77 Reading package lists...
+#5 26.80 Reading package lists...
+#5 27.75 Building dependency tree...
+#5 27.96 Reading state information...
+#5 28.23 The following NEW packages will be installed:
+#5 28.23   rclone
+#5 28.30 0 upgraded, 1 newly installed, 0 to remove and 6 not upgraded.
+#5 28.30 Need to get 16.5 MB of archives.
+#5 28.30 After this operation, 62.7 MB of additional disk space will be used.
+#5 28.30 Get:1 http://mirrors.tuna.tsinghua.edu.cn/ubuntu noble-updates/universe amd64 rclone amd64 1.60.1+dfsg-3ubuntu0.24.04.6 [16.5 MB]
+#5 35.70 debconf: delaying package configuration, since apt-utils is not installed
+#5 35.96 Fetched 16.5 MB in 7s (2361 kB/s)
+#5 36.29 Selecting previously unselected package rclone.
+#5 36.29 (Reading database ... (Reading database ... 5%(Reading database ... 10%(Reading database ... 15%(Reading database ... 20%(Reading database ... 25%(Reading database ... 30%(Reading database ... 35%(Reading database ... 40%(Reading database ... 45%(Reading database ... 50%(Reading database ... 55%(Reading database ... 60%(Reading database ... 65%(Reading database ... 70%(Reading database ... 75%(Reading database ... 80%(Reading database ... 85%(Reading database ... 90%(Reading database ... 95%(Reading database ... 100%(Reading database ... 56348 files and directories currently installed.)
+#5 36.32 Preparing to unpack .../rclone_1.60.1+dfsg-3ubuntu0.24.04.6_amd64.deb ...
+#5 36.45 Unpacking rclone (1.60.1+dfsg-3ubuntu0.24.04.6) ...
+#5 37.71 Setting up rclone (1.60.1+dfsg-3ubuntu0.24.04.6) ...
+#5 38.16 Processing triggers for man-db (2.12.0-4build2) ...
+#5 DONE 43.3s
+
+#6 [3/3] RUN python3 -m pip install --break-system-packages --no-cache-dir     pandas     pytest==8.4.1     pytest-json-ctrf==0.3.5
+#6 2.532 Looking in indexes: https://pypi.tuna.tsinghua.edu.cn/simple
+#6 4.876 Collecting pandas
+#6 4.905   Downloading https://pypi.tuna.tsinghua.edu.cn/packages/b3/23/bbcf4ce35c6d19c4b124a988bb7826ce524725468c714e2c25509809cecc/pandas-3.1.2-cp312-cp312-manylinux_2_24_x86_64.manylinux_2_28_x86_64.whl (12.0 MB)
+#6 10.14      ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 12.0/12.0 MB 2.2 MB/s eta 0:00:00
+#6 10.29 Collecting pytest==8.4.1
+#6 10.31   Downloading https://pypi.tuna.tsinghua.edu.cn/packages/29/16/c8a903f4c4dffe7a12843191437d7cd8e32751d5de349d45d3fe69544e87/pytest-8.4.1-py3-none-any.whl (365 kB)
+#6 10.41      ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 365.5/365.5 kB 3.7 MB/s eta 0:00:00
+#6 10.46 Collecting pytest-json-ctrf==0.3.5
+#6 10.48   Downloading https://pypi.tuna.tsinghua.edu.cn/packages/51/a8/d58637d10f70ae14a1ad18cb37f4aa32d5593510213d5f929892cb1c9c6d/pytest_json_ctrf-0.3.5-py3-none-any.whl (6.8 kB)
+#6 10.53 Collecting iniconfig>=1 (from pytest==8.4.1)
+#6 10.55   Downloading https://pypi.tuna.tsinghua.edu.cn/packages/56/43/4ca9e49d27a1fcf6bece6f6aec0ea46bb9112489b93d4b688fb415457bdb/iniconfig-2.3.1-py3-none-any.whl (7.6 kB)
+#6 10.61 Collecting packaging>=20 (from pytest==8.4.1)
+#6 10.63   Downloading https://pypi.tuna.tsinghua.edu.cn/packages/ba/7b/5504f91c9c2733f693d7759e50ede5d27119d4da7e5836c46d3b5ff81d56/packaging-26.4-py3-none-any.whl (140 kB)
+#6 10.75      ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 140.0/140.0 kB 1.1 MB/s eta 0:00:00
+#6 11.54 Collecting pluggy<2,>=1.5 (from pytest==8.4.1)
+#6 11.57   Downloading https://pypi.tuna.tsinghua.edu.cn/packages/40/9e/2b38731e0fc536806f16490e1a12d7f0dc2a1235aa8cc07bcc75416a7daa/pluggy-1.7.0-py3-none-any.whl (27 kB)
+#6 11.78 Collecting pygments>=2.7.2 (from pytest==8.4.1)
+#6 11.83   Downloading https://pypi.tuna.tsinghua.edu.cn/packages/71/46/17f022dd3e953bf20a04a028a21ec746d942f8d2af30fa0f124fa0e6a684/pygments-2.21.0-py3-none-any.whl (1.3 MB)
+#6 13.76      ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 1.3/1.3 MB 645.7 kB/s eta 0:00:00
+#6 14.56 Collecting numpy>=2.0.2 (from pandas)
+#6 14.59   Downloading https://pypi.tuna.tsinghua.edu.cn/packages/99/61/522b973ba38987b22a4a71beaed2ea6ac9fd4f687baaa2bc9a45100625e0/numpy-2.5.5-cp312-cp312-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl (15.7 MB)
+#6 20.16      ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 15.7/15.7 MB 2.7 MB/s eta 0:00:00
+#6 20.29 Collecting python-dateutil>=2.9.0 (from pandas)
+#6 20.31   Downloading https://pypi.tuna.tsinghua.edu.cn/packages/2f/a9/52b89563d154433d79b51ed1eb4842bf7334cb2696891a7fe135618853d7/python_dateutil-4.0.0-py3-none-any.whl (92 kB)
+#6 20.34      ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 92.9/92.9 kB 3.1 MB/s eta 0:00:00
+#6 20.41 Collecting tzdata (from python-dateutil>=2.9.0->pandas)
+#6 20.43   Downloading https://pypi.tuna.tsinghua.edu.cn/packages/0a/66/9a06c2227fedfd4919f0eaaa8b94377d9730882a7e4f95823c9a331ab5e1/tzdata-2026.6-py2.py3-none-any.whl (348 kB)
+#6 20.96      ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 348.2/348.2 kB 644.6 kB/s eta 0:00:00
+#6 21.12 Installing collected packages: tzdata, pygments, pluggy, packaging, numpy, iniconfig, python-dateutil, pytest, pytest-json-ctrf, pandas
+#6 33.15 Successfully installed iniconfig-2.3.1 numpy-2.5.5 packaging-26.4 pandas-3.1.2 pluggy-1.7.0 pygments-2.21.0 pytest-8.4.1 pytest-json-ctrf-0.3.5 python-dateutil-4.0.0 tzdata-2026.6
+#6 33.15 WARNING: Running pip as the 'root' user can result in broken permissions and conflicting behaviour with the system package manager. It is recommended to use a virtual environment instead: https://pip.pypa.io/warnings/venv
+#6 DONE 38.4s
+
+#7 exporting to image
+#7 exporting layers
+#7 exporting layers 2.5s done
+#7 writing image sha256:98e5b8c5223312fc7c5f20a539b035208689d2f7f5bba4c752a83c7b053f26ac
+#7 writing image sha256:98e5b8c5223312fc7c5f20a539b035208689d2f7f5bba4c752a83c7b053f26ac 0.3s done
+#7 naming to docker.io/mythesis/weighted-gdp-calc:clean-v2
+#7 naming to docker.io/mythesis/weighted-gdp-calc:clean-v2 0.2s done
+#7 DONE 3.8s

@@ -1,0 +1,10 @@
+COMMAND: /data/yaominghao/tyf/Mythesis/docker/docker create --name exp5__offer-letter-generator__offer-ooxml-zip-rewriter__s0 -e VLLM_API_KEY=local -e OPENCODE_CONFIG=/opt/opencode/opencode.json -v /data/yaominghao/tyf/Mythesis/Exp/EXP_5pureskills_qwen9b/configs/opencode_seed0.json:/opt/opencode/opencode.json:ro -v /data/yaominghao/tyf/Mythesis/Exp/EXP_5pureskills_qwen9b/results/offer-letter-generator/offer-ooxml-zip-rewriter/r1:/logs/verifier -v /data/yaominghao/tyf/Mythesis/Exp/EXP_5pureskills_qwen9b/tasks/offer-letter-generator/environment/skills/offer-ooxml-zip-rewriter:/app/skills/offer-ooxml-zip-rewriter:ro mythesis/sb7-offer-letter-generator:opencode-v1 sleep infinity
+RETURN_CODE: 0
+TIMED_OUT: False
+
+--- STDOUT ---
+2f300f5d24b1b9d2e6cc6d87920d5abad558bb1cd8c9276f7d33f66264359d25
+
+
+--- STDERR ---
+

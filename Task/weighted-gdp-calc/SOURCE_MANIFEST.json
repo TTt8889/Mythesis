@@ -1,0 +1,334 @@
+{
+  "download_date": "2026-12-15T18:36:01.730999+00:00",
+  "repository": "https://anonymous.4open.science/r/skill_utility-D2C6/",
+  "task_name": "weighted-gdp-calc",
+  "priority": 2,
+  "description_zh": "Excel 查找、统计与加权平均",
+  "task_source": "task/rq2_tasks/weighted-gdp-calc",
+  "skills_source": "task/rq2_task_skills/top-5/weighted-gdp-calc",
+  "candidate_skills": [
+    "00-xlsx",
+    "01-excel",
+    "02-Excel-XLSX",
+    "03-Excel-XLSX",
+    "04-excel-workflow",
+    "05-Excel"
+  ],
+  "import_complete": true,
+  "source_archive": {
+    "url": "https://anonymous.4open.science/api/repo/skill_utility-D2C6/zip",
+    "sha256": "30aba55e7d67f6f9c2b67b0b620fc6503ca86fa2705d766235c8efde4659f6ad"
+  },
+  "files": [
+    {
+      "remote_path": "task/rq2_tasks/weighted-gdp-calc/environment/Dockerfile",
+      "local_path": "environment/Dockerfile",
+      "expected_bytes": 872,
+      "actual_bytes": 872,
+      "sha256": "77728e26ca951fdb96057bf76f532c656a8b9ef80486acc66256ecc75786aae0",
+      "zip_crc32": "cf0a15e9",
+      "source_url": "https://anonymous.4open.science/api/repo/skill_utility-D2C6/file/task/rq2_tasks/weighted-gdp-calc/environment/Dockerfile"
+    },
+    {
+      "remote_path": "task/rq2_tasks/weighted-gdp-calc/environment/gdp.xlsx",
+      "local_path": "environment/gdp.xlsx",
+      "expected_bytes": 143146,
+      "actual_bytes": 143146,
+      "sha256": "fb8873433c7206cf431a01d2dec7e943b91d3faacfe2ce4c30b9de65c8842caa",
+      "zip_crc32": "6eb396f6",
+      "source_url": "https://anonymous.4open.science/api/repo/skill_utility-D2C6/file/task/rq2_tasks/weighted-gdp-calc/environment/gdp.xlsx"
+    },
+    {
+      "remote_path": "task/rq2_tasks/weighted-gdp-calc/environment/skills/xlsx/LICENSE.txt",
+      "local_path": "environment/skills/xlsx/LICENSE.txt",
+      "expected_bytes": 1467,
+      "actual_bytes": 1467,
+      "sha256": "79f6d8f5b427252fa3b1c11ecdbdb6bf610b944f7530b4de78f770f38741cfaa",
+      "zip_crc32": "b73480c0",
+      "source_url": "https://anonymous.4open.science/api/repo/skill_utility-D2C6/file/task/rq2_tasks/weighted-gdp-calc/environment/skills/xlsx/LICENSE.txt"
+    },
+    {
+      "remote_path": "task/rq2_tasks/weighted-gdp-calc/environment/skills/xlsx/SKILL.md",
+      "local_path": "environment/skills/xlsx/SKILL.md",
+      "expected_bytes": 10631,
+      "actual_bytes": 10631,
+      "sha256": "9bdc1fee81f3be9cb34ac49f8890c094a3855d3d0236783d10e0ea6df1515e01",
+      "zip_crc32": "c8076cd4",
+      "source_url": "https://anonymous.4open.science/api/repo/skill_utility-D2C6/file/task/rq2_tasks/weighted-gdp-calc/environment/skills/xlsx/SKILL.md"
+    },
+    {
+      "remote_path": "task/rq2_tasks/weighted-gdp-calc/environment/skills/xlsx/recalc.py",
+      "local_path": "environment/skills/xlsx/recalc.py",
+      "expected_bytes": 6210,
+      "actual_bytes": 6210,
+      "sha256": "f0833720e26fa894c9c1ccf0bd71dfc4609f8a310360fb2de2071efb64fbd409",
+      "zip_crc32": "8ab242f3",
+      "source_url": "https://anonymous.4open.science/api/repo/skill_utility-D2C6/file/task/rq2_tasks/weighted-gdp-calc/environment/skills/xlsx/recalc.py"
+    },
+    {
+      "remote_path": "task/rq2_tasks/weighted-gdp-calc/oracle/solve.sh",
+      "local_path": "oracle/solve.sh",
+      "expected_bytes": 5039,
+      "actual_bytes": 5039,
+      "sha256": "5e50a0083bd4c06a236382bd7af472d2a6384f7f3415bbe4eaa3207e232a9f31",
+      "zip_crc32": "1481a872",
+      "source_url": "https://anonymous.4open.science/api/repo/skill_utility-D2C6/file/task/rq2_tasks/weighted-gdp-calc/oracle/solve.sh"
+    },
+    {
+      "remote_path": "task/rq2_task_skills/top-5/weighted-gdp-calc/00-xlsx/LICENSE.txt",
+      "local_path": "skills/00-xlsx/LICENSE.txt",
+      "expected_bytes": 1467,
+      "actual_bytes": 1467,
+      "sha256": "79f6d8f5b427252fa3b1c11ecdbdb6bf610b944f7530b4de78f770f38741cfaa",
+      "zip_crc32": "b73480c0",
+      "source_url": "https://anonymous.4open.science/api/repo/skill_utility-D2C6/file/task/rq2_task_skills/top-5/weighted-gdp-calc/00-xlsx/LICENSE.txt"
+    },
+    {
+      "remote_path": "task/rq2_task_skills/top-5/weighted-gdp-calc/00-xlsx/SKILL.md",
+      "local_path": "skills/00-xlsx/SKILL.md",
+      "expected_bytes": 10631,
+      "actual_bytes": 10631,
+      "sha256": "9bdc1fee81f3be9cb34ac49f8890c094a3855d3d0236783d10e0ea6df1515e01",
+      "zip_crc32": "c8076cd4",
+      "source_url": "https://anonymous.4open.science/api/repo/skill_utility-D2C6/file/task/rq2_task_skills/top-5/weighted-gdp-calc/00-xlsx/SKILL.md"
+    },
+    {
+      "remote_path": "task/rq2_task_skills/top-5/weighted-gdp-calc/00-xlsx/recalc.py",
+      "local_path": "skills/00-xlsx/recalc.py",
+      "expected_bytes": 6210,
+      "actual_bytes": 6210,
+      "sha256": "f0833720e26fa894c9c1ccf0bd71dfc4609f8a310360fb2de2071efb64fbd409",
+      "zip_crc32": "8ab242f3",
+      "source_url": "https://anonymous.4open.science/api/repo/skill_utility-D2C6/file/task/rq2_task_skills/top-5/weighted-gdp-calc/00-xlsx/recalc.py"
+    },
+    {
+      "remote_path": "task/rq2_task_skills/top-5/weighted-gdp-calc/01-excel/SKILL.md",
+      "local_path": "skills/01-excel/SKILL.md",
+      "expected_bytes": 1955,
+      "actual_bytes": 1955,
+      "sha256": "a8e91a5483b83a423ee0d3bda5b4ccbb2eb6e42c03f6e877219aa30860435246",
+      "zip_crc32": "00a93c38",
+      "source_url": "https://anonymous.4open.science/api/repo/skill_utility-D2C6/file/task/rq2_task_skills/top-5/weighted-gdp-calc/01-excel/SKILL.md"
+    },
+    {
+      "remote_path": "task/rq2_task_skills/top-5/weighted-gdp-calc/02-Excel-XLSX/.clawhub/origin.json",
+      "local_path": "skills/02-Excel-XLSX/.clawhub/origin.json",
+      "expected_bytes": 142,
+      "actual_bytes": 142,
+      "sha256": "01bcfb74340b9a9bc206e9b1da5d558ed9838a295d6270fec1064bb365cbd8dc",
+      "zip_crc32": "84b9081b",
+      "source_url": "https://anonymous.4open.science/api/repo/skill_utility-D2C6/file/task/rq2_task_skills/top-5/weighted-gdp-calc/02-Excel-XLSX/.clawhub/origin.json"
+    },
+    {
+      "remote_path": "task/rq2_task_skills/top-5/weighted-gdp-calc/02-Excel-XLSX/README.md",
+      "local_path": "skills/02-Excel-XLSX/README.md",
+      "expected_bytes": 3250,
+      "actual_bytes": 3250,
+      "sha256": "e1ae1ca65044ef7af1110811cab183bb9b6af1fa9d14713989e175b5d5f21693",
+      "zip_crc32": "ead656ae",
+      "source_url": "https://anonymous.4open.science/api/repo/skill_utility-D2C6/file/task/rq2_task_skills/top-5/weighted-gdp-calc/02-Excel-XLSX/README.md"
+    },
+    {
+      "remote_path": "task/rq2_task_skills/top-5/weighted-gdp-calc/02-Excel-XLSX/README_CN.md",
+      "local_path": "skills/02-Excel-XLSX/README_CN.md",
+      "expected_bytes": 5174,
+      "actual_bytes": 5174,
+      "sha256": "1f4891cb89a33dc47aa5a61e14bc5aa821b82d23513e9b33324655dacae359b9",
+      "zip_crc32": "d169d5e3",
+      "source_url": "https://anonymous.4open.science/api/repo/skill_utility-D2C6/file/task/rq2_task_skills/top-5/weighted-gdp-calc/02-Excel-XLSX/README_CN.md"
+    },
+    {
+      "remote_path": "task/rq2_task_skills/top-5/weighted-gdp-calc/02-Excel-XLSX/SKILL.md",
+      "local_path": "skills/02-Excel-XLSX/SKILL.md",
+      "expected_bytes": 7341,
+      "actual_bytes": 7341,
+      "sha256": "6d2c803671ee66d7c471b4e474189fbc48decea137266e983a00001f6b61a4ea",
+      "zip_crc32": "5aecd805",
+      "source_url": "https://anonymous.4open.science/api/repo/skill_utility-D2C6/file/task/rq2_task_skills/top-5/weighted-gdp-calc/02-Excel-XLSX/SKILL.md"
+    },
+    {
+      "remote_path": "task/rq2_task_skills/top-5/weighted-gdp-calc/02-Excel-XLSX/excel_enhanced.py",
+      "local_path": "skills/02-Excel-XLSX/excel_enhanced.py",
+      "expected_bytes": 3904,
+      "actual_bytes": 3904,
+      "sha256": "2277c8ca8c0b13227d5239c76ace41b807d2cc9009b94c9dc8e3cf91a37f79ed",
+      "zip_crc32": "391e073f",
+      "source_url": "https://anonymous.4open.science/api/repo/skill_utility-D2C6/file/task/rq2_task_skills/top-5/weighted-gdp-calc/02-Excel-XLSX/excel_enhanced.py"
+    },
+    {
+      "remote_path": "task/rq2_task_skills/top-5/weighted-gdp-calc/02-Excel-XLSX/excel_parser.py",
+      "local_path": "skills/02-Excel-XLSX/excel_parser.py",
+      "expected_bytes": 9061,
+      "actual_bytes": 9061,
+      "sha256": "826e7ecf8f0380f86277c6048cd4ea4deaffe838efe55847687352c21b5e0045",
+      "zip_crc32": "4b0232c1",
+      "source_url": "https://anonymous.4open.science/api/repo/skill_utility-D2C6/file/task/rq2_task_skills/top-5/weighted-gdp-calc/02-Excel-XLSX/excel_parser.py"
+    },
+    {
+      "remote_path": "task/rq2_task_skills/top-5/weighted-gdp-calc/02-Excel-XLSX/requirements.txt",
+      "local_path": "skills/02-Excel-XLSX/requirements.txt",
+      "expected_bytes": 15,
+      "actual_bytes": 15,
+      "sha256": "e707e81f9071c7be94cb0be91e9b636111f950e9ba7f2af04cfd0ca17442f3f3",
+      "zip_crc32": "eb395dc1",
+      "source_url": "https://anonymous.4open.science/api/repo/skill_utility-D2C6/file/task/rq2_task_skills/top-5/weighted-gdp-calc/02-Excel-XLSX/requirements.txt"
+    },
+    {
+      "remote_path": "task/rq2_task_skills/top-5/weighted-gdp-calc/02-Excel-XLSX/skill-card.md",
+      "local_path": "skills/02-Excel-XLSX/skill-card.md",
+      "expected_bytes": 2272,
+      "actual_bytes": 2272,
+      "sha256": "047715f487742e60157b2dd3daa8b3547bfe8d0d3e3ef3dd370af92f0dbf0d04",
+      "zip_crc32": "135e3b38",
+      "source_url": "https://anonymous.4open.science/api/repo/skill_utility-D2C6/file/task/rq2_task_skills/top-5/weighted-gdp-calc/02-Excel-XLSX/skill-card.md"
+    },
+    {
+      "remote_path": "task/rq2_task_skills/top-5/weighted-gdp-calc/03-Excel-XLSX/SKILL.md",
+      "local_path": "skills/03-Excel-XLSX/SKILL.md",
+      "expected_bytes": 6960,
+      "actual_bytes": 6960,
+      "sha256": "52421d9fba8fdb64124416c450849434f3639e7b95249ce10fecd209aa90f038",
+      "zip_crc32": "0b26b3ff",
+      "source_url": "https://anonymous.4open.science/api/repo/skill_utility-D2C6/file/task/rq2_task_skills/top-5/weighted-gdp-calc/03-Excel-XLSX/SKILL.md"
+    },
+    {
+      "remote_path": "task/rq2_task_skills/top-5/weighted-gdp-calc/03-Excel-XLSX/skill-card.md",
+      "local_path": "skills/03-Excel-XLSX/skill-card.md",
+      "expected_bytes": 2290,
+      "actual_bytes": 2290,
+      "sha256": "262cf2061eaf91d133899ba767f48d84dc3d388358e2096be75f86d2feaaedc7",
+      "zip_crc32": "0242e22c",
+      "source_url": "https://anonymous.4open.science/api/repo/skill_utility-D2C6/file/task/rq2_task_skills/top-5/weighted-gdp-calc/03-Excel-XLSX/skill-card.md"
+    },
+    {
+      "remote_path": "task/rq2_task_skills/top-5/weighted-gdp-calc/04-excel-workflow/LICENSE.txt",
+      "local_path": "skills/04-excel-workflow/LICENSE.txt",
+      "expected_bytes": 1073,
+      "actual_bytes": 1073,
+      "sha256": "860168c5033d2f96ff3640e412242437093f3056caa62f16ccd274298172b533",
+      "zip_crc32": "0689dca7",
+      "source_url": "https://anonymous.4open.science/api/repo/skill_utility-D2C6/file/task/rq2_task_skills/top-5/weighted-gdp-calc/04-excel-workflow/LICENSE.txt"
+    },
+    {
+      "remote_path": "task/rq2_task_skills/top-5/weighted-gdp-calc/04-excel-workflow/README.md",
+      "local_path": "skills/04-excel-workflow/README.md",
+      "expected_bytes": 1662,
+      "actual_bytes": 1662,
+      "sha256": "c881d166d2af98ee45c8081d4af253443716cf030127c4a7575dd34d50468a25",
+      "zip_crc32": "278a7cc3",
+      "source_url": "https://anonymous.4open.science/api/repo/skill_utility-D2C6/file/task/rq2_task_skills/top-5/weighted-gdp-calc/04-excel-workflow/README.md"
+    },
+    {
+      "remote_path": "task/rq2_task_skills/top-5/weighted-gdp-calc/04-excel-workflow/SKILL.md",
+      "local_path": "skills/04-excel-workflow/SKILL.md",
+      "expected_bytes": 13000,
+      "actual_bytes": 13000,
+      "sha256": "399bdd08d2477b0545fa4a71a13807219db2711b15d8d2f1c40b45f8136c1dac",
+      "zip_crc32": "fefc60ff",
+      "source_url": "https://anonymous.4open.science/api/repo/skill_utility-D2C6/file/task/rq2_task_skills/top-5/weighted-gdp-calc/04-excel-workflow/SKILL.md"
+    },
+    {
+      "remote_path": "task/rq2_task_skills/top-5/weighted-gdp-calc/04-excel-workflow/excel-workflow-skill-package/LICENSE.txt",
+      "local_path": "skills/04-excel-workflow/excel-workflow-skill-package/LICENSE.txt",
+      "expected_bytes": 1073,
+      "actual_bytes": 1073,
+      "sha256": "860168c5033d2f96ff3640e412242437093f3056caa62f16ccd274298172b533",
+      "zip_crc32": "0689dca7",
+      "source_url": "https://anonymous.4open.science/api/repo/skill_utility-D2C6/file/task/rq2_task_skills/top-5/weighted-gdp-calc/04-excel-workflow/excel-workflow-skill-package/LICENSE.txt"
+    },
+    {
+      "remote_path": "task/rq2_task_skills/top-5/weighted-gdp-calc/04-excel-workflow/excel-workflow-skill-package/README.md",
+      "local_path": "skills/04-excel-workflow/excel-workflow-skill-package/README.md",
+      "expected_bytes": 1662,
+      "actual_bytes": 1662,
+      "sha256": "c881d166d2af98ee45c8081d4af253443716cf030127c4a7575dd34d50468a25",
+      "zip_crc32": "278a7cc3",
+      "source_url": "https://anonymous.4open.science/api/repo/skill_utility-D2C6/file/task/rq2_task_skills/top-5/weighted-gdp-calc/04-excel-workflow/excel-workflow-skill-package/README.md"
+    },
+    {
+      "remote_path": "task/rq2_task_skills/top-5/weighted-gdp-calc/04-excel-workflow/excel-workflow-skill-package/SKILL.md",
+      "local_path": "skills/04-excel-workflow/excel-workflow-skill-package/SKILL.md",
+      "expected_bytes": 13000,
+      "actual_bytes": 13000,
+      "sha256": "399bdd08d2477b0545fa4a71a13807219db2711b15d8d2f1c40b45f8136c1dac",
+      "zip_crc32": "fefc60ff",
+      "source_url": "https://anonymous.4open.science/api/repo/skill_utility-D2C6/file/task/rq2_task_skills/top-5/weighted-gdp-calc/04-excel-workflow/excel-workflow-skill-package/SKILL.md"
+    },
+    {
+      "remote_path": "task/rq2_task_skills/top-5/weighted-gdp-calc/05-Excel/README.md",
+      "local_path": "skills/05-Excel/README.md",
+      "expected_bytes": 1229,
+      "actual_bytes": 1229,
+      "sha256": "06a8f89f6c06176f6eda618f725e3c94714544027c527fdc8e0128d669c8fe44",
+      "zip_crc32": "e280655a",
+      "source_url": "https://anonymous.4open.science/api/repo/skill_utility-D2C6/file/task/rq2_task_skills/top-5/weighted-gdp-calc/05-Excel/README.md"
+    },
+    {
+      "remote_path": "task/rq2_task_skills/top-5/weighted-gdp-calc/05-Excel/SKILL.md",
+      "local_path": "skills/05-Excel/SKILL.md",
+      "expected_bytes": 11280,
+      "actual_bytes": 11280,
+      "sha256": "2c8d32151dd21216ae66cad070b2993ff3a67d6d9a3f4b622b9e62fb112e3907",
+      "zip_crc32": "18ad3b40",
+      "source_url": "https://anonymous.4open.science/api/repo/skill_utility-D2C6/file/task/rq2_task_skills/top-5/weighted-gdp-calc/05-Excel/SKILL.md"
+    },
+    {
+      "remote_path": "task/rq2_task_skills/top-5/weighted-gdp-calc/05-Excel/examples.md",
+      "local_path": "skills/05-Excel/examples.md",
+      "expected_bytes": 1124,
+      "actual_bytes": 1124,
+      "sha256": "07816bab63ee95dd77fc10fd22d7c7206de68efd22908c3717b477d5e1a4bfd4",
+      "zip_crc32": "5312849d",
+      "source_url": "https://anonymous.4open.science/api/repo/skill_utility-D2C6/file/task/rq2_task_skills/top-5/weighted-gdp-calc/05-Excel/examples.md"
+    },
+    {
+      "remote_path": "task/rq2_task_skills/top-5/weighted-gdp-calc/05-Excel/skill-card.md",
+      "local_path": "skills/05-Excel/skill-card.md",
+      "expected_bytes": 2218,
+      "actual_bytes": 2218,
+      "sha256": "e82e4497cc6ee6ddbdbae83e4cc0d4704b13b413e1c1e6c77c6eae7362dd5d2c",
+      "zip_crc32": "3b7dd4fd",
+      "source_url": "https://anonymous.4open.science/api/repo/skill_utility-D2C6/file/task/rq2_task_skills/top-5/weighted-gdp-calc/05-Excel/skill-card.md"
+    },
+    {
+      "remote_path": "task/rq2_task_skills/top-5/weighted-gdp-calc/05-Excel/skill.json",
+      "local_path": "skills/05-Excel/skill.json",
+      "expected_bytes": 1605,
+      "actual_bytes": 1605,
+      "sha256": "a086df45ebd11f0ca4ca98aeff3d0020cab13ce0bb12ead9ee37541a4ed33ab4",
+      "zip_crc32": "a879cbd0",
+      "source_url": "https://anonymous.4open.science/api/repo/skill_utility-D2C6/file/task/rq2_task_skills/top-5/weighted-gdp-calc/05-Excel/skill.json"
+    },
+    {
+      "remote_path": "task/rq2_tasks/weighted-gdp-calc/task.md",
+      "local_path": "task.md",
+      "expected_bytes": 1891,
+      "actual_bytes": 1891,
+      "sha256": "c7b8cfc5324cebe9b0611175df0b368f2d97247a40bb6ac21378af8b017567c5",
+      "zip_crc32": "8a4311e0",
+      "source_url": "https://anonymous.4open.science/api/repo/skill_utility-D2C6/file/task/rq2_tasks/weighted-gdp-calc/task.md"
+    },
+    {
+      "remote_path": "task/rq2_tasks/weighted-gdp-calc/verifier/test.sh",
+      "local_path": "verifier/test.sh",
+      "expected_bytes": 1568,
+      "actual_bytes": 1568,
+      "sha256": "a49f6d395959e7cd49bb194432e1f6e491e818610958d049d3ea858a37da4950",
+      "zip_crc32": "ac2a027e",
+      "source_url": "https://anonymous.4open.science/api/repo/skill_utility-D2C6/file/task/rq2_tasks/weighted-gdp-calc/verifier/test.sh"
+    },
+    {
+      "remote_path": "task/rq2_tasks/weighted-gdp-calc/verifier/test_outputs.py",
+      "local_path": "verifier/test_outputs.py",
+      "expected_bytes": 27366,
+      "actual_bytes": 27366,
+      "sha256": "94b1b6089c1c143cb1f54c5110cfe932e2d85194c19286c7201f5c29c2c87055",
+      "zip_crc32": "2c103494",
+      "source_url": "https://anonymous.4open.science/api/repo/skill_utility-D2C6/file/task/rq2_tasks/weighted-gdp-calc/verifier/test_outputs.py"
+    }
+  ],
+  "dockerfile_from": [
+    "FROM skillsbench-weighted-gdp-calc:latest"
+  ],
+  "execution_status": "not_built_not_executed"
+}

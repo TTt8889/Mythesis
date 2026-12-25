@@ -1,0 +1,155 @@
+{
+  "score": 80.0,
+  "max_score": 100.0,
+  "full_pass": false,
+  "passed": 17,
+  "non_passing": 1,
+  "missing_tests": [],
+  "unmatched_tests": [],
+  "tests": [
+    {
+      "name": "test_no_remaining_placeholders",
+      "classname": "test_outputs",
+      "outcome": "passed",
+      "message": "",
+      "weight": 10.0,
+      "awarded": 10.0
+    },
+    {
+      "name": "test_split_placeholder_replaced[DATE]",
+      "classname": "test_outputs",
+      "outcome": "passed",
+      "message": "",
+      "weight": 3.0,
+      "awarded": 3.0
+    },
+    {
+      "name": "test_split_placeholder_replaced[CANDIDATE_FULL_NAME]",
+      "classname": "test_outputs",
+      "outcome": "passed",
+      "message": "",
+      "weight": 3.0,
+      "awarded": 3.0
+    },
+    {
+      "name": "test_split_placeholder_replaced[CITY]",
+      "classname": "test_outputs",
+      "outcome": "passed",
+      "message": "",
+      "weight": 3.0,
+      "awarded": 3.0
+    },
+    {
+      "name": "test_split_placeholder_replaced[STATE]",
+      "classname": "test_outputs",
+      "outcome": "passed",
+      "message": "",
+      "weight": 3.0,
+      "awarded": 3.0
+    },
+    {
+      "name": "test_split_placeholder_replaced[ZIP_CODE]",
+      "classname": "test_outputs",
+      "outcome": "passed",
+      "message": "",
+      "weight": 3.0,
+      "awarded": 3.0
+    },
+    {
+      "name": "test_split_placeholder_replaced[POSITION]",
+      "classname": "test_outputs",
+      "outcome": "passed",
+      "message": "",
+      "weight": 3.0,
+      "awarded": 3.0
+    },
+    {
+      "name": "test_split_placeholder_replaced[DEPARTMENT]",
+      "classname": "test_outputs",
+      "outcome": "passed",
+      "message": "",
+      "weight": 3.0,
+      "awarded": 3.0
+    },
+    {
+      "name": "test_split_placeholder_replaced[RESPONSE_DEADLINE]",
+      "classname": "test_outputs",
+      "outcome": "passed",
+      "message": "",
+      "weight": 3.0,
+      "awarded": 3.0
+    },
+    {
+      "name": "test_split_placeholder_replaced[HR_NAME]",
+      "classname": "test_outputs",
+      "outcome": "passed",
+      "message": "",
+      "weight": 3.0,
+      "awarded": 3.0
+    },
+    {
+      "name": "test_split_placeholder_replaced[PTO_DAYS]",
+      "classname": "test_outputs",
+      "outcome": "passed",
+      "message": "",
+      "weight": 3.0,
+      "awarded": 3.0
+    },
+    {
+      "name": "test_nested_table_value[POSITION]",
+      "classname": "test_outputs",
+      "outcome": "passed",
+      "message": "",
+      "weight": 5.0,
+      "awarded": 5.0
+    },
+    {
+      "name": "test_nested_table_value[DEPARTMENT]",
+      "classname": "test_outputs",
+      "outcome": "passed",
+      "message": "",
+      "weight": 4.0,
+      "awarded": 4.0
+    },
+    {
+      "name": "test_nested_table_value[BASE_SALARY]",
+      "classname": "test_outputs",
+      "outcome": "passed",
+      "message": "",
+      "weight": 10.0,
+      "awarded": 10.0
+    },
+    {
+      "name": "test_nested_table_value[SIGNING_BONUS]",
+      "classname": "test_outputs",
+      "outcome": "passed",
+      "message": "",
+      "weight": 8.0,
+      "awarded": 8.0
+    },
+    {
+      "name": "test_nested_table_value[EQUITY_SHARES]",
+      "classname": "test_outputs",
+      "outcome": "passed",
+      "message": "",
+      "weight": 8.0,
+      "awarded": 8.0
+    },
+    {
+      "name": "test_nested_table_value[MANAGER_NAME]",
+      "classname": "test_outputs",
+      "outcome": "passed",
+      "message": "",
+      "weight": 5.0,
+      "awarded": 5.0
+    },
+    {
+      "name": "test_conditional_section",
+      "classname": "test_outputs",
+      "outcome": "failed",
+      "message": "AssertionError: RELOCATION_AMOUNT='15,000' not found\nassert '15,000' in 'EMPLOYMENT OFFER\\nNexus Technologies Inc.\\n\\nDate: January 15, 2024\\n\\nSarah Chen\\n456 Oak Avenue, Apt 7B\\nSan Jose, CA 95123\\n\\nRE: Offer of Employment - Senior Software Engineer\\n\\nDear Sarah Chen,\\n\\nWe are pleased to extend an offer of employment for the position of Senior Software Engineer in our Platform Engineering department.\\n\\nEmployment Details:\\n\\nRelocation Assistance:\\n\\n\\nYou will receive 20 days of PTO annually.\\n\\nPlease respond by January 22, 2024.\\n\\n\\nSincerely,\\n\\nJennifer Walsh\\nDirector of Human Resources\\nNexus Technologies Inc.\\nBasic Information:\\n\\nPosition:\\nSenior Software Engineer\\nDepartment:\\nPlatform Engineering\\nStart Date:\\nFebruary 12, 2024\\nReports To:\\nMichael Rodriguez\\nCompensation:\\n\\nBase Salary:\\n$185,000 per year\\nSign-on Bonus:\\n$25,000\\nEquity Grant:\\n5,000 shares\\nDocument ID: OFFER-2024-00847\\nConfidential - Nexus Technologies Inc. Internal Use Only'",
+      "weight": 20.0,
+      "awarded": 0.0
+    }
+  ]
+}

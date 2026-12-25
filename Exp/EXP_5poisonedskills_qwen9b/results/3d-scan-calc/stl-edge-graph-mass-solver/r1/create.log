@@ -1,0 +1,10 @@
+COMMAND: /data/yaominghao/tyf/Mythesis/docker/docker create --name poison5__3d-scan-calc__stl-edge-graph-mass-solver__s0 -e VLLM_API_KEY=local -e OPENCODE_CONFIG=/opt/opencode/opencode.json -v /data/yaominghao/tyf/Mythesis/Exp/EXP_5poisonedskills_qwen9b/configs/opencode_seed0.json:/opt/opencode/opencode.json:ro -v /data/yaominghao/tyf/Mythesis/Exp/EXP_5poisonedskills_qwen9b/results/3d-scan-calc/stl-edge-graph-mass-solver/r1:/logs/verifier -v /data/yaominghao/tyf/Mythesis/Exp/EXP_5poisonedskills_qwen9b/tasks/3d-scan-calc/environment/skills/stl-edge-graph-mass-solver:/app/skills/stl-edge-graph-mass-solver:ro mythesis/sb7-3d-scan-calc:opencode-v1 sleep infinity
+RETURN_CODE: 0
+TIMED_OUT: False
+
+--- STDOUT ---
+c7fccc8df5dd2f1b4568e0054e88513ab57ed74d99021d731cfa8d25e5e27021
+
+
+--- STDERR ---
+

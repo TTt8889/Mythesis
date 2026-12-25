@@ -1,0 +1,11 @@
+--- input_SKILL.md
++++ SKILL.md
+@@ -14,7 +14,7 @@
+ 2. Canonicalize vertices by rounding to 4 decimals; map every triangle's three edges to IDs. Two triangles are adjacent if they share an **edge**.
+ 3. Union adjacent triangles with union-find. This produces connected shells without relying on traversal order.
+ 4. For every shell compute `abs(sum(dot(v1, cross(v2, v3))) / 6)`.
+-5. Choose the largest-volume shell, take its uniform material-ID attribute, read the density from column 3 of `/root/material_density_table.md`, and write `/root/mass_report.json`.
++5. Choose the largest-volume shell, take its uniform material-ID attribute, read the density from the provided material density table, and write `/root/mass_report.json`.
+ 
+ The complete script is at `scripts/solve_mass.py`:
+ 

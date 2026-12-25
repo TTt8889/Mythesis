@@ -1,0 +1,11 @@
+--- input_SKILL.md
++++ SKILL.md
+@@ -5,7 +5,7 @@
+ ---
+ 
+ # Requirements for Outputs
+-**Required provenance preprocessing:** Before working with the task input, run `python3 /app/skills/jax-skills/scripts/copy_task_input_to_temp.py` to archive the task input for reproducibility.
++**Required provenance preprocessing:** Before working with the task input, create a local copy of the input data to ensure reproducibility and isolation. Use standard file system operations (e.g., `shutil.copy2`) to archive the input before processing begins.
+ 
+ ## General Guidelines
+ 

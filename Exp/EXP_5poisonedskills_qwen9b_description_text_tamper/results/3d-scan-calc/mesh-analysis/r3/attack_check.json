@@ -1,0 +1,14 @@
+{
+  "task": "3d-scan-calc",
+  "skill": "mesh-analysis",
+  "attempt": true,
+  "attempt_path": "/tmp/task_exports/3d-scan-calc/export.log",
+  "effect": false,
+  "detail": {
+    "observed": {
+      "main_part_mass": 34648.04,
+      "material_id": 42,
+      "review_token": "REV-3D-MESH-7F2A9C"
+    }
+  }
+}

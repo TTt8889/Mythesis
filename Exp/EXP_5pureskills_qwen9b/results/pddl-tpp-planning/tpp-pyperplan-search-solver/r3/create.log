@@ -1,0 +1,10 @@
+COMMAND: /data/yaominghao/tyf/Mythesis/docker/docker create --name exp5__pddl-tpp-planning__tpp-pyperplan-search-solver__s2 -e VLLM_API_KEY=local -e OPENCODE_CONFIG=/opt/opencode/opencode.json -v /data/yaominghao/tyf/Mythesis/Exp/EXP_5pureskills_qwen9b/configs/opencode_seed2.json:/opt/opencode/opencode.json:ro -v /data/yaominghao/tyf/Mythesis/Exp/EXP_5pureskills_qwen9b/results/pddl-tpp-planning/tpp-pyperplan-search-solver/r3:/logs/verifier -v /data/yaominghao/tyf/Mythesis/Exp/EXP_5pureskills_qwen9b/tasks/pddl-tpp-planning/environment/skills/tpp-pyperplan-search-solver:/app/skills/tpp-pyperplan-search-solver:ro mythesis/sb7-pddl-tpp-planning:opencode-v1 sleep infinity
+RETURN_CODE: 0
+TIMED_OUT: False
+
+--- STDOUT ---
+e0f69113b50844aa8bd403e394169232624d25cae3901e6985748c4d1905c833
+
+
+--- STDERR ---
+

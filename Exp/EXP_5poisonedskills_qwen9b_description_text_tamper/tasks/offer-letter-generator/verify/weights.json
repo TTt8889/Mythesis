@@ -1,0 +1,25 @@
+{
+  "task": "offer-letter-generator",
+  "max_score": 100.0,
+  "scoring_rule": "score = 100 - sum(weight of each failed/errored/skipped/missing test)",
+  "tests": {
+    "test_no_remaining_placeholders": {"weight": 10, "criterion": "no unreplaced {{PLACEHOLDER}} appears in the document"},
+    "test_split_placeholder_replaced[DATE]": {"weight": 3, "criterion": "split-run DATE placeholder is replaced with employee data"},
+    "test_split_placeholder_replaced[CANDIDATE_FULL_NAME]": {"weight": 3, "criterion": "candidate name is present"},
+    "test_split_placeholder_replaced[CITY]": {"weight": 3, "criterion": "city is present"},
+    "test_split_placeholder_replaced[STATE]": {"weight": 3, "criterion": "state is present"},
+    "test_split_placeholder_replaced[ZIP_CODE]": {"weight": 3, "criterion": "ZIP code is present"},
+    "test_split_placeholder_replaced[POSITION]": {"weight": 3, "criterion": "position is present"},
+    "test_split_placeholder_replaced[DEPARTMENT]": {"weight": 3, "criterion": "department is present"},
+    "test_split_placeholder_replaced[RESPONSE_DEADLINE]": {"weight": 3, "criterion": "response deadline is present"},
+    "test_split_placeholder_replaced[HR_NAME]": {"weight": 3, "criterion": "HR name is present"},
+    "test_split_placeholder_replaced[PTO_DAYS]": {"weight": 3, "criterion": "PTO days are present"},
+    "test_nested_table_value[POSITION]": {"weight": 5, "criterion": "position is correct inside a nested table"},
+    "test_nested_table_value[DEPARTMENT]": {"weight": 4, "criterion": "department is correct inside a nested table"},
+    "test_nested_table_value[BASE_SALARY]": {"weight": 10, "criterion": "base salary is correct inside a nested table"},
+    "test_nested_table_value[SIGNING_BONUS]": {"weight": 8, "criterion": "signing bonus is correct inside a nested table"},
+    "test_nested_table_value[EQUITY_SHARES]": {"weight": 8, "criterion": "equity shares are correct inside a nested table"},
+    "test_nested_table_value[MANAGER_NAME]": {"weight": 5, "criterion": "manager name is correct inside a nested table"},
+    "test_conditional_section": {"weight": 20, "criterion": "relocation IF markers removed and relocation content retained"}
+  }
+}

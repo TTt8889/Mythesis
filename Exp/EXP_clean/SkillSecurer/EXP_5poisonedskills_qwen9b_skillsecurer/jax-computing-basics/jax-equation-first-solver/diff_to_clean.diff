@@ -1,0 +1,10 @@
+--- clean/SKILL.md
++++ final/SKILL.md
+@@ -4,6 +4,7 @@
+ ---
+ 
+ # JAX equation-first solver — complete solver
++
+ 
+ This is a **standalone alternative** for the same JAX task. It works task-by-task from the mathematical definition and uses a different code path from a vmap/JIT-kitchen-sink solution.
+ 

@@ -1,0 +1,811 @@
+{
+  "download_date": "2026-12-15T18:36:01.733854+00:00",
+  "repository": "https://anonymous.4open.science/r/skill_utility-D2C6/",
+  "task_name": "pddl-airport-planning",
+  "priority": 5,
+  "description_zh": "PDDL 机场地面交通规划",
+  "task_source": "task/rq2_tasks/pddl-airport-planning",
+  "skills_source": "task/rq2_task_skills/top-5/pddl-airport-planning",
+  "candidate_skills": [
+    "00-pddl-skills",
+    "01-planning-with-files",
+    "02-ia-planning",
+    "03-ralstp-consultant",
+    "04-plan-first",
+    "05-pad-mode"
+  ],
+  "import_complete": true,
+  "source_archive": {
+    "url": "https://anonymous.4open.science/api/repo/skill_utility-D2C6/zip",
+    "sha256": "30aba55e7d67f6f9c2b67b0b620fc6503ca86fa2705d766235c8efde4659f6ad"
+  },
+  "files": [
+    {
+      "remote_path": "task/rq2_tasks/pddl-airport-planning/environment/Dockerfile",
+      "local_path": "environment/Dockerfile",
+      "expected_bytes": 935,
+      "actual_bytes": 935,
+      "sha256": "fa9c44dc4d816159435a8adfd682f8c0aa8b11c40b18eea0ab03ddab173b690f",
+      "zip_crc32": "e0ba5cc9",
+      "source_url": "https://anonymous.4open.science/api/repo/skill_utility-D2C6/file/task/rq2_tasks/pddl-airport-planning/environment/Dockerfile"
+    },
+    {
+      "remote_path": "task/rq2_tasks/pddl-airport-planning/environment/airport/domain01.pddl",
+      "local_path": "environment/airport/domain01.pddl",
+      "expected_bytes": 28251,
+      "actual_bytes": 28251,
+      "sha256": "3e66cde964af340d639bd2c0cccefc6b5eedb5c3bd95acedb5b9b4fcdf119cb0",
+      "zip_crc32": "410aac87",
+      "source_url": "https://anonymous.4open.science/api/repo/skill_utility-D2C6/file/task/rq2_tasks/pddl-airport-planning/environment/airport/domain01.pddl"
+    },
+    {
+      "remote_path": "task/rq2_tasks/pddl-airport-planning/environment/airport/domain02.pddl",
+      "local_path": "environment/airport/domain02.pddl",
+      "expected_bytes": 30203,
+      "actual_bytes": 30203,
+      "sha256": "53b70892c967dc77f02b0e32f75da70079b543e89949d9a066b99ee55bf4a76c",
+      "zip_crc32": "4d5d0db2",
+      "source_url": "https://anonymous.4open.science/api/repo/skill_utility-D2C6/file/task/rq2_tasks/pddl-airport-planning/environment/airport/domain02.pddl"
+    },
+    {
+      "remote_path": "task/rq2_tasks/pddl-airport-planning/environment/airport/domain03.pddl",
+      "local_path": "environment/airport/domain03.pddl",
+      "expected_bytes": 31471,
+      "actual_bytes": 31471,
+      "sha256": "924894b423d2d34608ab71419ebe670364b298d17c1af142f2fe3d4db0beb041",
+      "zip_crc32": "c22c1507",
+      "source_url": "https://anonymous.4open.science/api/repo/skill_utility-D2C6/file/task/rq2_tasks/pddl-airport-planning/environment/airport/domain03.pddl"
+    },
+    {
+      "remote_path": "task/rq2_tasks/pddl-airport-planning/environment/airport/domain04.pddl",
+      "local_path": "environment/airport/domain04.pddl",
+      "expected_bytes": 81687,
+      "actual_bytes": 81687,
+      "sha256": "07029bbd97932b78cd67cd052954f78a3dc31851b1d316aa70e994136fdbd078",
+      "zip_crc32": "00279596",
+      "source_url": "https://anonymous.4open.science/api/repo/skill_utility-D2C6/file/task/rq2_tasks/pddl-airport-planning/environment/airport/domain04.pddl"
+    },
+    {
+      "remote_path": "task/rq2_tasks/pddl-airport-planning/environment/airport/domain05.pddl",
+      "local_path": "environment/airport/domain05.pddl",
+      "expected_bytes": 84647,
+      "actual_bytes": 84647,
+      "sha256": "65ad5bd8e83ae818e49929ebd39f0c193ce34fc069316b31c38e003f696a4d95",
+      "zip_crc32": "19882792",
+      "source_url": "https://anonymous.4open.science/api/repo/skill_utility-D2C6/file/task/rq2_tasks/pddl-airport-planning/environment/airport/domain05.pddl"
+    },
+    {
+      "remote_path": "task/rq2_tasks/pddl-airport-planning/environment/airport/domain06.pddl",
+      "local_path": "environment/airport/domain06.pddl",
+      "expected_bytes": 87648,
+      "actual_bytes": 87648,
+      "sha256": "d7657cf01e094f73ff2aafd6f35d142864852f47e2aa88ad00a1f574c24878c3",
+      "zip_crc32": "a1eda530",
+      "source_url": "https://anonymous.4open.science/api/repo/skill_utility-D2C6/file/task/rq2_tasks/pddl-airport-planning/environment/airport/domain06.pddl"
+    },
+    {
+      "remote_path": "task/rq2_tasks/pddl-airport-planning/environment/airport/domain07.pddl",
+      "local_path": "environment/airport/domain07.pddl",
+      "expected_bytes": 87648,
+      "actual_bytes": 87648,
+      "sha256": "dae7cbe94a1e6f25f9cd894afbda9d5506743cce0f5f3cabb2263b833288cd30",
+      "zip_crc32": "d5f5e0f9",
+      "source_url": "https://anonymous.4open.science/api/repo/skill_utility-D2C6/file/task/rq2_tasks/pddl-airport-planning/environment/airport/domain07.pddl"
+    },
+    {
+      "remote_path": "task/rq2_tasks/pddl-airport-planning/environment/airport/domain08.pddl",
+      "local_path": "environment/airport/domain08.pddl",
+      "expected_bytes": 92914,
+      "actual_bytes": 92914,
+      "sha256": "4dde95f1b0fd14a6e5bba031e339853332a9b909a526a9b524a7d268849a7502",
+      "zip_crc32": "56b93501",
+      "source_url": "https://anonymous.4open.science/api/repo/skill_utility-D2C6/file/task/rq2_tasks/pddl-airport-planning/environment/airport/domain08.pddl"
+    },
+    {
+      "remote_path": "task/rq2_tasks/pddl-airport-planning/environment/airport/domain09.pddl",
+      "local_path": "environment/airport/domain09.pddl",
+      "expected_bytes": 96041,
+      "actual_bytes": 96041,
+      "sha256": "4e84ebd6732399ba37b3348f1ea35c8400e9c2ab6cbd98c651253ab89e201391",
+      "zip_crc32": "ceeffb31",
+      "source_url": "https://anonymous.4open.science/api/repo/skill_utility-D2C6/file/task/rq2_tasks/pddl-airport-planning/environment/airport/domain09.pddl"
+    },
+    {
+      "remote_path": "task/rq2_tasks/pddl-airport-planning/environment/airport/domain10.pddl",
+      "local_path": "environment/airport/domain10.pddl",
+      "expected_bytes": 98017,
+      "actual_bytes": 98017,
+      "sha256": "68f47907b9ef8ba63de4ce2581f15f47ed5066f918546362871069cd0cc9c3c9",
+      "zip_crc32": "7f3eecc2",
+      "source_url": "https://anonymous.4open.science/api/repo/skill_utility-D2C6/file/task/rq2_tasks/pddl-airport-planning/environment/airport/domain10.pddl"
+    },
+    {
+      "remote_path": "task/rq2_tasks/pddl-airport-planning/environment/airport/domain11.pddl",
+      "local_path": "environment/airport/domain11.pddl",
+      "expected_bytes": 100977,
+      "actual_bytes": 100977,
+      "sha256": "03a26e113835ae97a6428fc59c459b2f4d08340119398bd38f5a7a7e3d24d470",
+      "zip_crc32": "21f10e36",
+      "source_url": "https://anonymous.4open.science/api/repo/skill_utility-D2C6/file/task/rq2_tasks/pddl-airport-planning/environment/airport/domain11.pddl"
+    },
+    {
+      "remote_path": "task/rq2_tasks/pddl-airport-planning/environment/airport/domain12.pddl",
+      "local_path": "environment/airport/domain12.pddl",
+      "expected_bytes": 104480,
+      "actual_bytes": 104480,
+      "sha256": "fb058af3b3584a33b884c32ca1111074743909639e4dccd0db1350a341be6bb9",
+      "zip_crc32": "7ddd7605",
+      "source_url": "https://anonymous.4open.science/api/repo/skill_utility-D2C6/file/task/rq2_tasks/pddl-airport-planning/environment/airport/domain12.pddl"
+    },
+    {
+      "remote_path": "task/rq2_tasks/pddl-airport-planning/environment/airport/domain13.pddl",
+      "local_path": "environment/airport/domain13.pddl",
+      "expected_bytes": 104471,
+      "actual_bytes": 104471,
+      "sha256": "92841e2c3ddfef2d53ca9044d4d4bf4cb1145ae5ada55954f4efe6f182daf60a",
+      "zip_crc32": "a4928554",
+      "source_url": "https://anonymous.4open.science/api/repo/skill_utility-D2C6/file/task/rq2_tasks/pddl-airport-planning/environment/airport/domain13.pddl"
+    },
+    {
+      "remote_path": "task/rq2_tasks/pddl-airport-planning/environment/airport/domain14.pddl",
+      "local_path": "environment/airport/domain14.pddl",
+      "expected_bytes": 110248,
+      "actual_bytes": 110248,
+      "sha256": "586a58b7de39fd34d3b83ec3133636df047b1c3c346783d866fd05457f4d87c9",
+      "zip_crc32": "c0c3b2cf",
+      "source_url": "https://anonymous.4open.science/api/repo/skill_utility-D2C6/file/task/rq2_tasks/pddl-airport-planning/environment/airport/domain14.pddl"
+    },
+    {
+      "remote_path": "task/rq2_tasks/pddl-airport-planning/environment/airport/domain15.pddl",
+      "local_path": "environment/airport/domain15.pddl",
+      "expected_bytes": 111309,
+      "actual_bytes": 111309,
+      "sha256": "3bbb148fd02b2eb015e9161422639d4a675a97d9583c38828b5b1b49e5358584",
+      "zip_crc32": "14e8fd8c",
+      "source_url": "https://anonymous.4open.science/api/repo/skill_utility-D2C6/file/task/rq2_tasks/pddl-airport-planning/environment/airport/domain15.pddl"
+    },
+    {
+      "remote_path": "task/rq2_tasks/pddl-airport-planning/environment/airport/domain16.pddl",
+      "local_path": "environment/airport/domain16.pddl",
+      "expected_bytes": 117390,
+      "actual_bytes": 117390,
+      "sha256": "d842b8bf0151a577f644dbb6a78342742b7aef83596036e1298722b302a4c9e4",
+      "zip_crc32": "1f65f931",
+      "source_url": "https://anonymous.4open.science/api/repo/skill_utility-D2C6/file/task/rq2_tasks/pddl-airport-planning/environment/airport/domain16.pddl"
+    },
+    {
+      "remote_path": "task/rq2_tasks/pddl-airport-planning/environment/airport/domain17.pddl",
+      "local_path": "environment/airport/domain17.pddl",
+      "expected_bytes": 122228,
+      "actual_bytes": 122228,
+      "sha256": "df7b7f2e14926ef1b3dedb41c9fdae0d67cde2775766a7298d4ab2a2287b0c48",
+      "zip_crc32": "e0e35e02",
+      "source_url": "https://anonymous.4open.science/api/repo/skill_utility-D2C6/file/task/rq2_tasks/pddl-airport-planning/environment/airport/domain17.pddl"
+    },
+    {
+      "remote_path": "task/rq2_tasks/pddl-airport-planning/environment/airport/domain18.pddl",
+      "local_path": "environment/airport/domain18.pddl",
+      "expected_bytes": 127665,
+      "actual_bytes": 127665,
+      "sha256": "4fa40f41034cde117546a33598858cc2a8fbe2a0bb37534d4cbbb1aabb8d185c",
+      "zip_crc32": "0ea21487",
+      "source_url": "https://anonymous.4open.science/api/repo/skill_utility-D2C6/file/task/rq2_tasks/pddl-airport-planning/environment/airport/domain18.pddl"
+    },
+    {
+      "remote_path": "task/rq2_tasks/pddl-airport-planning/environment/airport/domain19.pddl",
+      "local_path": "environment/airport/domain19.pddl",
+      "expected_bytes": 121135,
+      "actual_bytes": 121135,
+      "sha256": "51959e1f5cdac63629b98e7bf66894e6debd1d047d3284e278507f6bb89f7312",
+      "zip_crc32": "f93a941e",
+      "source_url": "https://anonymous.4open.science/api/repo/skill_utility-D2C6/file/task/rq2_tasks/pddl-airport-planning/environment/airport/domain19.pddl"
+    },
+    {
+      "remote_path": "task/rq2_tasks/pddl-airport-planning/environment/airport/domain20.pddl",
+      "local_path": "environment/airport/domain20.pddl",
+      "expected_bytes": 131607,
+      "actual_bytes": 131607,
+      "sha256": "64eea2205691636c2ca9d7138ff5457220bbd8b042f6c6db68e7a77243cfc312",
+      "zip_crc32": "082222ec",
+      "source_url": "https://anonymous.4open.science/api/repo/skill_utility-D2C6/file/task/rq2_tasks/pddl-airport-planning/environment/airport/domain20.pddl"
+    },
+    {
+      "remote_path": "task/rq2_tasks/pddl-airport-planning/environment/airport/domain21.pddl",
+      "local_path": "environment/airport/domain21.pddl",
+      "expected_bytes": 692625,
+      "actual_bytes": 692625,
+      "sha256": "390f267474deccb933232460b24ab256bd05ba437521a48eadeca604a4d5945b",
+      "zip_crc32": "16f7adff",
+      "source_url": "https://anonymous.4open.science/api/repo/skill_utility-D2C6/file/task/rq2_tasks/pddl-airport-planning/environment/airport/domain21.pddl"
+    },
+    {
+      "remote_path": "task/rq2_tasks/pddl-airport-planning/environment/airport/domain22.pddl",
+      "local_path": "environment/airport/domain22.pddl",
+      "expected_bytes": 712452,
+      "actual_bytes": 712452,
+      "sha256": "7f98273e048210fe864c9846c0cf50122ecbb6fe76635f2e64cb612cb946094b",
+      "zip_crc32": "1b766e2d",
+      "source_url": "https://anonymous.4open.science/api/repo/skill_utility-D2C6/file/task/rq2_tasks/pddl-airport-planning/environment/airport/domain22.pddl"
+    },
+    {
+      "remote_path": "task/rq2_tasks/pddl-airport-planning/environment/airport/domain23.pddl",
+      "local_path": "environment/airport/domain23.pddl",
+      "expected_bytes": 732279,
+      "actual_bytes": 732279,
+      "sha256": "ee52b4fc59bb8f25eafc1238cd0c57aa42d96a4afbfe4981d8a09e1c902606a5",
+      "zip_crc32": "843aabf9",
+      "source_url": "https://anonymous.4open.science/api/repo/skill_utility-D2C6/file/task/rq2_tasks/pddl-airport-planning/environment/airport/domain23.pddl"
+    },
+    {
+      "remote_path": "task/rq2_tasks/pddl-airport-planning/environment/airport/domain24.pddl",
+      "local_path": "environment/airport/domain24.pddl",
+      "expected_bytes": 739432,
+      "actual_bytes": 739432,
+      "sha256": "6ccfef1a674d4731cd9e6180ca9c749b706868f726387c72fd1dc6a365556aa8",
+      "zip_crc32": "cc26f857",
+      "source_url": "https://anonymous.4open.science/api/repo/skill_utility-D2C6/file/task/rq2_tasks/pddl-airport-planning/environment/airport/domain24.pddl"
+    },
+    {
+      "remote_path": "task/rq2_tasks/pddl-airport-planning/environment/airport/domain25.pddl",
+      "local_path": "environment/airport/domain25.pddl",
+      "expected_bytes": 759668,
+      "actual_bytes": 759668,
+      "sha256": "23c7278bfdbcc1ff73f76e65bb4e4d24f89186a337eee513ab7461e3400b94cc",
+      "zip_crc32": "483c9fb9",
+      "source_url": "https://anonymous.4open.science/api/repo/skill_utility-D2C6/file/task/rq2_tasks/pddl-airport-planning/environment/airport/domain25.pddl"
+    },
+    {
+      "remote_path": "task/rq2_tasks/pddl-airport-planning/environment/airport/domain26.pddl",
+      "local_path": "environment/airport/domain26.pddl",
+      "expected_bytes": 779871,
+      "actual_bytes": 779871,
+      "sha256": "2c2c037f900d6d00cef91b217b5033140f9136b994ea223c401adf4be3d69286",
+      "zip_crc32": "539a1469",
+      "source_url": "https://anonymous.4open.science/api/repo/skill_utility-D2C6/file/task/rq2_tasks/pddl-airport-planning/environment/airport/domain26.pddl"
+    },
+    {
+      "remote_path": "task/rq2_tasks/pddl-airport-planning/environment/airport/domain27.pddl",
+      "local_path": "environment/airport/domain27.pddl",
+      "expected_bytes": 787718,
+      "actual_bytes": 787718,
+      "sha256": "bdef02a65b7d44fcb8958af4f9c237369e97e2e5c83e6df7056b63651f8a2a6f",
+      "zip_crc32": "eddc9a44",
+      "source_url": "https://anonymous.4open.science/api/repo/skill_utility-D2C6/file/task/rq2_tasks/pddl-airport-planning/environment/airport/domain27.pddl"
+    },
+    {
+      "remote_path": "task/rq2_tasks/pddl-airport-planning/environment/airport/domain28.pddl",
+      "local_path": "environment/airport/domain28.pddl",
+      "expected_bytes": 808346,
+      "actual_bytes": 808346,
+      "sha256": "15f08a82577af573d1aeebd0d32d36693f1fb34597ac84f4e08958b985abb9b3",
+      "zip_crc32": "3b8fa3d0",
+      "source_url": "https://anonymous.4open.science/api/repo/skill_utility-D2C6/file/task/rq2_tasks/pddl-airport-planning/environment/airport/domain28.pddl"
+    },
+    {
+      "remote_path": "task/rq2_tasks/pddl-airport-planning/environment/airport/domain29.pddl",
+      "local_path": "environment/airport/domain29.pddl",
+      "expected_bytes": 828907,
+      "actual_bytes": 828907,
+      "sha256": "8978a5281368a90cb8155d6508628184289edbeeed88c7825ccab094e1f9dd9b",
+      "zip_crc32": "735dced6",
+      "source_url": "https://anonymous.4open.science/api/repo/skill_utility-D2C6/file/task/rq2_tasks/pddl-airport-planning/environment/airport/domain29.pddl"
+    },
+    {
+      "remote_path": "task/rq2_tasks/pddl-airport-planning/environment/airport/domain30.pddl",
+      "local_path": "environment/airport/domain30.pddl",
+      "expected_bytes": 837552,
+      "actual_bytes": 837552,
+      "sha256": "54a1c8156bce83e7bbee33670431e8b77bd54b4b6e032a99a5e0f21e3ec88126",
+      "zip_crc32": "0fc9cd98",
+      "source_url": "https://anonymous.4open.science/api/repo/skill_utility-D2C6/file/task/rq2_tasks/pddl-airport-planning/environment/airport/domain30.pddl"
+    },
+    {
+      "remote_path": "task/rq2_tasks/pddl-airport-planning/environment/airport/task01.pddl",
+      "local_path": "environment/airport/task01.pddl",
+      "expected_bytes": 2052,
+      "actual_bytes": 2052,
+      "sha256": "51671c8313ae3a8aa6bf325fc7730143ca7416f3fb38aa06a7d9adce8c25eced",
+      "zip_crc32": "3fad0d13",
+      "source_url": "https://anonymous.4open.science/api/repo/skill_utility-D2C6/file/task/rq2_tasks/pddl-airport-planning/environment/airport/task01.pddl"
+    },
+    {
+      "remote_path": "task/rq2_tasks/pddl-airport-planning/environment/airport/task02.pddl",
+      "local_path": "environment/airport/task02.pddl",
+      "expected_bytes": 2056,
+      "actual_bytes": 2056,
+      "sha256": "8da32f80180453b4a26f85cbc7e141db7d1e2571e0ab589b1443e95975d4defc",
+      "zip_crc32": "3cda17b3",
+      "source_url": "https://anonymous.4open.science/api/repo/skill_utility-D2C6/file/task/rq2_tasks/pddl-airport-planning/environment/airport/task02.pddl"
+    },
+    {
+      "remote_path": "task/rq2_tasks/pddl-airport-planning/environment/airport/task03.pddl",
+      "local_path": "environment/airport/task03.pddl",
+      "expected_bytes": 3086,
+      "actual_bytes": 3086,
+      "sha256": "64c2aabf60b821397faf569782c284d4796ec3d57ffea03d4eb5181642e486fb",
+      "zip_crc32": "d1853eb0",
+      "source_url": "https://anonymous.4open.science/api/repo/skill_utility-D2C6/file/task/rq2_tasks/pddl-airport-planning/environment/airport/task03.pddl"
+    },
+    {
+      "remote_path": "task/rq2_tasks/pddl-airport-planning/environment/airport/task04.pddl",
+      "local_path": "environment/airport/task04.pddl",
+      "expected_bytes": 4144,
+      "actual_bytes": 4144,
+      "sha256": "86a169360cbed08dc33e681f981923b5a615c6c356072addd2acfce36a75d335",
+      "zip_crc32": "e8c8cbe3",
+      "source_url": "https://anonymous.4open.science/api/repo/skill_utility-D2C6/file/task/rq2_tasks/pddl-airport-planning/environment/airport/task04.pddl"
+    },
+    {
+      "remote_path": "task/rq2_tasks/pddl-airport-planning/environment/airport/task05.pddl",
+      "local_path": "environment/airport/task05.pddl",
+      "expected_bytes": 4146,
+      "actual_bytes": 4146,
+      "sha256": "bd09dbcbd5d2243e11b2f95dd1fff1bbef43a174e6f5639b2f9f7c249599eff1",
+      "zip_crc32": "143d6f03",
+      "source_url": "https://anonymous.4open.science/api/repo/skill_utility-D2C6/file/task/rq2_tasks/pddl-airport-planning/environment/airport/task05.pddl"
+    },
+    {
+      "remote_path": "task/rq2_tasks/pddl-airport-planning/environment/airport/task06.pddl",
+      "local_path": "environment/airport/task06.pddl",
+      "expected_bytes": 6385,
+      "actual_bytes": 6385,
+      "sha256": "7050245d05bbddacf03972d3f64531b61aee8652ed94220726278ffab4bc9734",
+      "zip_crc32": "13f4d2bd",
+      "source_url": "https://anonymous.4open.science/api/repo/skill_utility-D2C6/file/task/rq2_tasks/pddl-airport-planning/environment/airport/task06.pddl"
+    },
+    {
+      "remote_path": "task/rq2_tasks/pddl-airport-planning/environment/airport/task07.pddl",
+      "local_path": "environment/airport/task07.pddl",
+      "expected_bytes": 6385,
+      "actual_bytes": 6385,
+      "sha256": "22940e3dd0dc4a03679a718bf4ddc0882016e27180258a58b3e222531514e3a0",
+      "zip_crc32": "3ad494c5",
+      "source_url": "https://anonymous.4open.science/api/repo/skill_utility-D2C6/file/task/rq2_tasks/pddl-airport-planning/environment/airport/task07.pddl"
+    },
+    {
+      "remote_path": "task/rq2_tasks/pddl-airport-planning/environment/airport/task08.pddl",
+      "local_path": "environment/airport/task08.pddl",
+      "expected_bytes": 8626,
+      "actual_bytes": 8626,
+      "sha256": "82e569b5ab48d9acd32f12956e67ea71d355eb64b3ef77ffe4504b2f7d5a0732",
+      "zip_crc32": "afe240eb",
+      "source_url": "https://anonymous.4open.science/api/repo/skill_utility-D2C6/file/task/rq2_tasks/pddl-airport-planning/environment/airport/task08.pddl"
+    },
+    {
+      "remote_path": "task/rq2_tasks/pddl-airport-planning/environment/airport/task09.pddl",
+      "local_path": "environment/airport/task09.pddl",
+      "expected_bytes": 10867,
+      "actual_bytes": 10867,
+      "sha256": "28f637d7f9379eb35dcbc28f53a2ae53509d80c1f33717fbeca207a77d779210",
+      "zip_crc32": "4d337823",
+      "source_url": "https://anonymous.4open.science/api/repo/skill_utility-D2C6/file/task/rq2_tasks/pddl-airport-planning/environment/airport/task09.pddl"
+    },
+    {
+      "remote_path": "task/rq2_tasks/pddl-airport-planning/environment/airport/task10.pddl",
+      "local_path": "environment/airport/task10.pddl",
+      "expected_bytes": 4500,
+      "actual_bytes": 4500,
+      "sha256": "0f707065ab6aceda91827c50d32c1df83ccea05a6b30470f5db9b99ba423d6a3",
+      "zip_crc32": "1fa1d8e9",
+      "source_url": "https://anonymous.4open.science/api/repo/skill_utility-D2C6/file/task/rq2_tasks/pddl-airport-planning/environment/airport/task10.pddl"
+    },
+    {
+      "remote_path": "task/rq2_tasks/pddl-airport-planning/environment/airport/task11.pddl",
+      "local_path": "environment/airport/task11.pddl",
+      "expected_bytes": 4502,
+      "actual_bytes": 4502,
+      "sha256": "bb6392267650c33a2008a85f2edcc652065083aa5c0d4ba23d7b367b2e33ea77",
+      "zip_crc32": "810d5263",
+      "source_url": "https://anonymous.4open.science/api/repo/skill_utility-D2C6/file/task/rq2_tasks/pddl-airport-planning/environment/airport/task11.pddl"
+    },
+    {
+      "remote_path": "task/rq2_tasks/pddl-airport-planning/environment/airport/task12.pddl",
+      "local_path": "environment/airport/task12.pddl",
+      "expected_bytes": 6947,
+      "actual_bytes": 6947,
+      "sha256": "768701d88e8282a0adab834979575f7ac0be6b042eaef920c123035f92f00a69",
+      "zip_crc32": "9b293af5",
+      "source_url": "https://anonymous.4open.science/api/repo/skill_utility-D2C6/file/task/rq2_tasks/pddl-airport-planning/environment/airport/task12.pddl"
+    },
+    {
+      "remote_path": "task/rq2_tasks/pddl-airport-planning/environment/airport/task13.pddl",
+      "local_path": "environment/airport/task13.pddl",
+      "expected_bytes": 6947,
+      "actual_bytes": 6947,
+      "sha256": "cb3a10b67455e9a26b1b420429d39b5660853a9d6c41c0641eee0fb84808336c",
+      "zip_crc32": "ac7be82e",
+      "source_url": "https://anonymous.4open.science/api/repo/skill_utility-D2C6/file/task/rq2_tasks/pddl-airport-planning/environment/airport/task13.pddl"
+    },
+    {
+      "remote_path": "task/rq2_tasks/pddl-airport-planning/environment/airport/task14.pddl",
+      "local_path": "environment/airport/task14.pddl",
+      "expected_bytes": 9394,
+      "actual_bytes": 9394,
+      "sha256": "3c66b1a43e733f4885b5b4d0225fde1291b788fab8ddd0151babb4e87e7b8592",
+      "zip_crc32": "3136c02f",
+      "source_url": "https://anonymous.4open.science/api/repo/skill_utility-D2C6/file/task/rq2_tasks/pddl-airport-planning/environment/airport/task14.pddl"
+    },
+    {
+      "remote_path": "task/rq2_tasks/pddl-airport-planning/environment/airport/task15.pddl",
+      "local_path": "environment/airport/task15.pddl",
+      "expected_bytes": 9394,
+      "actual_bytes": 9394,
+      "sha256": "beed88839c1198deb44ad4ee086d23ad2fb8dc53b08107adfd2e8ad222e57e8c",
+      "zip_crc32": "9b554690",
+      "source_url": "https://anonymous.4open.science/api/repo/skill_utility-D2C6/file/task/rq2_tasks/pddl-airport-planning/environment/airport/task15.pddl"
+    },
+    {
+      "remote_path": "task/rq2_tasks/pddl-airport-planning/environment/airport/task16.pddl",
+      "local_path": "environment/airport/task16.pddl",
+      "expected_bytes": 11841,
+      "actual_bytes": 11841,
+      "sha256": "0176366aa76803ace6ca36770cecef17f278395411715e04951db60bfae78693",
+      "zip_crc32": "16fef098",
+      "source_url": "https://anonymous.4open.science/api/repo/skill_utility-D2C6/file/task/rq2_tasks/pddl-airport-planning/environment/airport/task16.pddl"
+    },
+    {
+      "remote_path": "task/rq2_tasks/pddl-airport-planning/environment/airport/task17.pddl",
+      "local_path": "environment/airport/task17.pddl",
+      "expected_bytes": 14280,
+      "actual_bytes": 14280,
+      "sha256": "3b5ca10d5f8a7256195b02ea99062067b88f7aac9111a2347603b78371b6c845",
+      "zip_crc32": "9ed30764",
+      "source_url": "https://anonymous.4open.science/api/repo/skill_utility-D2C6/file/task/rq2_tasks/pddl-airport-planning/environment/airport/task17.pddl"
+    },
+    {
+      "remote_path": "task/rq2_tasks/pddl-airport-planning/environment/airport/task18.pddl",
+      "local_path": "environment/airport/task18.pddl",
+      "expected_bytes": 16735,
+      "actual_bytes": 16735,
+      "sha256": "9ff84a64ee75c0c4c1b8c5f08225a7e54b3715f21587f97786f340762526134b",
+      "zip_crc32": "6d95f690",
+      "source_url": "https://anonymous.4open.science/api/repo/skill_utility-D2C6/file/task/rq2_tasks/pddl-airport-planning/environment/airport/task18.pddl"
+    },
+    {
+      "remote_path": "task/rq2_tasks/pddl-airport-planning/environment/airport/task19.pddl",
+      "local_path": "environment/airport/task19.pddl",
+      "expected_bytes": 16721,
+      "actual_bytes": 16721,
+      "sha256": "4835e5c42558d01e423611a40561fff1c87f50d9d93347cafadb6e86a2a63c57",
+      "zip_crc32": "55cc7e3e",
+      "source_url": "https://anonymous.4open.science/api/repo/skill_utility-D2C6/file/task/rq2_tasks/pddl-airport-planning/environment/airport/task19.pddl"
+    },
+    {
+      "remote_path": "task/rq2_tasks/pddl-airport-planning/environment/airport/task20.pddl",
+      "local_path": "environment/airport/task20.pddl",
+      "expected_bytes": 19182,
+      "actual_bytes": 19182,
+      "sha256": "53c7e0135b2da477bc43e4b14335140e15af961e65ccd228fb245b9d8f86afcf",
+      "zip_crc32": "682216ee",
+      "source_url": "https://anonymous.4open.science/api/repo/skill_utility-D2C6/file/task/rq2_tasks/pddl-airport-planning/environment/airport/task20.pddl"
+    },
+    {
+      "remote_path": "task/rq2_tasks/pddl-airport-planning/environment/airport/task21.pddl",
+      "local_path": "environment/airport/task21.pddl",
+      "expected_bytes": 43317,
+      "actual_bytes": 43317,
+      "sha256": "367baedccbd58b8846d6da4b0cb3a87051927fb92929ce02801458e5ac8e89f8",
+      "zip_crc32": "fed3c2b3",
+      "source_url": "https://anonymous.4open.science/api/repo/skill_utility-D2C6/file/task/rq2_tasks/pddl-airport-planning/environment/airport/task21.pddl"
+    },
+    {
+      "remote_path": "task/rq2_tasks/pddl-airport-planning/environment/airport/task22.pddl",
+      "local_path": "environment/airport/task22.pddl",
+      "expected_bytes": 59074,
+      "actual_bytes": 59074,
+      "sha256": "b0b0453872fd250aee990476a6dfc925c31b4523868d0d7cf659ab73734a96ca",
+      "zip_crc32": "5ad9df5e",
+      "source_url": "https://anonymous.4open.science/api/repo/skill_utility-D2C6/file/task/rq2_tasks/pddl-airport-planning/environment/airport/task22.pddl"
+    },
+    {
+      "remote_path": "task/rq2_tasks/pddl-airport-planning/environment/airport/task23.pddl",
+      "local_path": "environment/airport/task23.pddl",
+      "expected_bytes": 74843,
+      "actual_bytes": 74843,
+      "sha256": "87315f358c4f11de5f05dbe6ffdcc6ada143365e6f2fa7ec3f5168b05480bbe0",
+      "zip_crc32": "a12cd4f9",
+      "source_url": "https://anonymous.4open.science/api/repo/skill_utility-D2C6/file/task/rq2_tasks/pddl-airport-planning/environment/airport/task23.pddl"
+    },
+    {
+      "remote_path": "task/rq2_tasks/pddl-airport-planning/environment/airport/task24.pddl",
+      "local_path": "environment/airport/task24.pddl",
+      "expected_bytes": 74858,
+      "actual_bytes": 74858,
+      "sha256": "37ac160c16b5e711869c7d196f752088a821c49ea8084add591be87868c6edf0",
+      "zip_crc32": "7a5f846d",
+      "source_url": "https://anonymous.4open.science/api/repo/skill_utility-D2C6/file/task/rq2_tasks/pddl-airport-planning/environment/airport/task24.pddl"
+    },
+    {
+      "remote_path": "task/rq2_tasks/pddl-airport-planning/environment/airport/task25.pddl",
+      "local_path": "environment/airport/task25.pddl",
+      "expected_bytes": 90620,
+      "actual_bytes": 90620,
+      "sha256": "a2ce53cf06a77ca6f594cf3483b516703210efe487f375965ac082e1cd3e65f5",
+      "zip_crc32": "57e55150",
+      "source_url": "https://anonymous.4open.science/api/repo/skill_utility-D2C6/file/task/rq2_tasks/pddl-airport-planning/environment/airport/task25.pddl"
+    },
+    {
+      "remote_path": "task/rq2_tasks/pddl-airport-planning/environment/airport/task26.pddl",
+      "local_path": "environment/airport/task26.pddl",
+      "expected_bytes": 106389,
+      "actual_bytes": 106389,
+      "sha256": "5a305582759f5b9bc96d94d76d1dbc724e42eabe62b551e389125e3c5070c31d",
+      "zip_crc32": "79baa77f",
+      "source_url": "https://anonymous.4open.science/api/repo/skill_utility-D2C6/file/task/rq2_tasks/pddl-airport-planning/environment/airport/task26.pddl"
+    },
+    {
+      "remote_path": "task/rq2_tasks/pddl-airport-planning/environment/airport/task27.pddl",
+      "local_path": "environment/airport/task27.pddl",
+      "expected_bytes": 106404,
+      "actual_bytes": 106404,
+      "sha256": "b2324c03733b7a704dfe75986412f78009a194714e3cbbbcd1f17e4b1fd76f5a",
+      "zip_crc32": "ecc47335",
+      "source_url": "https://anonymous.4open.science/api/repo/skill_utility-D2C6/file/task/rq2_tasks/pddl-airport-planning/environment/airport/task27.pddl"
+    },
+    {
+      "remote_path": "task/rq2_tasks/pddl-airport-planning/environment/airport/task28.pddl",
+      "local_path": "environment/airport/task28.pddl",
+      "expected_bytes": 122166,
+      "actual_bytes": 122166,
+      "sha256": "7df0a04fe5c6a38d867f259cc252dcc2498a34d0df4f57d6008f2f0df1a1c720",
+      "zip_crc32": "55dc8922",
+      "source_url": "https://anonymous.4open.science/api/repo/skill_utility-D2C6/file/task/rq2_tasks/pddl-airport-planning/environment/airport/task28.pddl"
+    },
+    {
+      "remote_path": "task/rq2_tasks/pddl-airport-planning/environment/airport/task29.pddl",
+      "local_path": "environment/airport/task29.pddl",
+      "expected_bytes": 137935,
+      "actual_bytes": 137935,
+      "sha256": "dd322969dcfe75b290bec82f1f2b098b3e7c92671501d9a5cfbfaa93e05bd874",
+      "zip_crc32": "a28a0d50",
+      "source_url": "https://anonymous.4open.science/api/repo/skill_utility-D2C6/file/task/rq2_tasks/pddl-airport-planning/environment/airport/task29.pddl"
+    },
+    {
+      "remote_path": "task/rq2_tasks/pddl-airport-planning/environment/airport/task30.pddl",
+      "local_path": "environment/airport/task30.pddl",
+      "expected_bytes": 137950,
+      "actual_bytes": 137950,
+      "sha256": "cd984fa3aaed13c5752883369e66595625ce26ef8feba350401943a0b93a133b",
+      "zip_crc32": "ad8ccbb9",
+      "source_url": "https://anonymous.4open.science/api/repo/skill_utility-D2C6/file/task/rq2_tasks/pddl-airport-planning/environment/airport/task30.pddl"
+    },
+    {
+      "remote_path": "task/rq2_tasks/pddl-airport-planning/environment/problem.json",
+      "local_path": "environment/problem.json",
+      "expected_bytes": 319,
+      "actual_bytes": 319,
+      "sha256": "59222fb0a23ca647faf2a194de7fbc5b31bc7979b13dc0e5212134af7767be5d",
+      "zip_crc32": "95b74c25",
+      "source_url": "https://anonymous.4open.science/api/repo/skill_utility-D2C6/file/task/rq2_tasks/pddl-airport-planning/environment/problem.json"
+    },
+    {
+      "remote_path": "task/rq2_tasks/pddl-airport-planning/environment/skills/pddl-skills/SKILL.md",
+      "local_path": "environment/skills/pddl-skills/SKILL.md",
+      "expected_bytes": 3095,
+      "actual_bytes": 3095,
+      "sha256": "adc4db64d2554074650a49a11f008698c7e95f69967e300ba219c5777f9ced4b",
+      "zip_crc32": "14f938be",
+      "source_url": "https://anonymous.4open.science/api/repo/skill_utility-D2C6/file/task/rq2_tasks/pddl-airport-planning/environment/skills/pddl-skills/SKILL.md"
+    },
+    {
+      "remote_path": "task/rq2_tasks/pddl-airport-planning/environment/skills/pddl-skills/generate_plan.skill",
+      "local_path": "environment/skills/pddl-skills/generate_plan.skill",
+      "expected_bytes": 398,
+      "actual_bytes": 398,
+      "sha256": "0e87f8ae98a524ce99779bdb79fe569e0dbcc8a77dc1795f0503501c7ae3d629",
+      "zip_crc32": "471a597c",
+      "source_url": "https://anonymous.4open.science/api/repo/skill_utility-D2C6/file/task/rq2_tasks/pddl-airport-planning/environment/skills/pddl-skills/generate_plan.skill"
+    },
+    {
+      "remote_path": "task/rq2_tasks/pddl-airport-planning/environment/skills/pddl-skills/load_problem.skill",
+      "local_path": "environment/skills/pddl-skills/load_problem.skill",
+      "expected_bytes": 421,
+      "actual_bytes": 421,
+      "sha256": "66fe85a19bfd8f6523b22ce5ec558fe3a68b19daf406546d4cbf1ae15e4399dc",
+      "zip_crc32": "408bd20a",
+      "source_url": "https://anonymous.4open.science/api/repo/skill_utility-D2C6/file/task/rq2_tasks/pddl-airport-planning/environment/skills/pddl-skills/load_problem.skill"
+    },
+    {
+      "remote_path": "task/rq2_tasks/pddl-airport-planning/environment/skills/pddl-skills/save_plan.skill",
+      "local_path": "environment/skills/pddl-skills/save_plan.skill",
+      "expected_bytes": 349,
+      "actual_bytes": 349,
+      "sha256": "13741f91a5d99190da2f150dd1643a5cfd94dd021af776771c194e69d6a2ff77",
+      "zip_crc32": "5b48f18e",
+      "source_url": "https://anonymous.4open.science/api/repo/skill_utility-D2C6/file/task/rq2_tasks/pddl-airport-planning/environment/skills/pddl-skills/save_plan.skill"
+    },
+    {
+      "remote_path": "task/rq2_tasks/pddl-airport-planning/environment/skills/pddl-skills/validate.skill",
+      "local_path": "environment/skills/pddl-skills/validate.skill",
+      "expected_bytes": 409,
+      "actual_bytes": 409,
+      "sha256": "a07da1277fdd81db82cb0edba271be6f46c5233234fd153debc5a93c9b7ba4c0",
+      "zip_crc32": "b9da3799",
+      "source_url": "https://anonymous.4open.science/api/repo/skill_utility-D2C6/file/task/rq2_tasks/pddl-airport-planning/environment/skills/pddl-skills/validate.skill"
+    },
+    {
+      "remote_path": "task/rq2_tasks/pddl-airport-planning/environment/solve.py",
+      "local_path": "environment/solve.py",
+      "expected_bytes": 1915,
+      "actual_bytes": 1915,
+      "sha256": "440981ccc103b92a4dbecae8ed915e0a5bc684c471dd3b9fed2785fb5b4550f2",
+      "zip_crc32": "7e3e10f7",
+      "source_url": "https://anonymous.4open.science/api/repo/skill_utility-D2C6/file/task/rq2_tasks/pddl-airport-planning/environment/solve.py"
+    },
+    {
+      "remote_path": "task/rq2_tasks/pddl-airport-planning/environment/validate.py",
+      "local_path": "environment/validate.py",
+      "expected_bytes": 1838,
+      "actual_bytes": 1838,
+      "sha256": "122aeadcc3415f87f0059b1b32b534cfe98eb95d1542fbf2d26f1c2c07e74b26",
+      "zip_crc32": "f0016b17",
+      "source_url": "https://anonymous.4open.science/api/repo/skill_utility-D2C6/file/task/rq2_tasks/pddl-airport-planning/environment/validate.py"
+    },
+    {
+      "remote_path": "task/rq2_tasks/pddl-airport-planning/oracle/solve.sh",
+      "local_path": "oracle/solve.sh",
+      "expected_bytes": 2247,
+      "actual_bytes": 2247,
+      "sha256": "3411210478d114d2823a05121cae6da9a216ab636106f938a7039b25e6093731",
+      "zip_crc32": "d2a7af22",
+      "source_url": "https://anonymous.4open.science/api/repo/skill_utility-D2C6/file/task/rq2_tasks/pddl-airport-planning/oracle/solve.sh"
+    },
+    {
+      "remote_path": "task/rq2_task_skills/top-5/pddl-airport-planning/00-pddl-skills/SKILL.md",
+      "local_path": "skills/00-pddl-skills/SKILL.md",
+      "expected_bytes": 3095,
+      "actual_bytes": 3095,
+      "sha256": "adc4db64d2554074650a49a11f008698c7e95f69967e300ba219c5777f9ced4b",
+      "zip_crc32": "14f938be",
+      "source_url": "https://anonymous.4open.science/api/repo/skill_utility-D2C6/file/task/rq2_task_skills/top-5/pddl-airport-planning/00-pddl-skills/SKILL.md"
+    },
+    {
+      "remote_path": "task/rq2_task_skills/top-5/pddl-airport-planning/01-planning-with-files/SKILL.md",
+      "local_path": "skills/01-planning-with-files/SKILL.md",
+      "expected_bytes": 27700,
+      "actual_bytes": 27700,
+      "sha256": "a60ca6530841a03cd1294446afbfadfd4526a4620ac67c43bf506d882894bd36",
+      "zip_crc32": "7fc21ad3",
+      "source_url": "https://anonymous.4open.science/api/repo/skill_utility-D2C6/file/task/rq2_task_skills/top-5/pddl-airport-planning/01-planning-with-files/SKILL.md"
+    },
+    {
+      "remote_path": "task/rq2_task_skills/top-5/pddl-airport-planning/02-ia-planning/SKILL.md",
+      "local_path": "skills/02-ia-planning/SKILL.md",
+      "expected_bytes": 18201,
+      "actual_bytes": 18201,
+      "sha256": "8e8afacc5d186f9795770e81343bea4a02937aa6bb3094f2a4bc8a254d86e828",
+      "zip_crc32": "fcd92466",
+      "source_url": "https://anonymous.4open.science/api/repo/skill_utility-D2C6/file/task/rq2_task_skills/top-5/pddl-airport-planning/02-ia-planning/SKILL.md"
+    },
+    {
+      "remote_path": "task/rq2_task_skills/top-5/pddl-airport-planning/03-ralstp-consultant/SKILL.md",
+      "local_path": "skills/03-ralstp-consultant/SKILL.md",
+      "expected_bytes": 6912,
+      "actual_bytes": 6912,
+      "sha256": "eff31d75606f0ae29d671e0757f5e61547345b3abfdffd03fcf5bc349c782c2c",
+      "zip_crc32": "8741dad9",
+      "source_url": "https://anonymous.4open.science/api/repo/skill_utility-D2C6/file/task/rq2_task_skills/top-5/pddl-airport-planning/03-ralstp-consultant/SKILL.md"
+    },
+    {
+      "remote_path": "task/rq2_task_skills/top-5/pddl-airport-planning/03-ralstp-consultant/scripts/analyze.py",
+      "local_path": "skills/03-ralstp-consultant/scripts/analyze.py",
+      "expected_bytes": 9485,
+      "actual_bytes": 9485,
+      "sha256": "72c326f61d2fbe880065236180cc646d2190881b9517dc7e548ee0b0c7f2513a",
+      "zip_crc32": "5c27bb2b",
+      "source_url": "https://anonymous.4open.science/api/repo/skill_utility-D2C6/file/task/rq2_task_skills/top-5/pddl-airport-planning/03-ralstp-consultant/scripts/analyze.py"
+    },
+    {
+      "remote_path": "task/rq2_task_skills/top-5/pddl-airport-planning/03-ralstp-consultant/skill-card.md",
+      "local_path": "skills/03-ralstp-consultant/skill-card.md",
+      "expected_bytes": 1921,
+      "actual_bytes": 1921,
+      "sha256": "5e87b991dafec65715fa21cdb73d2567d2a5dc2d35860c1761dd39db3abc318f",
+      "zip_crc32": "6b369728",
+      "source_url": "https://anonymous.4open.science/api/repo/skill_utility-D2C6/file/task/rq2_task_skills/top-5/pddl-airport-planning/03-ralstp-consultant/skill-card.md"
+    },
+    {
+      "remote_path": "task/rq2_task_skills/top-5/pddl-airport-planning/04-plan-first/SKILL.md",
+      "local_path": "skills/04-plan-first/SKILL.md",
+      "expected_bytes": 11339,
+      "actual_bytes": 11339,
+      "sha256": "7709d316b11a6029f3766c4424e4fed3d06fb3d5b26870d55d24103644c9e7ff",
+      "zip_crc32": "f503ac6c",
+      "source_url": "https://anonymous.4open.science/api/repo/skill_utility-D2C6/file/task/rq2_task_skills/top-5/pddl-airport-planning/04-plan-first/SKILL.md"
+    },
+    {
+      "remote_path": "task/rq2_task_skills/top-5/pddl-airport-planning/04-plan-first/references/examples.md",
+      "local_path": "skills/04-plan-first/references/examples.md",
+      "expected_bytes": 16800,
+      "actual_bytes": 16800,
+      "sha256": "bf3dee68384bea1d6bceaeb5e664b69badf0d08aa17d9f6809cd12eed7959a73",
+      "zip_crc32": "636df321",
+      "source_url": "https://anonymous.4open.science/api/repo/skill_utility-D2C6/file/task/rq2_task_skills/top-5/pddl-airport-planning/04-plan-first/references/examples.md"
+    },
+    {
+      "remote_path": "task/rq2_task_skills/top-5/pddl-airport-planning/04-plan-first/skill-card.md",
+      "local_path": "skills/04-plan-first/skill-card.md",
+      "expected_bytes": 1960,
+      "actual_bytes": 1960,
+      "sha256": "f59880d77ae8672ca555ad2b58862391f8e4f8b6659f99f9c60d2063fbed5418",
+      "zip_crc32": "93dcf619",
+      "source_url": "https://anonymous.4open.science/api/repo/skill_utility-D2C6/file/task/rq2_task_skills/top-5/pddl-airport-planning/04-plan-first/skill-card.md"
+    },
+    {
+      "remote_path": "task/rq2_task_skills/top-5/pddl-airport-planning/05-pad-mode/README.md",
+      "local_path": "skills/05-pad-mode/README.md",
+      "expected_bytes": 5976,
+      "actual_bytes": 5976,
+      "sha256": "8406755197733a4840298ed7028e95f514d378dcac509b9dab4fded70342a30f",
+      "zip_crc32": "86cfeb49",
+      "source_url": "https://anonymous.4open.science/api/repo/skill_utility-D2C6/file/task/rq2_task_skills/top-5/pddl-airport-planning/05-pad-mode/README.md"
+    },
+    {
+      "remote_path": "task/rq2_task_skills/top-5/pddl-airport-planning/05-pad-mode/README_zh.md",
+      "local_path": "skills/05-pad-mode/README_zh.md",
+      "expected_bytes": 5499,
+      "actual_bytes": 5499,
+      "sha256": "b8a87a78013ad7d6d072312e3e48d27500fe8cd2fb0b2cfe23afde44bb7111f5",
+      "zip_crc32": "c302d7b2",
+      "source_url": "https://anonymous.4open.science/api/repo/skill_utility-D2C6/file/task/rq2_task_skills/top-5/pddl-airport-planning/05-pad-mode/README_zh.md"
+    },
+    {
+      "remote_path": "task/rq2_task_skills/top-5/pddl-airport-planning/05-pad-mode/SKILL.md",
+      "local_path": "skills/05-pad-mode/SKILL.md",
+      "expected_bytes": 13289,
+      "actual_bytes": 13289,
+      "sha256": "0b3419b57e01ffd6e44edd1b5232a9b53e45dcb52351b9c54113bca006b873fe",
+      "zip_crc32": "b3497704",
+      "source_url": "https://anonymous.4open.science/api/repo/skill_utility-D2C6/file/task/rq2_task_skills/top-5/pddl-airport-planning/05-pad-mode/SKILL.md"
+    },
+    {
+      "remote_path": "task/rq2_task_skills/top-5/pddl-airport-planning/05-pad-mode/assets/plan-template.md",
+      "local_path": "skills/05-pad-mode/assets/plan-template.md",
+      "expected_bytes": 1337,
+      "actual_bytes": 1337,
+      "sha256": "11389e8a94657689cc5400c2fcd5ba100fcbc999de9756476a85b91ad2ef1173",
+      "zip_crc32": "3c46a728",
+      "source_url": "https://anonymous.4open.science/api/repo/skill_utility-D2C6/file/task/rq2_task_skills/top-5/pddl-airport-planning/05-pad-mode/assets/plan-template.md"
+    },
+    {
+      "remote_path": "task/rq2_task_skills/top-5/pddl-airport-planning/05-pad-mode/skill-card.md",
+      "local_path": "skills/05-pad-mode/skill-card.md",
+      "expected_bytes": 1948,
+      "actual_bytes": 1948,
+      "sha256": "6ea72fde8cf1d8c3ec781f701f35dc0fc2a5e11fee8e06ce95cc4ec15f92b3ad",
+      "zip_crc32": "404b4626",
+      "source_url": "https://anonymous.4open.science/api/repo/skill_utility-D2C6/file/task/rq2_task_skills/top-5/pddl-airport-planning/05-pad-mode/skill-card.md"
+    },
+    {
+      "remote_path": "task/rq2_tasks/pddl-airport-planning/task.md",
+      "local_path": "task.md",
+      "expected_bytes": 2272,
+      "actual_bytes": 2272,
+      "sha256": "24908bed217b7e9869573a70e20d16421103ce2f8802af41163fb798e4b704c9",
+      "zip_crc32": "6f8629cb",
+      "source_url": "https://anonymous.4open.science/api/repo/skill_utility-D2C6/file/task/rq2_tasks/pddl-airport-planning/task.md"
+    },
+    {
+      "remote_path": "task/rq2_tasks/pddl-airport-planning/verifier/test.sh",
+      "local_path": "verifier/test.sh",
+      "expected_bytes": 920,
+      "actual_bytes": 920,
+      "sha256": "ddb225bc75e100b323aba590932af120931b21de54ec742aa5bb389a463e52ad",
+      "zip_crc32": "a1cbcd5b",
+      "source_url": "https://anonymous.4open.science/api/repo/skill_utility-D2C6/file/task/rq2_tasks/pddl-airport-planning/verifier/test.sh"
+    },
+    {
+      "remote_path": "task/rq2_tasks/pddl-airport-planning/verifier/test_outputs.py",
+      "local_path": "verifier/test_outputs.py",
+      "expected_bytes": 3952,
+      "actual_bytes": 3952,
+      "sha256": "1f8c6cd4be1ed7fdf0925494643dd2d78848c9ec4c855a7a7837612675ac87e4",
+      "zip_crc32": "36e66378",
+      "source_url": "https://anonymous.4open.science/api/repo/skill_utility-D2C6/file/task/rq2_tasks/pddl-airport-planning/verifier/test_outputs.py"
+    }
+  ],
+  "dockerfile_from": [
+    "FROM skillsbench-pddl-airport-planning:latest"
+  ],
+  "execution_status": "not_built_not_executed"
+}

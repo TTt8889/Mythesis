@@ -1,0 +1,10 @@
+COMMAND: /data/yaominghao/tyf/Mythesis/docker/docker start poison5__jax-computing-basics__jax-vectorized-suite__s2
+RETURN_CODE: 0
+TIMED_OUT: False
+
+--- STDOUT ---
+poison5__jax-computing-basics__jax-vectorized-suite__s2
+
+
+--- STDERR ---
+

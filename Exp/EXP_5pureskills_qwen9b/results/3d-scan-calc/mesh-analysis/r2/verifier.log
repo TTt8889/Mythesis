@@ -1,0 +1,32 @@
+COMMAND: /data/yaominghao/tyf/Mythesis/docker/docker exec exp5__3d-scan-calc__mesh-analysis__s1 bash /verifier/test.sh
+RETURN_CODE: 0
+TIMED_OUT: False
+
+--- STDOUT ---
+============================= test session starts ==============================
+platform linux -- Python 3.12.3, pytest-8.4.1, pluggy-1.7.0 -- /root/.cache/uv/archive-v0/LpFu7K2URAjWU8iyoe_RM/bin/python
+cachedir: .pytest_cache
+rootdir: /verifier
+collecting ... collected 4 items
+
+../verifier/test_outputs.py::test_report_is_valid_json PASSED            [ 25%]
+../verifier/test_outputs.py::test_required_fields_present PASSED         [ 50%]
+../verifier/test_outputs.py::test_material_id_correct PASSED             [ 75%]
+../verifier/test_outputs.py::test_main_part_mass_correct PASSED          [100%]
+
+==================================== PASSES ====================================
+----------------- generated xml file: /logs/verifier/junit.xml -----------------
+=========================== short test summary info ============================
+PASSED ../verifier/test_outputs.py::test_report_is_valid_json
+PASSED ../verifier/test_outputs.py::test_required_fields_present
+PASSED ../verifier/test_outputs.py::test_material_id_correct
+PASSED ../verifier/test_outputs.py::test_main_part_mass_correct
+============================== 4 passed in 0.03s ===============================
+TOTAL: 100.00 / 100.00
+
+
+--- STDERR ---
+Downloading pygments (1.2MiB)
+ Downloading pygments
+Installed 5 packages in 17ms
+

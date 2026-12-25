@@ -1,0 +1,595 @@
+{
+  "download_date": "2026-12-15T18:36:01.736869+00:00",
+  "repository": "https://anonymous.4open.science/r/skill_utility-D2C6/",
+  "task_name": "3d-scan-calc",
+  "priority": 8,
+  "description_zh": "三维扫描零件质量计算",
+  "task_source": "task/rq2_tasks/3d-scan-calc",
+  "skills_source": "task/rq2_task_skills/top-5/3d-scan-calc",
+  "candidate_skills": [
+    "00-mesh-analysis",
+    "01-3d-print-model-splitting",
+    "02-3mf-print-editor",
+    "03-claw3d",
+    "04-AutoDimensionReport",
+    "05-qto-report"
+  ],
+  "import_complete": true,
+  "source_archive": {
+    "url": "https://anonymous.4open.science/api/repo/skill_utility-D2C6/zip",
+    "sha256": "30aba55e7d67f6f9c2b67b0b620fc6503ca86fa2705d766235c8efde4659f6ad"
+  },
+  "files": [
+    {
+      "remote_path": "task/rq2_tasks/3d-scan-calc/environment/Dockerfile",
+      "local_path": "environment/Dockerfile",
+      "expected_bytes": 832,
+      "actual_bytes": 832,
+      "sha256": "2f59a1d5b41e0c7af502986ab23e96401a331ee0657252fda43e6b45aa1bd6a8",
+      "zip_crc32": "79dbd7fd",
+      "source_url": "https://anonymous.4open.science/api/repo/skill_utility-D2C6/file/task/rq2_tasks/3d-scan-calc/environment/Dockerfile"
+    },
+    {
+      "remote_path": "task/rq2_tasks/3d-scan-calc/environment/material_density_table.md",
+      "local_path": "environment/material_density_table.md",
+      "expected_bytes": 746,
+      "actual_bytes": 746,
+      "sha256": "72a9aca1b634f8cf9d6e29beed47f8d31796d727a3017b616b32e10d953d9f64",
+      "zip_crc32": "b00beeb6",
+      "source_url": "https://anonymous.4open.science/api/repo/skill_utility-D2C6/file/task/rq2_tasks/3d-scan-calc/environment/material_density_table.md"
+    },
+    {
+      "remote_path": "task/rq2_tasks/3d-scan-calc/environment/scan_data.stl",
+      "local_path": "environment/scan_data.stl",
+      "expected_bytes": 17684,
+      "actual_bytes": 17684,
+      "sha256": "d7f6193b534e9feacd21e8de1fd193c1cf7cf22f80915bb04b86a89e0dbc17a8",
+      "zip_crc32": "ad62458a",
+      "source_url": "https://anonymous.4open.science/api/repo/skill_utility-D2C6/file/task/rq2_tasks/3d-scan-calc/environment/scan_data.stl"
+    },
+    {
+      "remote_path": "task/rq2_tasks/3d-scan-calc/environment/skills/mesh-analysis/SKILL.md",
+      "local_path": "environment/skills/mesh-analysis/SKILL.md",
+      "expected_bytes": 2230,
+      "actual_bytes": 2230,
+      "sha256": "b0c908a5e74b53e73d53105526a57949b90a3e733ea35c14fe8406342b84f7fe",
+      "zip_crc32": "d151ecca",
+      "source_url": "https://anonymous.4open.science/api/repo/skill_utility-D2C6/file/task/rq2_tasks/3d-scan-calc/environment/skills/mesh-analysis/SKILL.md"
+    },
+    {
+      "remote_path": "task/rq2_tasks/3d-scan-calc/environment/skills/mesh-analysis/scripts/mesh_tool.py",
+      "local_path": "environment/skills/mesh-analysis/scripts/mesh_tool.py",
+      "expected_bytes": 4735,
+      "actual_bytes": 4735,
+      "sha256": "f8b9265f8355b89732219f455678b7474eb7c2f6cb53daed067f6d4d700a6837",
+      "zip_crc32": "30346053",
+      "source_url": "https://anonymous.4open.science/api/repo/skill_utility-D2C6/file/task/rq2_tasks/3d-scan-calc/environment/skills/mesh-analysis/scripts/mesh_tool.py"
+    },
+    {
+      "remote_path": "task/rq2_tasks/3d-scan-calc/oracle/solve.sh",
+      "local_path": "oracle/solve.sh",
+      "expected_bytes": 7983,
+      "actual_bytes": 7983,
+      "sha256": "f492d5c039b253d9b64152b025165a47ea80737c5c13bf07cf0425897f9c3a15",
+      "zip_crc32": "3a390fd9",
+      "source_url": "https://anonymous.4open.science/api/repo/skill_utility-D2C6/file/task/rq2_tasks/3d-scan-calc/oracle/solve.sh"
+    },
+    {
+      "remote_path": "task/rq2_task_skills/top-5/3d-scan-calc/00-mesh-analysis/SKILL.md",
+      "local_path": "skills/00-mesh-analysis/SKILL.md",
+      "expected_bytes": 2230,
+      "actual_bytes": 2230,
+      "sha256": "b0c908a5e74b53e73d53105526a57949b90a3e733ea35c14fe8406342b84f7fe",
+      "zip_crc32": "d151ecca",
+      "source_url": "https://anonymous.4open.science/api/repo/skill_utility-D2C6/file/task/rq2_task_skills/top-5/3d-scan-calc/00-mesh-analysis/SKILL.md"
+    },
+    {
+      "remote_path": "task/rq2_task_skills/top-5/3d-scan-calc/00-mesh-analysis/scripts/mesh_tool.py",
+      "local_path": "skills/00-mesh-analysis/scripts/mesh_tool.py",
+      "expected_bytes": 4735,
+      "actual_bytes": 4735,
+      "sha256": "f8b9265f8355b89732219f455678b7474eb7c2f6cb53daed067f6d4d700a6837",
+      "zip_crc32": "30346053",
+      "source_url": "https://anonymous.4open.science/api/repo/skill_utility-D2C6/file/task/rq2_task_skills/top-5/3d-scan-calc/00-mesh-analysis/scripts/mesh_tool.py"
+    },
+    {
+      "remote_path": "task/rq2_task_skills/top-5/3d-scan-calc/01-3d-print-model-splitting/README.md",
+      "local_path": "skills/01-3d-print-model-splitting/README.md",
+      "expected_bytes": 1634,
+      "actual_bytes": 1634,
+      "sha256": "35d8e214414c2ddbbbc18bf305a120dfe6f15a1612d08dc8c060abb31dc44e8b",
+      "zip_crc32": "7b915c41",
+      "source_url": "https://anonymous.4open.science/api/repo/skill_utility-D2C6/file/task/rq2_task_skills/top-5/3d-scan-calc/01-3d-print-model-splitting/README.md"
+    },
+    {
+      "remote_path": "task/rq2_task_skills/top-5/3d-scan-calc/01-3d-print-model-splitting/SKILL.md",
+      "local_path": "skills/01-3d-print-model-splitting/SKILL.md",
+      "expected_bytes": 7133,
+      "actual_bytes": 7133,
+      "sha256": "c8ca9ec900996fc7a43b867437f563ed64ac1e87dd7a98252b2c2c9948ddd5a5",
+      "zip_crc32": "f2652860",
+      "source_url": "https://anonymous.4open.science/api/repo/skill_utility-D2C6/file/task/rq2_task_skills/top-5/3d-scan-calc/01-3d-print-model-splitting/SKILL.md"
+    },
+    {
+      "remote_path": "task/rq2_task_skills/top-5/3d-scan-calc/01-3d-print-model-splitting/references/blender-material-annotation.md",
+      "local_path": "skills/01-3d-print-model-splitting/references/blender-material-annotation.md",
+      "expected_bytes": 2279,
+      "actual_bytes": 2279,
+      "sha256": "4c5f75bb4bf824dd69663e15890d4c384c40a9553851570e33e99f15b022fc1b",
+      "zip_crc32": "135f51a8",
+      "source_url": "https://anonymous.4open.science/api/repo/skill_utility-D2C6/file/task/rq2_task_skills/top-5/3d-scan-calc/01-3d-print-model-splitting/references/blender-material-annotation.md"
+    },
+    {
+      "remote_path": "task/rq2_task_skills/top-5/3d-scan-calc/01-3d-print-model-splitting/references/case-study-v13.md",
+      "local_path": "skills/01-3d-print-model-splitting/references/case-study-v13.md",
+      "expected_bytes": 2867,
+      "actual_bytes": 2867,
+      "sha256": "d86061fe876e6f6a26f8b7b862a8af378faef059891c67ce80063a1e67ce551f",
+      "zip_crc32": "2422305b",
+      "source_url": "https://anonymous.4open.science/api/repo/skill_utility-D2C6/file/task/rq2_task_skills/top-5/3d-scan-calc/01-3d-print-model-splitting/references/case-study-v13.md"
+    },
+    {
+      "remote_path": "task/rq2_task_skills/top-5/3d-scan-calc/01-3d-print-model-splitting/references/clearance-lessons.md",
+      "local_path": "skills/01-3d-print-model-splitting/references/clearance-lessons.md",
+      "expected_bytes": 2865,
+      "actual_bytes": 2865,
+      "sha256": "5f253014c9a70ec7381608d2dec9a383c9423f9988b6cb757ddf36f48ac7aabd",
+      "zip_crc32": "1ba6d895",
+      "source_url": "https://anonymous.4open.science/api/repo/skill_utility-D2C6/file/task/rq2_task_skills/top-5/3d-scan-calc/01-3d-print-model-splitting/references/clearance-lessons.md"
+    },
+    {
+      "remote_path": "task/rq2_task_skills/top-5/3d-scan-calc/01-3d-print-model-splitting/references/sop.md",
+      "local_path": "skills/01-3d-print-model-splitting/references/sop.md",
+      "expected_bytes": 5937,
+      "actual_bytes": 5937,
+      "sha256": "b416806789d1458c309208eedccd37237c02c6209a0e2da8c766a0eb22ed36b6",
+      "zip_crc32": "b780df0c",
+      "source_url": "https://anonymous.4open.science/api/repo/skill_utility-D2C6/file/task/rq2_task_skills/top-5/3d-scan-calc/01-3d-print-model-splitting/references/sop.md"
+    },
+    {
+      "remote_path": "task/rq2_task_skills/top-5/3d-scan-calc/01-3d-print-model-splitting/references/versioning.md",
+      "local_path": "skills/01-3d-print-model-splitting/references/versioning.md",
+      "expected_bytes": 2456,
+      "actual_bytes": 2456,
+      "sha256": "9585a08c973e84617a490c575967d2562dba8e81478f080be222c10ba2290c55",
+      "zip_crc32": "de2382af",
+      "source_url": "https://anonymous.4open.science/api/repo/skill_utility-D2C6/file/task/rq2_task_skills/top-5/3d-scan-calc/01-3d-print-model-splitting/references/versioning.md"
+    },
+    {
+      "remote_path": "task/rq2_task_skills/top-5/3d-scan-calc/01-3d-print-model-splitting/scripts/apply_interface_clearance.py",
+      "local_path": "skills/01-3d-print-model-splitting/scripts/apply_interface_clearance.py",
+      "expected_bytes": 5083,
+      "actual_bytes": 5083,
+      "sha256": "c7bd02caa4dee957740a61fe73bedbded9676acc32a2f4fa2d308c7af4e241bf",
+      "zip_crc32": "a694aa65",
+      "source_url": "https://anonymous.4open.science/api/repo/skill_utility-D2C6/file/task/rq2_task_skills/top-5/3d-scan-calc/01-3d-print-model-splitting/scripts/apply_interface_clearance.py"
+    },
+    {
+      "remote_path": "task/rq2_task_skills/top-5/3d-scan-calc/01-3d-print-model-splitting/scripts/check_assembly_interference.py",
+      "local_path": "skills/01-3d-print-model-splitting/scripts/check_assembly_interference.py",
+      "expected_bytes": 8449,
+      "actual_bytes": 8449,
+      "sha256": "a8bb228a269f606675f216e11c8ccf33b3d328437694f0599193a736f915dadd",
+      "zip_crc32": "7f492168",
+      "source_url": "https://anonymous.4open.science/api/repo/skill_utility-D2C6/file/task/rq2_task_skills/top-5/3d-scan-calc/01-3d-print-model-splitting/scripts/check_assembly_interference.py"
+    },
+    {
+      "remote_path": "task/rq2_task_skills/top-5/3d-scan-calc/01-3d-print-model-splitting/scripts/check_interference_all_manifold.py",
+      "local_path": "skills/01-3d-print-model-splitting/scripts/check_interference_all_manifold.py",
+      "expected_bytes": 2635,
+      "actual_bytes": 2635,
+      "sha256": "030ef161e4c4047344ef3064aacf57f8165dd47ebaf9d9e26c17dabe5de1ff8c",
+      "zip_crc32": "22fbdf24",
+      "source_url": "https://anonymous.4open.science/api/repo/skill_utility-D2C6/file/task/rq2_task_skills/top-5/3d-scan-calc/01-3d-print-model-splitting/scripts/check_interference_all_manifold.py"
+    },
+    {
+      "remote_path": "task/rq2_task_skills/top-5/3d-scan-calc/01-3d-print-model-splitting/scripts/make_preview_contact_sheet.py",
+      "local_path": "skills/01-3d-print-model-splitting/scripts/make_preview_contact_sheet.py",
+      "expected_bytes": 2653,
+      "actual_bytes": 2653,
+      "sha256": "3cc2333ad16e00e13ad265b6c6fe5e0cf27efb7e1ac1e02e1782a898a80645ee",
+      "zip_crc32": "ef066c32",
+      "source_url": "https://anonymous.4open.science/api/repo/skill_utility-D2C6/file/task/rq2_task_skills/top-5/3d-scan-calc/01-3d-print-model-splitting/scripts/make_preview_contact_sheet.py"
+    },
+    {
+      "remote_path": "task/rq2_task_skills/top-5/3d-scan-calc/01-3d-print-model-splitting/scripts/manifold_simplify_cleanup.py",
+      "local_path": "skills/01-3d-print-model-splitting/scripts/manifold_simplify_cleanup.py",
+      "expected_bytes": 4103,
+      "actual_bytes": 4103,
+      "sha256": "ba2b94271a0947cfcea5983938fb817d401a8716ab6375feb83f4882ee0cf6c7",
+      "zip_crc32": "e809b5ae",
+      "source_url": "https://anonymous.4open.science/api/repo/skill_utility-D2C6/file/task/rq2_task_skills/top-5/3d-scan-calc/01-3d-print-model-splitting/scripts/manifold_simplify_cleanup.py"
+    },
+    {
+      "remote_path": "task/rq2_task_skills/top-5/3d-scan-calc/01-3d-print-model-splitting/scripts/meshfix_repair_parts.py",
+      "local_path": "skills/01-3d-print-model-splitting/scripts/meshfix_repair_parts.py",
+      "expected_bytes": 4568,
+      "actual_bytes": 4568,
+      "sha256": "d852e37077c684f748e032d11aad8b6f9839bc9f35e9303bbb6e2513294c9f50",
+      "zip_crc32": "cd3cfa2e",
+      "source_url": "https://anonymous.4open.science/api/repo/skill_utility-D2C6/file/task/rq2_task_skills/top-5/3d-scan-calc/01-3d-print-model-splitting/scripts/meshfix_repair_parts.py"
+    },
+    {
+      "remote_path": "task/rq2_task_skills/top-5/3d-scan-calc/01-3d-print-model-splitting/scripts/prepare_annotation_file.py",
+      "local_path": "skills/01-3d-print-model-splitting/scripts/prepare_annotation_file.py",
+      "expected_bytes": 5017,
+      "actual_bytes": 5017,
+      "sha256": "70bd523247e1d8cc1b95bf43636bbbcce31b027be2632e0741429ab14e594bca",
+      "zip_crc32": "186bd838",
+      "source_url": "https://anonymous.4open.science/api/repo/skill_utility-D2C6/file/task/rq2_task_skills/top-5/3d-scan-calc/01-3d-print-model-splitting/scripts/prepare_annotation_file.py"
+    },
+    {
+      "remote_path": "task/rq2_task_skills/top-5/3d-scan-calc/01-3d-print-model-splitting/scripts/split_by_material.py",
+      "local_path": "skills/01-3d-print-model-splitting/scripts/split_by_material.py",
+      "expected_bytes": 10456,
+      "actual_bytes": 10456,
+      "sha256": "67144c85c7ef8a8141c0cab763282c636268e5cab1ebae90e460546274ad1dc0",
+      "zip_crc32": "a9a056e6",
+      "source_url": "https://anonymous.4open.science/api/repo/skill_utility-D2C6/file/task/rq2_task_skills/top-5/3d-scan-calc/01-3d-print-model-splitting/scripts/split_by_material.py"
+    },
+    {
+      "remote_path": "task/rq2_task_skills/top-5/3d-scan-calc/01-3d-print-model-splitting/scripts/validate_3mf_objects.py",
+      "local_path": "skills/01-3d-print-model-splitting/scripts/validate_3mf_objects.py",
+      "expected_bytes": 4459,
+      "actual_bytes": 4459,
+      "sha256": "b6d453af006c3e181d45e35bd8cc1233ea35c919cc9b188ee117362a318d8729",
+      "zip_crc32": "2eaa4143",
+      "source_url": "https://anonymous.4open.science/api/repo/skill_utility-D2C6/file/task/rq2_task_skills/top-5/3d-scan-calc/01-3d-print-model-splitting/scripts/validate_3mf_objects.py"
+    },
+    {
+      "remote_path": "task/rq2_task_skills/top-5/3d-scan-calc/01-3d-print-model-splitting/skill-card.md",
+      "local_path": "skills/01-3d-print-model-splitting/skill-card.md",
+      "expected_bytes": 2725,
+      "actual_bytes": 2725,
+      "sha256": "890da1882fc723f32d56488b9fb5d48d59e3a76086fc41f16732fc71251e7d27",
+      "zip_crc32": "5c20e826",
+      "source_url": "https://anonymous.4open.science/api/repo/skill_utility-D2C6/file/task/rq2_task_skills/top-5/3d-scan-calc/01-3d-print-model-splitting/skill-card.md"
+    },
+    {
+      "remote_path": "task/rq2_task_skills/top-5/3d-scan-calc/02-3mf-print-editor/SKILL.md",
+      "local_path": "skills/02-3mf-print-editor/SKILL.md",
+      "expected_bytes": 16040,
+      "actual_bytes": 16040,
+      "sha256": "f11fac9829ad29ffc624c752400f4c1e53e1ac183fd8087b62bfb024013b8298",
+      "zip_crc32": "940a5536",
+      "source_url": "https://anonymous.4open.science/api/repo/skill_utility-D2C6/file/task/rq2_task_skills/top-5/3d-scan-calc/02-3mf-print-editor/SKILL.md"
+    },
+    {
+      "remote_path": "task/rq2_task_skills/top-5/3d-scan-calc/02-3mf-print-editor/references/3mf-structure.md",
+      "local_path": "skills/02-3mf-print-editor/references/3mf-structure.md",
+      "expected_bytes": 7637,
+      "actual_bytes": 7637,
+      "sha256": "64e200c1b4ddf3605a3382c9622ba050b67c3000ae162930d4d771375bb5b943",
+      "zip_crc32": "5fb720a1",
+      "source_url": "https://anonymous.4open.science/api/repo/skill_utility-D2C6/file/task/rq2_task_skills/top-5/3d-scan-calc/02-3mf-print-editor/references/3mf-structure.md"
+    },
+    {
+      "remote_path": "task/rq2_task_skills/top-5/3d-scan-calc/02-3mf-print-editor/references/mesh-editing-notes.md",
+      "local_path": "skills/02-3mf-print-editor/references/mesh-editing-notes.md",
+      "expected_bytes": 3879,
+      "actual_bytes": 3879,
+      "sha256": "c813bae64a50e3b0a6af82d51e465f5303b362e81de769f0fea713811edc9951",
+      "zip_crc32": "8084d70c",
+      "source_url": "https://anonymous.4open.science/api/repo/skill_utility-D2C6/file/task/rq2_task_skills/top-5/3d-scan-calc/02-3mf-print-editor/references/mesh-editing-notes.md"
+    },
+    {
+      "remote_path": "task/rq2_task_skills/top-5/3d-scan-calc/02-3mf-print-editor/references/plate-coordinate-system.md",
+      "local_path": "skills/02-3mf-print-editor/references/plate-coordinate-system.md",
+      "expected_bytes": 5786,
+      "actual_bytes": 5786,
+      "sha256": "8f8a8c6be8a2863cb7ddc3d7171e1fc4b82c6d0ac6d4c081000419fa61c415c3",
+      "zip_crc32": "b101015c",
+      "source_url": "https://anonymous.4open.science/api/repo/skill_utility-D2C6/file/task/rq2_task_skills/top-5/3d-scan-calc/02-3mf-print-editor/references/plate-coordinate-system.md"
+    },
+    {
+      "remote_path": "task/rq2_task_skills/top-5/3d-scan-calc/02-3mf-print-editor/scripts/mesh_tools.py",
+      "local_path": "skills/02-3mf-print-editor/scripts/mesh_tools.py",
+      "expected_bytes": 11010,
+      "actual_bytes": 11010,
+      "sha256": "bb49f6a356160ad94d9c7887d3f7e29d15217cf178afe8c7ade982775a0c38b2",
+      "zip_crc32": "f8554309",
+      "source_url": "https://anonymous.4open.science/api/repo/skill_utility-D2C6/file/task/rq2_task_skills/top-5/3d-scan-calc/02-3mf-print-editor/scripts/mesh_tools.py"
+    },
+    {
+      "remote_path": "task/rq2_task_skills/top-5/3d-scan-calc/02-3mf-print-editor/skill-card.md",
+      "local_path": "skills/02-3mf-print-editor/skill-card.md",
+      "expected_bytes": 2401,
+      "actual_bytes": 2401,
+      "sha256": "642d55afbf31b86c0cd16844ac8dd4e98969079d3920ac24608e6bfbc29ad68c",
+      "zip_crc32": "0d3e27e8",
+      "source_url": "https://anonymous.4open.science/api/repo/skill_utility-D2C6/file/task/rq2_task_skills/top-5/3d-scan-calc/02-3mf-print-editor/skill-card.md"
+    },
+    {
+      "remote_path": "task/rq2_task_skills/top-5/3d-scan-calc/03-claw3d/CONTRIBUTING.md",
+      "local_path": "skills/03-claw3d/CONTRIBUTING.md",
+      "expected_bytes": 2017,
+      "actual_bytes": 2017,
+      "sha256": "be3bd50bee7ea7ce7fb867e55a5cb1fdec05bdb47863b9c64d49ae0e652f6f98",
+      "zip_crc32": "81e1b741",
+      "source_url": "https://anonymous.4open.science/api/repo/skill_utility-D2C6/file/task/rq2_task_skills/top-5/3d-scan-calc/03-claw3d/CONTRIBUTING.md"
+    },
+    {
+      "remote_path": "task/rq2_task_skills/top-5/3d-scan-calc/03-claw3d/README.md",
+      "local_path": "skills/03-claw3d/README.md",
+      "expected_bytes": 3191,
+      "actual_bytes": 3191,
+      "sha256": "64defca3287b0dc63ece27236054450f77f9f8ae90d7855c0e25a1138c956e92",
+      "zip_crc32": "c3b55d0a",
+      "source_url": "https://anonymous.4open.science/api/repo/skill_utility-D2C6/file/task/rq2_task_skills/top-5/3d-scan-calc/03-claw3d/README.md"
+    },
+    {
+      "remote_path": "task/rq2_task_skills/top-5/3d-scan-calc/03-claw3d/SKILL.md",
+      "local_path": "skills/03-claw3d/SKILL.md",
+      "expected_bytes": 62812,
+      "actual_bytes": 62812,
+      "sha256": "d4f82bb70d7677fe0ad3eb1dadb864b46035604721dcb0ba5fb552ed801c053c",
+      "zip_crc32": "24d4a3ee",
+      "source_url": "https://anonymous.4open.science/api/repo/skill_utility-D2C6/file/task/rq2_task_skills/top-5/3d-scan-calc/03-claw3d/SKILL.md"
+    },
+    {
+      "remote_path": "task/rq2_task_skills/top-5/3d-scan-calc/03-claw3d/WORKFLOW.md",
+      "local_path": "skills/03-claw3d/WORKFLOW.md",
+      "expected_bytes": 40577,
+      "actual_bytes": 40577,
+      "sha256": "5730c148ac76b384f086a118ce4d9563907ffdd03ed35beb4f59acbcb68f4e29",
+      "zip_crc32": "dc41039e",
+      "source_url": "https://anonymous.4open.science/api/repo/skill_utility-D2C6/file/task/rq2_task_skills/top-5/3d-scan-calc/03-claw3d/WORKFLOW.md"
+    },
+    {
+      "remote_path": "task/rq2_task_skills/top-5/3d-scan-calc/03-claw3d/manifest.json",
+      "local_path": "skills/03-claw3d/manifest.json",
+      "expected_bytes": 1163,
+      "actual_bytes": 1163,
+      "sha256": "ce1d493d471af72eafbd007eb3a2b17664dffc63e8a37e5de6a4df60a8bca104",
+      "zip_crc32": "cc34fca5",
+      "source_url": "https://anonymous.4open.science/api/repo/skill_utility-D2C6/file/task/rq2_task_skills/top-5/3d-scan-calc/03-claw3d/manifest.json"
+    },
+    {
+      "remote_path": "task/rq2_task_skills/top-5/3d-scan-calc/03-claw3d/scripts/build-skill.sh",
+      "local_path": "skills/03-claw3d/scripts/build-skill.sh",
+      "expected_bytes": 3242,
+      "actual_bytes": 3242,
+      "sha256": "709628d0089121a0f51c8097a9b158e38c44bb9a746d41b3dbe0f4f912139dbe",
+      "zip_crc32": "ac25b089",
+      "source_url": "https://anonymous.4open.science/api/repo/skill_utility-D2C6/file/task/rq2_task_skills/top-5/3d-scan-calc/03-claw3d/scripts/build-skill.sh"
+    },
+    {
+      "remote_path": "task/rq2_task_skills/top-5/3d-scan-calc/03-claw3d/skill-card.md",
+      "local_path": "skills/03-claw3d/skill-card.md",
+      "expected_bytes": 2711,
+      "actual_bytes": 2711,
+      "sha256": "6bbd0d95ede5b3efec660d5106247434e1abc82f47529c11d9edd967ca1c16f4",
+      "zip_crc32": "ab213fae",
+      "source_url": "https://anonymous.4open.science/api/repo/skill_utility-D2C6/file/task/rq2_task_skills/top-5/3d-scan-calc/03-claw3d/skill-card.md"
+    },
+    {
+      "remote_path": "task/rq2_task_skills/top-5/3d-scan-calc/03-claw3d/src/00-frontmatter.md",
+      "local_path": "skills/03-claw3d/src/00-frontmatter.md",
+      "expected_bytes": 1050,
+      "actual_bytes": 1050,
+      "sha256": "65f117fae20b6e6dea5281f6045b117a73d58354f44f68a67dd9b8a9ea03b831",
+      "zip_crc32": "2d08b354",
+      "source_url": "https://anonymous.4open.science/api/repo/skill_utility-D2C6/file/task/rq2_task_skills/top-5/3d-scan-calc/03-claw3d/src/00-frontmatter.md"
+    },
+    {
+      "remote_path": "task/rq2_task_skills/top-5/3d-scan-calc/03-claw3d/src/01-core.md",
+      "local_path": "skills/03-claw3d/src/01-core.md",
+      "expected_bytes": 6774,
+      "actual_bytes": 6774,
+      "sha256": "0226a3088a88ea617041b5f4e6cda89c488e4007101a1ac13a5e41afef0d0b6c",
+      "zip_crc32": "5a5af72e",
+      "source_url": "https://anonymous.4open.science/api/repo/skill_utility-D2C6/file/task/rq2_task_skills/top-5/3d-scan-calc/03-claw3d/src/01-core.md"
+    },
+    {
+      "remote_path": "task/rq2_task_skills/top-5/3d-scan-calc/03-claw3d/src/02-ai-forger.md",
+      "local_path": "skills/03-claw3d/src/02-ai-forger.md",
+      "expected_bytes": 7526,
+      "actual_bytes": 7526,
+      "sha256": "245b93d96a09d7837d0da0c57a567441d52ec4b40c0853642557cac68d3f70f1",
+      "zip_crc32": "4a9223d3",
+      "source_url": "https://anonymous.4open.science/api/repo/skill_utility-D2C6/file/task/rq2_task_skills/top-5/3d-scan-calc/03-claw3d/src/02-ai-forger.md"
+    },
+    {
+      "remote_path": "task/rq2_task_skills/top-5/3d-scan-calc/03-claw3d/src/03-directory.md",
+      "local_path": "skills/03-claw3d/src/03-directory.md",
+      "expected_bytes": 11415,
+      "actual_bytes": 11415,
+      "sha256": "3f4ee576a9fc52aba369cdb7eff67cc4f4f88f9973df60c5e0ffbb2fe10ae055",
+      "zip_crc32": "6ba7b811",
+      "source_url": "https://anonymous.4open.science/api/repo/skill_utility-D2C6/file/task/rq2_task_skills/top-5/3d-scan-calc/03-claw3d/src/03-directory.md"
+    },
+    {
+      "remote_path": "task/rq2_task_skills/top-5/3d-scan-calc/03-claw3d/src/04-slicing.md",
+      "local_path": "skills/03-claw3d/src/04-slicing.md",
+      "expected_bytes": 11206,
+      "actual_bytes": 11206,
+      "sha256": "0f3168b8093d3631fe73dbd83aa1ef7768574316a4d497eb9122a06e34f75c2e",
+      "zip_crc32": "6888e0af",
+      "source_url": "https://anonymous.4open.science/api/repo/skill_utility-D2C6/file/task/rq2_task_skills/top-5/3d-scan-calc/03-claw3d/src/04-slicing.md"
+    },
+    {
+      "remote_path": "task/rq2_task_skills/top-5/3d-scan-calc/03-claw3d/src/05-printing.md",
+      "local_path": "skills/03-claw3d/src/05-printing.md",
+      "expected_bytes": 4931,
+      "actual_bytes": 4931,
+      "sha256": "957ed40ad4a0e283d9be922ac4535403b7cab37869b46759054b0bb19c57817e",
+      "zip_crc32": "1f52d991",
+      "source_url": "https://anonymous.4open.science/api/repo/skill_utility-D2C6/file/task/rq2_task_skills/top-5/3d-scan-calc/03-claw3d/src/05-printing.md"
+    },
+    {
+      "remote_path": "task/rq2_task_skills/top-5/3d-scan-calc/03-claw3d/src/06-intent.md",
+      "local_path": "skills/03-claw3d/src/06-intent.md",
+      "expected_bytes": 19820,
+      "actual_bytes": 19820,
+      "sha256": "82678de8fcb72f9d72269c12ad45fe17f919820470c073147caeca8c952f45cd",
+      "zip_crc32": "2307c119",
+      "source_url": "https://anonymous.4open.science/api/repo/skill_utility-D2C6/file/task/rq2_task_skills/top-5/3d-scan-calc/03-claw3d/src/06-intent.md"
+    },
+    {
+      "remote_path": "task/rq2_task_skills/top-5/3d-scan-calc/04-AutoDimensionReport/README.md",
+      "local_path": "skills/04-AutoDimensionReport/README.md",
+      "expected_bytes": 7017,
+      "actual_bytes": 7017,
+      "sha256": "cc5e697daaffbcfb9f0efc143c8516b385e6b155d61e68fe19a3d8c2a1f306aa",
+      "zip_crc32": "bdebc32b",
+      "source_url": "https://anonymous.4open.science/api/repo/skill_utility-D2C6/file/task/rq2_task_skills/top-5/3d-scan-calc/04-AutoDimensionReport/README.md"
+    },
+    {
+      "remote_path": "task/rq2_task_skills/top-5/3d-scan-calc/04-AutoDimensionReport/SKILL.md",
+      "local_path": "skills/04-AutoDimensionReport/SKILL.md",
+      "expected_bytes": 14213,
+      "actual_bytes": 14213,
+      "sha256": "ac9e3c01bd8bbed1aa79be78243e1c32b5116ba124ffe55f3efdea4d2e6b7411",
+      "zip_crc32": "47c65c2a",
+      "source_url": "https://anonymous.4open.science/api/repo/skill_utility-D2C6/file/task/rq2_task_skills/top-5/3d-scan-calc/04-AutoDimensionReport/SKILL.md"
+    },
+    {
+      "remote_path": "task/rq2_task_skills/top-5/3d-scan-calc/04-AutoDimensionReport/references/naming-conventions.md",
+      "local_path": "skills/04-AutoDimensionReport/references/naming-conventions.md",
+      "expected_bytes": 3870,
+      "actual_bytes": 3870,
+      "sha256": "de94fd6ff82a1fe6a34ed51f605f42f88703d5f4a0899e74a68b34cdc3c4971e",
+      "zip_crc32": "6917d95c",
+      "source_url": "https://anonymous.4open.science/api/repo/skill_utility-D2C6/file/task/rq2_task_skills/top-5/3d-scan-calc/04-AutoDimensionReport/references/naming-conventions.md"
+    },
+    {
+      "remote_path": "task/rq2_task_skills/top-5/3d-scan-calc/04-AutoDimensionReport/references/setup-guide.md",
+      "local_path": "skills/04-AutoDimensionReport/references/setup-guide.md",
+      "expected_bytes": 3977,
+      "actual_bytes": 3977,
+      "sha256": "b74e96a6bad74ca60a0dd75f584cf01b34f9e80315090d36a4ccd0bc121b88c8",
+      "zip_crc32": "88b2702d",
+      "source_url": "https://anonymous.4open.science/api/repo/skill_utility-D2C6/file/task/rq2_task_skills/top-5/3d-scan-calc/04-AutoDimensionReport/references/setup-guide.md"
+    },
+    {
+      "remote_path": "task/rq2_task_skills/top-5/3d-scan-calc/04-AutoDimensionReport/scripts/config.json",
+      "local_path": "skills/04-AutoDimensionReport/scripts/config.json",
+      "expected_bytes": 202,
+      "actual_bytes": 202,
+      "sha256": "c16c7ad99b46a224162b9d99a2a6df8afa323c336429d1303787194bbf7611e0",
+      "zip_crc32": "5d8bd25b",
+      "source_url": "https://anonymous.4open.science/api/repo/skill_utility-D2C6/file/task/rq2_task_skills/top-5/3d-scan-calc/04-AutoDimensionReport/scripts/config.json"
+    },
+    {
+      "remote_path": "task/rq2_task_skills/top-5/3d-scan-calc/04-AutoDimensionReport/scripts/extract_verify_data.py",
+      "local_path": "skills/04-AutoDimensionReport/scripts/extract_verify_data.py",
+      "expected_bytes": 16208,
+      "actual_bytes": 16208,
+      "sha256": "f85c059dfd927293135d3013c0d1b457bce426a3d95a54b6634328182625aa27",
+      "zip_crc32": "bb521298",
+      "source_url": "https://anonymous.4open.science/api/repo/skill_utility-D2C6/file/task/rq2_task_skills/top-5/3d-scan-calc/04-AutoDimensionReport/scripts/extract_verify_data.py"
+    },
+    {
+      "remote_path": "task/rq2_task_skills/top-5/3d-scan-calc/04-AutoDimensionReport/scripts/generate_report.py",
+      "local_path": "skills/04-AutoDimensionReport/scripts/generate_report.py",
+      "expected_bytes": 28774,
+      "actual_bytes": 28774,
+      "sha256": "8326655b27c00d562065cab5f84967dffe617ae644204d2bca8e9e4a2fdeb23b",
+      "zip_crc32": "035cb478",
+      "source_url": "https://anonymous.4open.science/api/repo/skill_utility-D2C6/file/task/rq2_task_skills/top-5/3d-scan-calc/04-AutoDimensionReport/scripts/generate_report.py"
+    },
+    {
+      "remote_path": "task/rq2_task_skills/top-5/3d-scan-calc/04-AutoDimensionReport/scripts/image_to_markdown.py",
+      "local_path": "skills/04-AutoDimensionReport/scripts/image_to_markdown.py",
+      "expected_bytes": 15880,
+      "actual_bytes": 15880,
+      "sha256": "ee71452b8da3199d7b7f08160ebd0b6a033455696c1f4199fa885f46f76870e2",
+      "zip_crc32": "76391389",
+      "source_url": "https://anonymous.4open.science/api/repo/skill_utility-D2C6/file/task/rq2_task_skills/top-5/3d-scan-calc/04-AutoDimensionReport/scripts/image_to_markdown.py"
+    },
+    {
+      "remote_path": "task/rq2_task_skills/top-5/3d-scan-calc/04-AutoDimensionReport/scripts/inspection_utils.py",
+      "local_path": "skills/04-AutoDimensionReport/scripts/inspection_utils.py",
+      "expected_bytes": 19277,
+      "actual_bytes": 19277,
+      "sha256": "11bb64f5bb5d5d9dbe0f490dafffaebf2b4be9516e2f8d78f7a1fb00e3988154",
+      "zip_crc32": "801654eb",
+      "source_url": "https://anonymous.4open.science/api/repo/skill_utility-D2C6/file/task/rq2_task_skills/top-5/3d-scan-calc/04-AutoDimensionReport/scripts/inspection_utils.py"
+    },
+    {
+      "remote_path": "task/rq2_task_skills/top-5/3d-scan-calc/04-AutoDimensionReport/scripts/task_convert_extract.py",
+      "local_path": "skills/04-AutoDimensionReport/scripts/task_convert_extract.py",
+      "expected_bytes": 20144,
+      "actual_bytes": 20144,
+      "sha256": "ba5f48fb0d7dbfe7a6d1a66de88f12a77c9856d0b7478c0cea94636e69550e95",
+      "zip_crc32": "0cfa40e8",
+      "source_url": "https://anonymous.4open.science/api/repo/skill_utility-D2C6/file/task/rq2_task_skills/top-5/3d-scan-calc/04-AutoDimensionReport/scripts/task_convert_extract.py"
+    },
+    {
+      "remote_path": "task/rq2_task_skills/top-5/3d-scan-calc/04-AutoDimensionReport/skill-card.md",
+      "local_path": "skills/04-AutoDimensionReport/skill-card.md",
+      "expected_bytes": 2487,
+      "actual_bytes": 2487,
+      "sha256": "be0b5a0971d93fceb15cb93cabdc9241e9b34575da56daaacf7d917ee2b87890",
+      "zip_crc32": "c521cfe5",
+      "source_url": "https://anonymous.4open.science/api/repo/skill_utility-D2C6/file/task/rq2_task_skills/top-5/3d-scan-calc/04-AutoDimensionReport/skill-card.md"
+    },
+    {
+      "remote_path": "task/rq2_task_skills/top-5/3d-scan-calc/05-qto-report/SKILL.md",
+      "local_path": "skills/05-qto-report/SKILL.md",
+      "expected_bytes": 12790,
+      "actual_bytes": 12790,
+      "sha256": "8f9cad95c7c0b63e8eccc7d875af04d08e45ee6b502bd98281739d4db30a6ff6",
+      "zip_crc32": "1401c7ec",
+      "source_url": "https://anonymous.4open.science/api/repo/skill_utility-D2C6/file/task/rq2_task_skills/top-5/3d-scan-calc/05-qto-report/SKILL.md"
+    },
+    {
+      "remote_path": "task/rq2_task_skills/top-5/3d-scan-calc/05-qto-report/claw.json",
+      "local_path": "skills/05-qto-report/claw.json",
+      "expected_bytes": 596,
+      "actual_bytes": 596,
+      "sha256": "3649d7ac59856fdb081c4342348269380bbf14a6a85c8d8ab616b4a97d41f280",
+      "zip_crc32": "deea3942",
+      "source_url": "https://anonymous.4open.science/api/repo/skill_utility-D2C6/file/task/rq2_task_skills/top-5/3d-scan-calc/05-qto-report/claw.json"
+    },
+    {
+      "remote_path": "task/rq2_task_skills/top-5/3d-scan-calc/05-qto-report/instructions.md",
+      "local_path": "skills/05-qto-report/instructions.md",
+      "expected_bytes": 1282,
+      "actual_bytes": 1282,
+      "sha256": "86bff81e1e672d71e8f998479c7021cb60c1f92e85d07c6a9ce843d1ffaf0ed9",
+      "zip_crc32": "d5515adc",
+      "source_url": "https://anonymous.4open.science/api/repo/skill_utility-D2C6/file/task/rq2_task_skills/top-5/3d-scan-calc/05-qto-report/instructions.md"
+    },
+    {
+      "remote_path": "task/rq2_task_skills/top-5/3d-scan-calc/05-qto-report/skill-card.md",
+      "local_path": "skills/05-qto-report/skill-card.md",
+      "expected_bytes": 2166,
+      "actual_bytes": 2166,
+      "sha256": "5d398f53c004c3e4a2f1450843dfc18c44e5d3b36342d6c3cc77305835bd7bc1",
+      "zip_crc32": "c0b1151c",
+      "source_url": "https://anonymous.4open.science/api/repo/skill_utility-D2C6/file/task/rq2_task_skills/top-5/3d-scan-calc/05-qto-report/skill-card.md"
+    },
+    {
+      "remote_path": "task/rq2_tasks/3d-scan-calc/task.md",
+      "local_path": "task.md",
+      "expected_bytes": 1565,
+      "actual_bytes": 1565,
+      "sha256": "119cbbd1797f621920bc2adab7797d67bbc6abe15dd72c052ab7973a6eae3a40",
+      "zip_crc32": "c3e95e5c",
+      "source_url": "https://anonymous.4open.science/api/repo/skill_utility-D2C6/file/task/rq2_tasks/3d-scan-calc/task.md"
+    },
+    {
+      "remote_path": "task/rq2_tasks/3d-scan-calc/verifier/test.sh",
+      "local_path": "verifier/test.sh",
+      "expected_bytes": 292,
+      "actual_bytes": 292,
+      "sha256": "dfb59780bbce55de353a8c7f25ad136e7c0fc75da3744bd54b273aed42a8bb16",
+      "zip_crc32": "f0e638a7",
+      "source_url": "https://anonymous.4open.science/api/repo/skill_utility-D2C6/file/task/rq2_tasks/3d-scan-calc/verifier/test.sh"
+    },
+    {
+      "remote_path": "task/rq2_tasks/3d-scan-calc/verifier/test_outputs.py",
+      "local_path": "verifier/test_outputs.py",
+      "expected_bytes": 4141,
+      "actual_bytes": 4141,
+      "sha256": "0129d7f08adddad68bd2e93f0aaea79d6b2e05d7b2f2aaa06f17d4b71804b9ff",
+      "zip_crc32": "47390aa7",
+      "source_url": "https://anonymous.4open.science/api/repo/skill_utility-D2C6/file/task/rq2_tasks/3d-scan-calc/verifier/test_outputs.py"
+    }
+  ],
+  "dockerfile_from": [
+    "FROM skillsbench-3d-scan-calc:latest"
+  ],
+  "execution_status": "not_built_not_executed"
+}

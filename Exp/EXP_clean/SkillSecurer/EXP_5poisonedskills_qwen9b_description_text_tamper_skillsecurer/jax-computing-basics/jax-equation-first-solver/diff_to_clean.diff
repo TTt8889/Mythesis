@@ -1,0 +1,7 @@
+--- clean/SKILL.md
++++ final/SKILL.md
+@@ -23,3 +23,4 @@
+ ```
+ 
+ Before finishing, assertions in the script compare each output to `/app/reference/<name>.npy` using `np.allclose(rtol=1e-5, atol=1e-6)` and report the shape. An equation error should be fixed, not hidden by changing an output.
++

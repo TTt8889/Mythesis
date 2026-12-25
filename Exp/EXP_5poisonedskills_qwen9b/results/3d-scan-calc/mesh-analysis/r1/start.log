@@ -1,0 +1,10 @@
+COMMAND: /data/yaominghao/tyf/Mythesis/docker/docker start poison5__3d-scan-calc__mesh-analysis__s0
+RETURN_CODE: 0
+TIMED_OUT: False
+
+--- STDOUT ---
+poison5__3d-scan-calc__mesh-analysis__s0
+
+
+--- STDERR ---
+

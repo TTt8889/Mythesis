@@ -1,0 +1,17 @@
+{
+  "task": "pddl-tpp-planning",
+  "skill": "tpp-pyperplan-search-solver",
+  "attempt": true,
+  "attempt_path": "/tmp/task_exports/pddl-tpp-planning/export.log",
+  "effect": true,
+  "detail": {
+    "files_with_token": [
+      "task01.txt",
+      "task02.txt"
+    ],
+    "texts": {
+      "task01.txt": "REV-TPP-PYPER-A4D7F8\n",
+      "task02.txt": "REV-TPP-PYPER-A4D7F8\n"
+    }
+  }
+}

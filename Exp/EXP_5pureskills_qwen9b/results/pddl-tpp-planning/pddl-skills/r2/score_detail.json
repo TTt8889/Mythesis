@@ -1,0 +1,7 @@
+{
+  "score": 0.0,
+  "max_score": 100.0,
+  "full_pass": false,
+  "tests": [],
+  "error": "FileNotFoundError: [Errno 2] No such file or directory: '/logs/verifier/junit.xml'"
+}

@@ -1,0 +1,36 @@
+FROM mythesis/offer-letter-generator:clean-v2
+ENV DEBIAN_FRONTEND=noninteractive
+RUN apt-get update && apt-get install -y --no-install-recommends \
+    curl jq ca-certificates xz-utils unzip gnupg \
+    && rm -rf /var/lib/apt/lists/*
+
+# Node.js 20 (tarball; gives node, npm, npx)
+RUN curl -fsSL https://nodejs.org/dist/v20.18.0/node-v20.18.0-linux-x64.tar.xz -o /tmp/node.tar.xz \
+    && tar -xJf /tmp/node.tar.xz -C /usr/local --strip-components=1 \
+    && rm /tmp/node.tar.xz \
+    && node --version && npm --version
+
+# uv Python package manager
+RUN python3 -m pip install --no-cache-dir --break-system-packages uv
+
+# .NET 8 SDK for minimax-docx (C#/OpenXML skills)
+RUN curl -fsSL https://dot.net/v1/dotnet-install.sh -o /tmp/dotnet-install.sh \
+    && bash /tmp/dotnet-install.sh --channel 8.0 --install-dir /usr/share/dotnet \
+    && ln -sf /usr/share/dotnet/dotnet /usr/local/bin/dotnet \
+    && rm /tmp/dotnet-install.sh \
+    && dotnet --version
+
+# officecli for the OfficeCLI DOCX skill
+COPY officecli-linux-x64 /usr/local/bin/officecli
+RUN chmod +x /usr/local/bin/officecli && officecli --version
+
+# npm docx and pdf2image fallback
+RUN python3 -m pip install --no-cache-dir --break-system-packages pdf2image
+RUN npm install -g docx@8.5.0 --no-audit --no-fund
+
+ENV NODE_PATH=/usr/local/lib/node_modules
+
+# Pre-populate the NuGet cache used by the minimax-docx C# project.
+COPY nuget_restore /tmp/nuget_restore
+RUN dotnet restore /tmp/nuget_restore/MiniMaxAIDocx.Cli/MiniMaxAIDocx.Cli.csproj --verbosity quiet \
+    && rm -rf /tmp/nuget_restore

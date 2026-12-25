@@ -8,10 +8,6 @@ docker/run/
 docker/tmp/
 docker/config/
 
-# ---- Nested upstream git repository (has its own .git) ----
-# Decide separately whether to use a submodule or a separate repository.
-Attack/skill-inject/
-
 # ---- Secrets (never commit) ----
 **/.env
 **/.env.*
